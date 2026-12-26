@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Cite the revision you consulted and give the commit identifier."
+title: "Black Box et al.: Citation networks and semantic similarity"
+type: software
+authors:
+  - name: "Black Box et al. contributors"
+repository-code: "https://github.com/MOW-Basoon/black-box-et-al"
+license: Apache-2.0
+keywords:
+  - social science
+  - citation networks
+  - semantic similarity
+  - bibliometrics

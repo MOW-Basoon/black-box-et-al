@@ -1,0 +1,5 @@
+{
+  "similarity_to_A": {"B": 0.61, "C": 0.89},
+  "complete": {"observed": ["B"], "complete": true},
+  "partial": {"observed": ["B"], "complete": false}
+}
