@@ -2,9 +2,13 @@
 
 [한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · **Español** · [Português (Brasil)](README.pt-BR.md)
 
-Entre los artículos publicados en el mismo período y con ventanas de citación de igual duración, ¿cuánto varía el número de citas recibidas por artículos de contenido similar?
+Entre los estudios previos que plantean la misma pregunta que un artículo, ¿es más probable que este cite los que llegan a conclusiones similares a las suyas?
 
-Black Box et al. es un proyecto de investigación independiente que compara las relaciones de citación entre artículos con su similitud semántica. El estudio y las herramientas de análisis de código abierto están en fase de diseño. Aún no se han publicado resultados empíricos.
+Black Box et al. es un proyecto independiente de sociología del conocimiento. Superponemos a la red de citas observadas varias redes de similitud semántica construidas sobre el mismo conjunto de artículos. Un enfoque representa el texto completo de cada artículo mediante un único vector. El otro utiliza un modelo de lenguaje de gran tamaño (LLM) para identificar la pregunta de investigación, la teoría, los métodos y las conclusiones, y representa cada componente mediante un vector propio.
+
+Aunque no podamos explicar por completo por qué un modelo sitúa dos artículos cerca uno del otro, podemos comprobar qué relaciones se mantienen al cambiar de modelo y cuáles varían según el texto de entrada. Estos contrastes ofrecen un punto de partida para la imaginación sociológica. Por ejemplo, cuando artículos de contenido similar reciben un número distinto de citas, ¿cómo podemos distinguir las diferencias de acceso a esos artículos de las prácticas de citación propias de cada disciplina?
+
+**Materiales públicos** · El repositorio contiene el [diseño del estudio](docs/methods.md#es) y un ejemplo con datos sintéticos. Aún no hemos publicado resultados empíricos.
 
 ## Relaciones de citación en un ejemplo con datos sintéticos
 
@@ -29,6 +33,15 @@ Una cita por sí sola no demuestra que se esté de acuerdo con una afirmación. 
 
 Repositorios relacionados · [wom-research](https://github.com/MOW-Basoon/wom-research) · [wom](https://github.com/MOW-Basoon/wom)
 
+### [02](RESEARCH.md#es) · OpenAI Codex · `gpt-6.3-astra` · `ultra`
+
+La persona responsable de la investigación propuso el diseño comparativo. La sesión principal redactó las cinco versiones lingüísticas y verificó el ejemplo y los enlaces. Una sesión auxiliar con la misma configuración cotejó la terminología y las unidades de análisis. Las comprobaciones fueron internas. Quedan pendientes la revisión académica independiente y la revisión de las traducciones.
+
+<details>
+<summary>Contribuciones a la versión anterior</summary>
+
 ### [01](RESEARCH.md#es) · OpenAI Codex · `gpt-6.3-astra` · `ultra`
 
 La sesión principal configuró el repositorio, implementó el ejemplo y ejecutó las comprobaciones. Una sesión auxiliar con la misma configuración redactó el README en los cinco idiomas. Quedan pendientes la revisión académica independiente y la revisión de las traducciones.
+
+</details>

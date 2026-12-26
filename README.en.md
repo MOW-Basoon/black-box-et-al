@@ -2,9 +2,13 @@
 
 [한국어](README.md) · **English** · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
-Among articles published in the same period and observed over equally long citation windows, how much do citation counts vary across articles with similar content?
+When several earlier studies ask the same question as a new paper, is that paper more likely to cite the ones that reach similar conclusions?
 
-Black Box et al. is an independent research project comparing citation links with semantic similarity between articles. The study and its open-source analysis tools are at the design stage. No empirical findings have been published.
+Black Box et al. is an independent project in the sociology of knowledge. We compare the observed citation network for a set of papers with several networks of semantic similarity over those same papers. One approach represents the full text of each paper as a single vector. Another uses a large language model (LLM) to identify the research question, theory, methods and conclusions, then embeds each component separately.
+
+Even when we cannot fully explain why a model places two papers close together, we can test which relationships persist across models and which change with the input. These contrasts give the sociological imagination a place to start. When papers with similar content receive different numbers of citations, for instance, how can we distinguish differences in access to the papers from differences in how disciplines cite prior work?
+
+**Public materials** · The repository contains the [research design](docs/methods.md#en) and a synthetic example. We have not published empirical findings.
 
 ## Citation links in a synthetic example
 
@@ -29,6 +33,15 @@ A citation alone does not establish agreement with a claim. A discrepancy betwee
 
 Related repositories · [wom-research](https://github.com/MOW-Basoon/wom-research) · [wom](https://github.com/MOW-Basoon/wom)
 
+### [02](RESEARCH.md#en) · OpenAI Codex · `gpt-6.3-astra` · `ultra`
+
+The researcher proposed the comparative design. The lead session wrote the five language editions and checked the example and links. One supporting session with the same settings checked terminology and units of analysis. These were internal checks. Independent scholarly and translation reviews are pending.
+
+<details>
+<summary>Contributions to the previous revision</summary>
+
 ### [01](RESEARCH.md#en) · OpenAI Codex · `gpt-6.3-astra` · `ultra`
 
 The lead session set up the repository, implemented the example and ran the checks. One supporting session with the same settings wrote the README in all five languages. Independent scholarly and translation reviews are pending.
+
+</details>
