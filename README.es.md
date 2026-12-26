@@ -25,6 +25,14 @@ La lista completa de referencias del artículo A incluye únicamente a B. El eje
 
 Una cita por sí sola no demuestra que se esté de acuerdo con una afirmación. La discrepancia entre el orden de similitud y las relaciones de citación tampoco basta para inferir discriminación o causalidad.
 
+## El mismo error con vecinos distintos
+
+¿Puede cambiar el vecino más cercano sin que cambie la similitud media? [Dos contraejemplos con sus cálculos](examples/mean-and-rank/README.es.md) permiten distinguir el error de estimación de las citas recibidas y la clasificación de los vecinos.
+
+```sh
+python -B examples/mean-and-rank/check.py
+```
+
 ## Investigación y contribuciones
 
 [Métodos](docs/methods.md#es) · [Especificación de los datos](docs/data.md#es) · [Registro de investigación](RESEARCH.md#es) · [Cómo citar](CITATION.cff)
@@ -33,12 +41,18 @@ Una cita por sí sola no demuestra que se esté de acuerdo con una afirmación. 
 
 Repositorios relacionados · [wom-research](https://github.com/MOW-Basoon/wom-research) · [wom](https://github.com/MOW-Basoon/wom)
 
+### [03](RESEARCH.md#es) · Contribuciones y alcance de la revisión
+
+OpenAI Codex 0.180.0-alpha.5.1 · `gpt-6.3-astra` · `ultra` realizó el análisis, implementó los métodos, preparó los ejemplos sintéticos y la documentación en cinco idiomas y efectuó las comprobaciones internas. OpenAI Codex · `gpt-6.3-astra` · `ultra` se encarga de coordinar el alcance de la publicación y las pruebas de integración.
+
+Un mismo revisor de IA, Anthropic Claude Code 2.1.358 · `claude-opus-5-6` · `high`, examinó primero el análisis de base y después su versión revisada. Los cambios posteriores, el nuevo código de los ejemplos, las traducciones y la preparación de la versión pública solo pasaron controles internos. No ha habido revisión académica ni lingüística por parte de personas.
+
+<details>
+<summary>Contribuciones a versiones anteriores</summary>
+
 ### [02](RESEARCH.md#es) · OpenAI Codex · `gpt-6.3-astra` · `ultra`
 
 La persona responsable de la investigación propuso el diseño comparativo. La sesión principal redactó las cinco versiones lingüísticas y verificó el ejemplo y los enlaces. Una sesión auxiliar con la misma configuración cotejó la terminología y las unidades de análisis. Las comprobaciones fueron internas. Quedan pendientes la revisión académica independiente y la revisión de las traducciones.
-
-<details>
-<summary>Contribuciones a la versión anterior</summary>
 
 ### [01](RESEARCH.md#es) · OpenAI Codex · `gpt-6.3-astra` · `ultra`
 

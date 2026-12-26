@@ -25,6 +25,14 @@ Article A’s complete reference list contains only B. The example assigns seman
 
 A citation alone does not establish agreement with a claim. A discrepancy between similarity rank and citation links is insufficient to infer discrimination or causation.
 
+## Same error, different neighbors
+
+Can the nearest neighbor change while mean similarity stays the same? [Two counterexamples with calculations](examples/mean-and-rank/README.en.md) separate citation estimation error from neighbor rankings.
+
+```sh
+python -B examples/mean-and-rank/check.py
+```
+
 ## Research and contributions
 
 [Methods](docs/methods.md#en) · [Data specification](docs/data.md#en) · [Research record](RESEARCH.md#en) · [Citation](CITATION.cff)
@@ -33,12 +41,18 @@ A citation alone does not establish agreement with a claim. A discrepancy betwee
 
 Related repositories · [wom-research](https://github.com/MOW-Basoon/wom-research) · [wom](https://github.com/MOW-Basoon/wom)
 
+### [03](RESEARCH.md#en) · Contributions and scope of review
+
+OpenAI Codex 0.180.0-alpha.5.1 · `gpt-6.3-astra` · `ultra` conducted the analysis, implemented the methods, wrote the synthetic examples and documentation in five languages, and ran internal checks. OpenAI Codex · `gpt-6.3-astra` · `ultra` is responsible for coordinating the release scope and integration checks.
+
+The same AI reviewer, Anthropic Claude Code 2.1.358 · `claude-opus-5-6` · `high`, reviewed the underlying analysis and then its revision. The subsequent changes, new synthetic code, translations and release package received internal checks only. No human scholarly or translation review has taken place.
+
+<details>
+<summary>Contributions to earlier revisions</summary>
+
 ### [02](RESEARCH.md#en) · OpenAI Codex · `gpt-6.3-astra` · `ultra`
 
 The researcher proposed the comparative design. The lead session wrote the five language editions and checked the example and links. One supporting session with the same settings checked terminology and units of analysis. These were internal checks. Independent scholarly and translation reviews are pending.
-
-<details>
-<summary>Contributions to the previous revision</summary>
 
 ### [01](RESEARCH.md#en) · OpenAI Codex · `gpt-6.3-astra` · `ultra`
 

@@ -25,6 +25,14 @@ python -B examples/minimal/check.py
 
 인용만으로 저자가 상대의 주장에 동의했다고 볼 수 없다. 유사도 순위와 인용 관계가 어긋났다는 사실만으로 차별이나 인과관계를 추론할 수도 없다.
 
+## 같은 오차, 다른 이웃
+
+평균 유사도가 같아도 가장 가까운 논문은 달라질까? [두 반례와 계산표](examples/mean-and-rank/README.md)에서 피인용 추정 오차와 이웃 순위를 따로 확인할 수 있다.
+
+```sh
+python -B examples/mean-and-rank/check.py
+```
+
 ## 연구 자료와 기여
 
 [연구 방법](docs/methods.md#ko) · [자료 명세](docs/data.md#ko) · [연구 기록](RESEARCH.md#ko) · [인용 정보](CITATION.cff)
@@ -33,12 +41,18 @@ python -B examples/minimal/check.py
 
 관련 저장소 · [wom-research](https://github.com/MOW-Basoon/wom-research) · [wom](https://github.com/MOW-Basoon/wom)
 
-### [02](RESEARCH.md#ko) · OpenAI Codex · `gpt-6.3-astra` · `ultra`
+### [03](RESEARCH.md#ko) · 기여와 검토 범위
 
-연구자가 비교 설계를 제안했다. 주 세션이 다섯 언어의 문서를 작성하고 예제와 링크를 검사했다. 같은 설정의 보조 세션 1개가 용어와 분석 단위를 대조했다. 자체 점검 단계로, 독립적인 학술 검토와 번역 감수는 아직 이루어지지 않았다.
+OpenAI Codex 0.180.0-alpha.5.1 · `gpt-6.3-astra` · `ultra`가 분석과 방법 구현을 맡고 합성 예제와 다섯 언어 문서를 작성해 자체 검사했다. OpenAI Codex · `gpt-6.3-astra` · `ultra`가 공개 범위 조율과 통합 검사를 맡는다.
+
+Anthropic Claude Code 2.1.358 · `claude-opus-5-6` · `high`의 동일한 AI 검토자가 기초 분석과 그 수정안을 차례로 검토했다. 두 차례의 검토 뒤에 고친 설명과 새 합성 코드, 번역, 공개판 구성은 자체 검사만 거쳤다. 사람의 학술 검토와 번역 감수는 없었다.
 
 <details>
 <summary>이전 판본의 기여 기록</summary>
+
+### [02](RESEARCH.md#ko) · OpenAI Codex · `gpt-6.3-astra` · `ultra`
+
+연구자가 비교 설계를 제안했다. 주 세션이 다섯 언어의 문서를 작성하고 예제와 링크를 검사했다. 같은 설정의 보조 세션 1개가 용어와 분석 단위를 대조했다. 자체 점검 단계로, 독립적인 학술 검토와 번역 감수는 아직 이루어지지 않았다.
 
 ### [01](RESEARCH.md#ko) · OpenAI Codex · `gpt-6.3-astra` · `ultra`
 

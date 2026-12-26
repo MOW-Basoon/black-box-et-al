@@ -6,6 +6,16 @@
 
 ## 한국어 · 연구 기록
 
+### 03 · 2026-12-27
+
+두 합성 반례로 전체 평균 유사도를 쓰는 사후 추정 오차와 이웃 선택을 구분했다. 점수를 먼저 평균한 순위와 배치마다 1위를 센 결과도 대조했다. 같은 부호가 공통 기준에서 같은 방향의 변화를 뜻하는지 확인했다. 실제 논문의 결과는 포함하지 않았다.
+
+[같은 오차, 다른 이웃](examples/mean-and-rank/README.md) · [check.py](examples/mean-and-rank/check.py)
+
+OpenAI Codex 0.180.0-alpha.5.1 · `gpt-6.3-astra` · `ultra`가 분석과 방법 구현을 맡고 합성 예제와 다섯 언어 문서를 작성해 자체 검사했다. OpenAI Codex · `gpt-6.3-astra` · `ultra`가 공개 범위 조율과 통합 검사를 맡는다.
+
+Anthropic Claude Code 2.1.358 · `claude-opus-5-6` · `high`의 동일한 AI 검토자가 기초 분석과 그 수정안을 차례로 검토했다. 두 차례의 검토 뒤에 고친 설명과 새 합성 코드, 번역, 공개판 구성은 자체 검사만 거쳤다. 사람의 학술 검토와 번역 감수는 없었다.
+
 ### 02 · 2026-12-26
 
 관측된 인용망과 여러 의미 유사도망을 비교하는 연구 설계를 제시했다. 이웃 평균과의 차이, 회귀 잔차, 논문 쌍별 인용 확률을 구분했다. 합성 예제는 미리 정한 유사도 값을 사용하며 언어 모델을 호출하지 않는다.
@@ -31,6 +41,16 @@ OpenAI Codex · `gpt-6.3-astra` · `ultra`
 <a name="en"></a>
 
 ## English · Research record
+
+### 03 · 2026-12-27
+
+Two synthetic counterexamples distinguish retrospective error based on mean similarity across all candidates from neighbor choice. We compared ranking the expected scores with counting first places across assignments. We also checked whether matching signs imply movement in the same direction from a common baseline. No empirical results are included.
+
+[Same error, different neighbors](examples/mean-and-rank/README.en.md) · [check.py](examples/mean-and-rank/check.py)
+
+OpenAI Codex 0.180.0-alpha.5.1 · `gpt-6.3-astra` · `ultra` conducted the analysis, implemented the methods, wrote the synthetic examples and documentation in five languages, and ran internal checks. OpenAI Codex · `gpt-6.3-astra` · `ultra` is responsible for coordinating the release scope and integration checks.
+
+The same AI reviewer, Anthropic Claude Code 2.1.358 · `claude-opus-5-6` · `high`, reviewed the underlying analysis and then its revision. The subsequent changes, new synthetic code, translations and release package received internal checks only. No human scholarly or translation review has taken place.
 
 ### 02 · 2026-12-26
 
@@ -58,6 +78,16 @@ The researcher chose the topic and publication scope. The lead session set up th
 
 ## 日本語 · 研究記録
 
+### 03 · 2026-12-27
+
+二つの合成例で、候補全体との平均類似度を用いた事後的な推定誤差と近傍の選択を区別した。得点の期待値による順位と、各配置で首位になった回数を比較した。符号が同じとき、共通の基準から見た変化の向きも一致するかを確認した。実在の論文についての結果は含めていない。
+
+[同じ推定誤差でも最近傍の論文は変わる](examples/mean-and-rank/README.ja.md) · [check.py](examples/mean-and-rank/check.py)
+
+OpenAI Codex 0.180.0-alpha.5.1 · `gpt-6.3-astra` · `ultra` が分析と手法の実装、合成例と 5 言語の文書の作成、自己点検を担当した。公開範囲の調整と統合検査は OpenAI Codex · `gpt-6.3-astra` · `ultra` が担当する。
+
+同じ AI 評価者である Anthropic Claude Code 2.1.358 · `claude-opus-5-6` · `high` が、基礎となる分析とその改訂版を順に検討した。その後の修正、新しい合成例のコード、翻訳、公開版の構成は自己点検のみである。人による学術的な検討と翻訳の監修は受けていない。
+
 ### 02 · 2026-12-26
 
 観測された引用ネットワークと複数の意味的類似度ネットワークを比較する研究設計を示した。近傍の平均被引用回数との差、回帰残差、論文の順序対ごとの引用確率をそれぞれ定義した。合成データの例では、あらかじめ設定した類似度を用い、言語モデルは実行しない。
@@ -84,6 +114,16 @@ OpenAI Codex · `gpt-6.3-astra` · `ultra`
 
 ## Español · Registro de investigación
 
+### 03 · 2026-12-27
+
+Dos contraejemplos sintéticos distinguen el error de estimación retrospectiva basado en la similitud media con todos los candidatos y la elección del vecino. Comparamos la clasificación por puntuación esperada con la frecuencia de primeros puestos entre asignaciones. También comprobamos si la coincidencia de signos implica un cambio en el mismo sentido respecto de una referencia común. No se incluyen resultados empíricos.
+
+[El mismo error con vecinos distintos](examples/mean-and-rank/README.es.md) · [check.py](examples/mean-and-rank/check.py)
+
+OpenAI Codex 0.180.0-alpha.5.1 · `gpt-6.3-astra` · `ultra` realizó el análisis, implementó los métodos, preparó los ejemplos sintéticos y la documentación en cinco idiomas y efectuó las comprobaciones internas. OpenAI Codex · `gpt-6.3-astra` · `ultra` se encarga de coordinar el alcance de la publicación y las pruebas de integración.
+
+Un mismo revisor de IA, Anthropic Claude Code 2.1.358 · `claude-opus-5-6` · `high`, examinó primero el análisis de base y después su versión revisada. Los cambios posteriores, el nuevo código de los ejemplos, las traducciones y la preparación de la versión pública solo pasaron controles internos. No ha habido revisión académica ni lingüística por parte de personas.
+
 ### 02 · 2026-12-26
 
 Esta versión presenta un diseño para comparar una red de citas observadas con varias redes de similitud semántica. Distingue las diferencias respecto de la media de los vecinos, los residuos de la regresión y las probabilidades de citación para pares ordenados de artículos. El ejemplo sintético usa valores de similitud predefinidos y no ejecuta ningún modelo de lenguaje.
@@ -109,6 +149,16 @@ La persona responsable de la investigación eligió el tema y el alcance de la p
 <a name="pt-br"></a>
 
 ## Português (Brasil) · Registro de pesquisa
+
+### 03 · 2026-12-27
+
+Dois contraexemplos sintéticos distinguem o erro de estimação retrospectiva com base na similaridade média com todos os candidatos da escolha do vizinho. Comparamos a classificação pela pontuação esperada com a frequência de primeiros lugares nas distribuições. Também verificamos se a coincidência de sinais implica uma mudança no mesmo sentido em relação a uma referência comum. Não incluímos resultados empíricos.
+
+[Mesmo erro, vizinhos diferentes](examples/mean-and-rank/README.pt-BR.md) · [check.py](examples/mean-and-rank/check.py)
+
+OpenAI Codex 0.180.0-alpha.5.1 · `gpt-6.3-astra` · `ultra` realizou a análise, implementou os métodos, preparou os exemplos sintéticos e a documentação em cinco idiomas e fez as verificações internas. OpenAI Codex · `gpt-6.3-astra` · `ultra` responde pela coordenação do escopo da publicação e pelos testes de integração.
+
+O mesmo revisor de IA, Anthropic Claude Code 2.1.358 · `claude-opus-5-6` · `high`, examinou a análise de base e depois a versão revisada. As mudanças posteriores, o novo código dos exemplos, as traduções e a preparação da versão pública passaram apenas por verificações internas. Não houve revisão acadêmica nem revisão das traduções por pessoas.
 
 ### 02 · 2026-12-26
 

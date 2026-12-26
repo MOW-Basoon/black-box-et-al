@@ -25,6 +25,14 @@ A lista completa de referências do artigo A contém apenas B. O exemplo atribui
 
 Uma citação, por si só, não demonstra concordância com uma afirmação. A divergência entre a classificação por similaridade e as relações de citação tampouco permite inferir discriminação ou causalidade.
 
+## Mesmo erro, vizinhos diferentes
+
+O vizinho mais próximo pode mudar sem que a similaridade média mude? [Dois contraexemplos com os cálculos](examples/mean-and-rank/README.pt-BR.md) permitem distinguir o erro de estimação das citações recebidas da classificação dos vizinhos.
+
+```sh
+python -B examples/mean-and-rank/check.py
+```
+
 ## Pesquisa e contribuições
 
 [Métodos](docs/methods.md#pt-br) · [Especificação dos dados](docs/data.md#pt-br) · [Registro da pesquisa](RESEARCH.md#pt-br) · [Como citar](CITATION.cff)
@@ -33,12 +41,18 @@ Uma citação, por si só, não demonstra concordância com uma afirmação. A d
 
 Repositórios relacionados · [wom-research](https://github.com/MOW-Basoon/wom-research) · [wom](https://github.com/MOW-Basoon/wom)
 
+### [03](RESEARCH.md#pt-br) · Contribuições e escopo da revisão
+
+OpenAI Codex 0.180.0-alpha.5.1 · `gpt-6.3-astra` · `ultra` realizou a análise, implementou os métodos, preparou os exemplos sintéticos e a documentação em cinco idiomas e fez as verificações internas. OpenAI Codex · `gpt-6.3-astra` · `ultra` responde pela coordenação do escopo da publicação e pelos testes de integração.
+
+O mesmo revisor de IA, Anthropic Claude Code 2.1.358 · `claude-opus-5-6` · `high`, examinou a análise de base e depois a versão revisada. As mudanças posteriores, o novo código dos exemplos, as traduções e a preparação da versão pública passaram apenas por verificações internas. Não houve revisão acadêmica nem revisão das traduções por pessoas.
+
+<details>
+<summary>Contribuições para versões anteriores</summary>
+
 ### [02](RESEARCH.md#pt-br) · OpenAI Codex · `gpt-6.3-astra` · `ultra`
 
 A pessoa responsável pela pesquisa propôs o desenho comparativo. A sessão principal redigiu as versões nos cinco idiomas e verificou o exemplo e os links. Uma sessão auxiliar com a mesma configuração conferiu a terminologia e as unidades de análise. As verificações foram internas. A revisão acadêmica independente e a revisão das traduções estão pendentes.
-
-<details>
-<summary>Contribuições para a versão anterior</summary>
 
 ### [01](RESEARCH.md#pt-br) · OpenAI Codex · `gpt-6.3-astra` · `ultra`
 

@@ -25,6 +25,14 @@ python -B examples/minimal/check.py
 
 引用の事実だけでは、引用した側が相手の主張に同意したとは判断できない。類似度による順位と引用関係のずれだけから、差別の有無や因果関係を推論することもできない。
 
+## 同じ推定誤差でも最近傍の論文は変わる
+
+平均類似度が同じでも最近傍の論文は変わるだろうか。[二つの反例と計算表](examples/mean-and-rank/README.ja.md)で被引用数の推定誤差と近傍の順位を分けて確かめられる。
+
+```sh
+python -B examples/mean-and-rank/check.py
+```
+
 ## 研究資料と参加方法
 
 [研究方法](docs/methods.md#ja) · [データ仕様](docs/data.md#ja) · [研究記録](RESEARCH.md#ja) · [引用情報](CITATION.cff)
@@ -33,12 +41,18 @@ python -B examples/minimal/check.py
 
 関連リポジトリ · [wom-research](https://github.com/MOW-Basoon/wom-research) · [wom](https://github.com/MOW-Basoon/wom)
 
+### [03](RESEARCH.md#ja) · 貢献と検討の範囲
+
+OpenAI Codex 0.180.0-alpha.5.1 · `gpt-6.3-astra` · `ultra` が分析と手法の実装、合成例と 5 言語の文書の作成、自己点検を担当した。公開範囲の調整と統合検査は OpenAI Codex · `gpt-6.3-astra` · `ultra` が担当する。
+
+同じ AI 評価者である Anthropic Claude Code 2.1.358 · `claude-opus-5-6` · `high` が、基礎となる分析とその改訂版を順に検討した。その後の修正、新しい合成例のコード、翻訳、公開版の構成は自己点検のみである。人による学術的な検討と翻訳の監修は受けていない。
+
+<details>
+<summary>以前の版の貢献記録</summary>
+
 ### [02](RESEARCH.md#ja) · OpenAI Codex · `gpt-6.3-astra` · `ultra`
 
 研究者が比較設計を提案した。主セッションが5言語の文書を作成し、例とリンクを検証した。同じ設定の補助セッション1件が用語と分析単位を照合した。内部点検の段階であり、独立した学術的検証と翻訳の監修はまだ行われていない。
-
-<details>
-<summary>前版の貢献記録</summary>
 
 ### [01](RESEARCH.md#ja) · OpenAI Codex · `gpt-6.3-astra` · `ultra`
 
