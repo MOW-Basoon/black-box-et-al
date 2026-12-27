@@ -6,6 +6,12 @@
 
 ## 한국어 · 연구 기록
 
+### CI · 2026-12-27
+
+[검사 코드](tools/check_public.py)는 [GitHub Actions](.github/workflows/public-checks.yml)와 로컬에서 같은 예제를 실행한다. 문장 비교 예제 B에서 `off`는 한 쌍이 남아 평균이 0이다. `drop`은 남은 쌍이 없어 평균이 `NA`다. 다섯 언어 중 어느 한 판의 공유 문장 예제 결과표 B행에서 이 두 값을 바꾸면 검사가 실패한다. 연구 기록의 설명문에만 생긴 같은 오류는 자동으로 검출하지 못한다. 외부 링크는 열지 않는다.
+
+OpenAI Codex Desktop 0.180.0-alpha.5.1 · `gpt-6.3-astra` · `ultra` — 검사 코드와 다섯 언어 안내를 작성하고 자체 검사했다. 같은 도구와 모델, 추론 수준을 사용한 별도 AI 검토자는 공개 기준판에 변경분을 합쳐 로컬에서 합성 예제 재현, 오류 검출, 다섯 언어의 표와 링크, 워크플로 구성을 확인했다. 검토 당시 GitHub에서의 실행은 미확인 상태였다. 사람의 학술 검토와 번역 감수는 없었다.
+
 ### 04 · 2026-12-27
 
 [같은 문장을 두 번 쓰면 유사도는 어떻게 달라질까?](examples/shared-sentence/README.md) · [check.py](examples/shared-sentence/check.py)
@@ -51,6 +57,12 @@ OpenAI Codex · `gpt-6.3-astra` · `ultra`
 <a name="en"></a>
 
 ## English · Research record
+
+### CI · 2026-12-27
+
+The [check script](tools/check_public.py) runs the same examples locally and in [GitHub Actions](.github/workflows/public-checks.yml). In sentence example B, `off` leaves one pair with a mean of 0. With `drop`, no pairs remain, so the mean is `NA`. Swapping these values in row B of the shared-sentence results table in any of the five editions fails the check. A swap confined to the prose of this research record goes undetected. The script does not open external links.
+
+OpenAI Codex Desktop 0.180.0-alpha.5.1 · `gpt-6.3-astra` · `ultra` — Implemented the checks, wrote the instructions in five languages and ran self-checks. A separate AI reviewer using the same tool, model and reasoning effort applied the changes to the published revision and checked example reproduction, error detection, tables and links in all five editions, and workflow configuration locally. At review time, execution on GitHub was unverified. There was no human scholarly or translation review.
 
 ### 04 · 2026-12-27
 
@@ -98,6 +110,12 @@ The researcher chose the topic and publication scope. The lead session set up th
 
 ## 日本語 · 研究記録
 
+### CI · 2026-12-27
+
+[検査コード](tools/check_public.py)はローカル環境でも [GitHub Actions](.github/workflows/public-checks.yml) でも同じ例を実行する。文を比較する例 B では、`off` で 1 組が残り平均は 0 になる。`drop` では比較できる組が残らず、平均は `NA` となる。どの言語版でも、共有文の例の結果表の B 行で 2 つの値を入れ替えると検査は失敗する。この研究記録の説明文だけで値が入れ替わっても自動検査では検出できない。外部リンクにはアクセスしない。
+
+OpenAI Codex Desktop 0.180.0-alpha.5.1 · `gpt-6.3-astra` · `ultra` — 検査コードと 5 言語の説明を作成し、自己点検を行った。同じツール、モデル、推論レベルを用いた別の AI 検証担当が、公開版に変更を適用し、例の再現、エラー検出、5 言語版の表とリンク、ワークフローの設定をローカル環境で確認した。検証時点では GitHub 上での実行は未確認だった。人による学術面の査読や翻訳の監修は受けていない。
+
 ### 04 · 2026-12-27
 
 [一つの文が二つの役割を持つと類似度はどう変わるか](examples/shared-sentence/README.ja.md) · [check.py](examples/shared-sentence/check.py)
@@ -144,6 +162,12 @@ OpenAI Codex · `gpt-6.3-astra` · `ultra`
 
 ## Español · Registro de investigación
 
+### CI · 2026-12-27
+
+El [programa de comprobación](tools/check_public.py) ejecuta los mismos ejemplos en local y en [GitHub Actions](.github/workflows/public-checks.yml). En el ejemplo B de comparación de oraciones, con `off` queda un par cuya media es 0. Con `drop` no queda ningún par y la media figura como `NA`. Si se intercambian estos valores en la fila B de la tabla de resultados del ejemplo de la oración compartida en cualquiera de las cinco versiones, la comprobación falla. Si el intercambio solo afecta a la explicación de este registro de investigación, pasa inadvertido. El programa no abre enlaces externos.
+
+OpenAI Codex Desktop 0.180.0-alpha.5.1 · `gpt-6.3-astra` · `ultra` — Implementó las comprobaciones, redactó las instrucciones en cinco idiomas y verificó su propio trabajo. En otra sesión de IA con la misma herramienta, el mismo modelo y el mismo nivel de razonamiento se aplicaron los cambios a la versión publicada y se verificaron en local la reproducción de los ejemplos, la detección de errores, las tablas y los enlaces de las cinco versiones y la configuración del flujo de trabajo. En ese momento aún no se había comprobado la ejecución en GitHub. No hubo revisión académica ni lingüística por parte de personas.
+
 ### 04 · 2026-12-27
 
 [¿Qué cambia cuando una oración cumple dos funciones?](examples/shared-sentence/README.es.md) · [check.py](examples/shared-sentence/check.py)
@@ -189,6 +213,12 @@ La persona responsable de la investigación eligió el tema y el alcance de la p
 <a name="pt-br"></a>
 
 ## Português (Brasil) · Registro de pesquisa
+
+### CI · 2026-12-27
+
+O [programa de verificação](tools/check_public.py) executa os mesmos exemplos localmente e no [GitHub Actions](.github/workflows/public-checks.yml). No exemplo B de comparação de frases, com `off`, resta um par cuja média é 0. Com `drop`, não resta nenhum par e a média aparece como `NA`. Se esses valores forem trocados na linha B da tabela de resultados do exemplo da frase compartilhada em qualquer uma das cinco versões, a verificação falhará. A troca passa despercebida quando ocorre apenas no texto explicativo deste registro de pesquisa. O programa não abre links externos.
+
+OpenAI Codex Desktop 0.180.0-alpha.5.1 · `gpt-6.3-astra` · `ultra` — Implementou as verificações, redigiu as instruções em cinco idiomas e conferiu o próprio trabalho. Em outra sessão de IA com a mesma ferramenta, o mesmo modelo e o mesmo nível de raciocínio, as alterações foram aplicadas à versão publicada e foram verificadas localmente a reprodução dos exemplos, a detecção de erros, as tabelas e os links das cinco versões e a configuração do fluxo de trabalho. Na ocasião, a execução no GitHub ainda não havia sido verificada. Não houve revisão acadêmica ou linguística por pessoas.
 
 ### 04 · 2026-12-27
 

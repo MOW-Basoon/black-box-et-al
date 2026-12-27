@@ -49,6 +49,12 @@ python -B examples/shared-sentence/check.py
 
 Related repositories · [wom-research](https://github.com/MOW-Basoon/wom-research) · [wom](https://github.com/MOW-Basoon/wom)
 
+### Check the published examples and documentation
+
+Run `python -B tools/check_public.py` from the repository root to reproduce the three synthetic examples and check tables and local links in all five languages.
+
+OpenAI Codex Desktop 0.180.0-alpha.5.1 · `gpt-6.3-astra` · `ultra` — Implemented the checks, wrote the instructions in five languages and ran self-checks. A separate AI reviewer using the same tool, model and reasoning effort applied the changes to the published revision and checked example reproduction, error detection, tables and links in all five editions, and workflow configuration locally. At review time, execution on GitHub was unverified. There was no human scholarly or translation review.
+
 ### [04](RESEARCH.md#en) · Sources and review
 
 OpenAI Codex Desktop 0.180.0-alpha.5.1 · `gpt-6.3-astra` · `ultra` — Calculation, example code, five language editions and self-checks. A separate conversation with the same settings checked the underlying analysis.

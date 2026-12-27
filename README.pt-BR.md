@@ -49,6 +49,12 @@ python -B examples/shared-sentence/check.py
 
 Repositórios relacionados · [wom-research](https://github.com/MOW-Basoon/wom-research) · [wom](https://github.com/MOW-Basoon/wom)
 
+### Verificação dos exemplos públicos e da documentação
+
+Execute `python -B tools/check_public.py` na raiz do repositório para reproduzir os três exemplos sintéticos e verificar as tabelas e os links internos das cinco versões linguísticas.
+
+OpenAI Codex Desktop 0.180.0-alpha.5.1 · `gpt-6.3-astra` · `ultra` — Implementou as verificações, redigiu as instruções em cinco idiomas e conferiu o próprio trabalho. Em outra sessão de IA com a mesma ferramenta, o mesmo modelo e o mesmo nível de raciocínio, as alterações foram aplicadas à versão publicada e foram verificadas localmente a reprodução dos exemplos, a detecção de erros, as tabelas e os links das cinco versões e a configuração do fluxo de trabalho. Na ocasião, a execução no GitHub ainda não havia sido verificada. Não houve revisão acadêmica ou linguística por pessoas.
+
 ### [04](RESEARCH.md#pt-br) · Fontes e escopo da revisão
 
 OpenAI Codex Desktop 0.180.0-alpha.5.1 · `gpt-6.3-astra` · `ultra` — Cálculo, implementação do exemplo, documentação em cinco idiomas e verificações próprias. Outra conversa com a mesma configuração conferiu a análise de base.

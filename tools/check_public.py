@@ -1,0 +1,186 @@
+# SPDX-License-Identifier: Apache-2.0
+"""Run the three synthetic examples and check their published documentation offline."""
+
+import json
+import posixpath
+import re
+import subprocess
+import sys
+from pathlib import Path
+from urllib.parse import urlsplit
+
+ROOT = Path(__file__).resolve().parents[1]
+EDITIONS = dict(zip(("ko", "en", "ja", "es", "pt-br"),
+                    ("README.md", "README.en.md", "README.ja.md",
+                     "README.es.md", "README.pt-BR.md"), strict=True))
+SECTIONS = ("CONTRIBUTING.md", "LICENSING.md", "RESEARCH.md",
+            "docs/data.md", "docs/methods.md")
+RANK = "examples/mean-and-rank/"
+PAIRS = "examples/shared-sentence/"
+SCRIPTS = ("examples/minimal/check.py", RANK + "check.py", PAIRS + "check.py")
+GUIDES = {base + page for base in ("", RANK, PAIRS) for page in EDITIONS.values()}
+DOCUMENTS = GUIDES.union(SECTIONS, {"AGENTS.md", "CLAUDE.md"})
+FILES = DOCUMENTS.union(SCRIPTS, {
+    "examples/minimal/input.json", PAIRS + "cases.tsv", "LICENSE", "CITATION.cff",
+    "tools/check_public.py", ".github/workflows/public-checks.yml",
+})
+LINK = re.compile(r"\]\(([^)]*)\)")
+ANCHOR = re.compile(r'<a name="([^"]+)"></a>')
+
+
+def require(condition, message):
+    if not condition:
+        raise ValueError(message)
+
+
+def read(name):
+    return (ROOT / name).read_text(encoding="utf-8")
+
+
+def run_example(name):
+    result = subprocess.run([sys.executable, "-I", "-B", name], cwd=ROOT,
+                            text=True, encoding="utf-8", capture_output=True, timeout=30)
+    if result.returncode:
+        sys.stderr.write(result.stderr)
+        raise SystemExit(f"{name} exited with {result.returncode}")
+    return result.stdout, result.stderr
+
+
+def examples():
+    data = json.loads(read("examples/minimal/input.json"))
+    require(data == {
+        "similarity_to_A": {"B": 0.61, "C": 0.89},
+        "complete": {"observed": ["B"], "complete": True},
+        "partial": {"observed": ["B"], "complete": False},
+    }, "minimal: inputs differ from the worked example")
+    out, _ = run_example(SCRIPTS[0])
+    require([json.loads(line) for line in out.splitlines()] == [
+        {"nearest": ["C"], "links_from_A": {"B": "cited", "C": state}}
+        for state in ("absent", "unknown")
+    ], "minimal: check citation direction, ranking and coverage")
+    print("minimal: A cites B, C leads, absent / unknown")
+
+    _, report = run_example(SCRIPTS[1])
+    for test in ("equal_errors_different_neighbors", "rank_after_averaging", "ties"):
+        require(re.search(rf"^test_{test} .+ \.\.\. ok$", report, re.M),
+                f"mean-and-rank: test_{test} did not pass")
+    require(report.rstrip().endswith("\nOK"), "mean-and-rank: incomplete test run")
+    print("mean-and-rank: errors, ranking and ties passed")
+
+    out, _ = run_example(SCRIPTS[2])
+    cells = [
+        ["A", "3/5 (n=4)", "7/15 (n=3)", "4/5 (n=1)"],
+        ["B", "1/2 (n=2)", "0 (n=1)", "NA (n=0)"],
+        ["C", "1 (n=2)", "1 (n=1)", "NA (n=0)"],
+    ]
+    expected = [f"{case} all={a} off={b} drop={c}" for case, a, b, c in cells]
+    require(out.splitlines() == expected, "shared-sentence: counts or means changed")
+    print("shared-sentence: all nine counts and means reproduced")
+    return cells
+
+
+def links(source, text):
+    """Resolve the inline Markdown links and explicit anchors used in this project."""
+    targets = []
+    for href in LINK.findall(text):
+        url = urlsplit(href)
+        if url.scheme == "https" and url.hostname:
+            continue  # Never request a remote resource.
+        require(href and not (url.scheme or url.netloc or url.query), f"{source}: invalid link")
+        path = posixpath.normpath(posixpath.join(posixpath.dirname(source), url.path))
+        if not url.path:
+            path = source
+        require(path in FILES, f"{source}: unresolved local file {path}")
+        if url.fragment:
+            require(path in SECTIONS and url.fragment in ANCHOR.findall(read(path)),
+                    f"{source}: unresolved anchor in {path}")
+        targets.append(href)
+    return targets
+
+
+def rows(text):
+    lines = [line for line in text.splitlines() if line.startswith("|")]
+    return [[cell.strip().strip("*").strip("`") for cell in line.strip("|").split("|")]
+            for line in lines if not line.startswith("|---")]
+
+
+def guides(lang, page, cells):
+    root = read(page)
+    refs = LINK.findall(root)
+    for name in (RANK + page, PAIRS + page, "CITATION.cff", "RESEARCH.md#" + lang,
+                 "docs/data.md#" + lang, "docs/methods.md#" + lang):
+        require(name in refs, f"{page}: missing route to {name}")
+    for base in ("", RANK, PAIRS):
+        nav = LINK.findall(read(base + page).splitlines()[2])
+        require([p for p in nav if p != page] == [p for p in EDITIONS.values() if p != page],
+                base + page + ": language menu")
+        for target in LINK.findall(read(base + page)):
+            if "#" in target:
+                require(target.endswith("#" + lang), base + page + ": wrong language anchor")
+    for command in (*SCRIPTS, "tools/check_public.py"):
+        require(f"python -B {command}" in root, f"{page}: missing command for {command}")
+    scores = root.replace(",", ".")
+    require("A → B" in scores and re.search(r"0\.61(?!\d)[^\n]*0\.89(?!\d)", scores),
+            f"{page}: check direction and similarity scores")
+
+    rank = re.sub(r"0,(?=\d)", "0.", read(RANK + page))
+    table = rows(rank)
+    require(len(table) == 7 and table[1:3] == [
+        ["A", "0.9", "0.5", "0.1", "0.5", "X", "+2"],
+        ["B", "0.1", "0.5", "0.9", "0.5", "Z", "−3"],
+    ] and table[4:6] == [
+        ["(1, 0, 0)", "1", "0", "2/3", "X"],
+        ["(0, 1, 0)", "0", "1", "2/3", "Y"],
+    ] and table[6][1:] == ["1/2", "1/2", "2/3", "Z"], RANK + page + ": ranked examples")
+    require("−0.5" in rank and "0.0986" in rank and "(p_X,p_Y,p_Z)=(1/2,1/2,0)" in rank,
+            RANK + page + ": tie, absolute error or shares of first place")
+    require(rows(read(PAIRS + page)) == [["case", "all", "off", "drop"], *cells],
+            PAIRS + page + ": check means, denominators, zeros and NA")
+
+
+def sections():
+    for name in SECTIONS:
+        text = read(name)
+        require(ANCHOR.findall(text) == list(EDITIONS), f"{name}: language anchors")
+        for lang, body in zip(EDITIONS, ANCHOR.split(text)[2::2], strict=True):
+            refs = LINK.findall(body)
+            prefix = "../" if name.startswith("docs/") else ""
+            require(prefix + EDITIONS[lang] in refs, f"{name}: {lang} return link")
+            if name == "RESEARCH.md":
+                require(re.findall(r"^### (\d+) ·", body, re.M) == ["04", "03", "02", "01"],
+                        f"{name}: {lang} edition order")
+                needed = {RANK + EDITIONS[lang], PAIRS + EDITIONS[lang],
+                          "tools/check_public.py", ".github/workflows/public-checks.yml"}
+                require(needed.union(SCRIPTS) <= set(refs), f"{name}: {lang} missing example or check")
+                credit = body.partition("### CI · ")[2].partition("### 04 · ")[0]
+                lines = [s for s in credit.splitlines() if s.startswith("OpenAI Codex")]
+                require(len(lines) == 1 and lines[0] in read(EDITIONS[lang])
+                        and "`gpt-6.3-astra` · `ultra`" in lines[0], f"{name}: {lang} CI credit")
+            if name == "docs/data.md":
+                require(all(key in body for key in ("absent", "unknown", "cited", "nearest")),
+                        f"{name}: {lang} citation vocabulary")
+            if name == "docs/methods.md":
+                require(len(rows(body)) == 4 and "https://arxiv.org/abs/1511.07643" in refs
+                        and any(h.startswith("https://github.com/allenai/SPECTER2/") for h in refs),
+                        f"{name}: {lang} comparisons or references")
+
+
+def main():
+    for name in sorted(FILES):
+        path = ROOT / name
+        require(path.resolve() == path and path.is_file(), f"Missing or redirected file: {name}")
+    cells = examples()
+    for lang, page in EDITIONS.items():
+        guides(lang, page, cells)
+    sections()
+    require(read("CLAUDE.md").strip() == "@AGENTS.md", "Agent instructions link")
+    citation = read("CITATION.cff").splitlines()
+    require({'cff-version: 1.2.0', 'type: software', 'license: Apache-2.0',
+             'repository-code: "https://github.com/MOW-Basoon/black-box-et-al"'} <= set(citation),
+            "Check citation metadata")
+    n = sum(len(links(name, read(name))) for name in sorted(DOCUMENTS))
+    print(f"Five editions, {len(DOCUMENTS)} documents, {n} local links, citation metadata passed")
+
+
+if __name__ == "__main__":
+    main()

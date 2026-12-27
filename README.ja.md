@@ -49,6 +49,12 @@ python -B examples/shared-sentence/check.py
 
 関連リポジトリ · [wom-research](https://github.com/MOW-Basoon/wom-research) · [wom](https://github.com/MOW-Basoon/wom)
 
+### 公開例と文書の検査
+
+リポジトリのルートで `python -B tools/check_public.py` を実行すると、3つの架空の例を再現し、5言語版の表と内部リンクを検査できます。
+
+OpenAI Codex Desktop 0.180.0-alpha.5.1 · `gpt-6.3-astra` · `ultra` — 検査コードと 5 言語の説明を作成し、自己点検を行った。同じツール、モデル、推論レベルを用いた別の AI 検証担当が、公開版に変更を適用し、例の再現、エラー検出、5 言語版の表とリンク、ワークフローの設定をローカル環境で確認した。検証時点では GitHub 上での実行は未確認だった。人による学術面の査読や翻訳の監修は受けていない。
+
 ### [04](RESEARCH.md#ja) · 出典と検証範囲
 
 OpenAI Codex Desktop 0.180.0-alpha.5.1 · `gpt-6.3-astra` · `ultra` — 計算方法と例の実装、五言語の文書作成、自己検査。 同一設定の別の対話で基礎分析を検算した。
