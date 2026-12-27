@@ -19,9 +19,10 @@ RANK = "examples/mean-and-rank/"
 PAIRS = "examples/shared-sentence/"
 SCRIPTS = ("examples/minimal/check.py", RANK + "check.py", PAIRS + "check.py")
 GUIDES = {base + page for base in ("", RANK, PAIRS) for page in EDITIONS.values()}
-DOCUMENTS = GUIDES.union(SECTIONS, {"AGENTS.md", "CLAUDE.md"})
+INDEXES = {page.replace("README", "INDEX") for page in EDITIONS.values()}
+DOCUMENTS = GUIDES.union(SECTIONS, INDEXES, {"AGENTS.md", "CLAUDE.md"})
 FILES = DOCUMENTS.union(SCRIPTS, {
-    "examples/minimal/input.json", PAIRS + "cases.tsv", "LICENSE", "CITATION.cff",
+    "examples/minimal/input.json", PAIRS + "cases.tsv", "LICENSE", "CITATION.cff", "documents.tsv",
     "tools/check_public.py", ".github/workflows/public-checks.yml",
 })
 LINK = re.compile(r"\]\(([^)]*)\)")
@@ -107,6 +108,11 @@ def rows(text):
 def guides(lang, page, cells):
     root = read(page)
     refs = LINK.findall(root)
+    index = page.replace("README", "INDEX")
+    paths = set(LINK.findall(read(index)))
+    require(index in refs and "documents.tsv" in refs, f"{page}: index links")
+    require(INDEXES.union(SCRIPTS, {page, "documents.tsv", RANK + page, PAIRS + page}) <= paths,
+            f"{index}: check language navigation, examples and return link")
     for name in (RANK + page, PAIRS + page, "CITATION.cff", "RESEARCH.md#" + lang,
                  "docs/data.md#" + lang, "docs/methods.md#" + lang):
         require(name in refs, f"{page}: missing route to {name}")

@@ -1,5 +1,7 @@
 # Black Box et al. · Working agreement
 
+Browse [the index](INDEX.en.md) or read [documents.tsv](documents.tsv) at the same revision. Each row identifies one entry by its repository-relative directory. Follow the language column for the guide or, for a code-only example, the program. Optional columns point to a claim table or input and a check script. A blank field makes no assertion about coverage. Read the guide and dependencies before running code. Preserve document IDs and check all five routes after moving a file.
+
 Start with [README](README.en.md), [contribution guidance](CONTRIBUTING.md#en), [research record](RESEARCH.md#en) and [licensing](LICENSING.md#en). Codex and Claude share these instructions.
 
 Read [methods](docs/methods.md#en) and [data](docs/data.md#en). Separate observed citations, semantic similarity, stance and causal claims. Report model and corpus versions, training on citation data, eligibility, observation window and missing records. Keep synthetic checks and empirical results distinct.

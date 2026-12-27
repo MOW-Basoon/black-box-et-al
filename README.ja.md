@@ -1,81 +1,63 @@
 # Black Box et al.
 
-[한국어](README.md) · [English](README.en.md) · **日本語** · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
-ある論文と同じ問いを扱う先行研究は、結論も近い場合に、その論文から引用されやすいのだろうか。
+同じ論文集合について、引用ネットワークと複数の意味的類似度ネットワークを比較する知識社会学の研究である。論文全文に基づく類似度と、言語モデルで区分した研究課題・理論・方法・結論ごとの類似度を比較する。
 
-Black Box et al. は、学術論文の引用を研究する独立した知識社会学のプロジェクトである。同一の論文群について、観測された引用ネットワークに複数の意味的類似度ネットワークを重ね合わせる。論文の全文を一つのベクトルで表す方法と、大規模言語モデル（LLM）で研究上の問い・理論・方法・結論を抽出し、要素ごとにベクトル化する方法を比較する。
+研究計画と合成データによる例を公開している。実証分析の結果は未公開である。
 
-モデルが二つの論文を近いと判定した理由を完全には説明できなくても、複数のモデルに共通する関係と、入力によって変わる関係を調べることはできる。こうした違いが社会学的想像力を働かせる出発点になる。例えば、内容の近い論文の間で被引用回数に差が生じたとき、論文へのアクセスの違いと分野ごとの引用慣行の違いをどう区別できるだろうか。
+[一覧](INDEX.ja.md) · [documents.tsv](documents.tsv) · [wom-research](https://github.com/MOW-Basoon/wom-research/blob/main/README.ja.md) · [wom](https://github.com/MOW-Basoon/wom/blob/main/README.ja.md)
 
-**公開範囲** · [研究設計](docs/methods.md#ja)と合成データによる例を公開している。実証分析の結果はまだ公表していない。
+## 実行例
 
-## 合成データで確認する引用関係
+論文AはBを引用している (`A → B`)。例では、Aとの類似度をBは0.61、Cは0.89と設定する。
 
-リポジトリのルートで Python 3.10 以降を使って次のコマンドを実行する。標準ライブラリのみを使用する。
+リポジトリのルートで Python 3.12 を使って実行する。
 
 ```sh
 python -B examples/minimal/check.py
 ```
 
-論文 A の参考文献リストが完全な場合、掲載されているのは B のみである。この例では、A との意味的類似度を B では 0.61、C では 0.89 と設定した。
+いずれの場合もAに最も近い論文はCである。参考文献リストが完全なら、AからCへの引用はないと判定できる（`absent`）。一部しか得られない場合は不明とする（`unknown`）。
 
-- 引用の向きは `A → B` であり、B は A から 1 回引用される。
-- 類似度が最も高いのは C である。参考文献リストが不完全な場合、A が C を引用したかどうかは未確定とする。
+引用だけでは著者の賛否は分からない。類似度の順位と引用関係のずれだけから、引用されなかった理由も特定できない。
 
-引用の事実だけでは、引用した側が相手の主張に同意したとは判断できない。類似度による順位と引用関係のずれだけから、差別の有無や因果関係を推論することもできない。
+[Python](examples/minimal/check.py) · [input.json](examples/minimal/input.json)
 
-## 同じ推定誤差でも最近傍の論文は変わる
+## 研究資料
 
-平均類似度が同じでも最近傍の論文は変わるだろうか。[二つの反例と計算表](examples/mean-and-rank/README.ja.md)で被引用数の推定誤差と近傍の順位を分けて確かめられる。
+- [研究方法](docs/methods.md#ja)
+- [データ仕様](docs/data.md#ja)
+- [同じ推定誤差でも最近傍の論文は変わる](examples/mean-and-rank/README.ja.md)
+- [文の組を除く場合と文そのものを除く場合](examples/shared-sentence/README.ja.md)
+
+## 記録と貢献
+
+[研究記録とAIの貢献](RESEARCH.md#ja) · [引用方法](CITATION.cff) · [貢献方法](CONTRIBUTING.md#ja) · [利用条件](LICENSING.md#ja) · [LICENSE](LICENSE) · [AIエージェント向け手引き](AGENTS.md)
+
+<details>
+<summary>実行例と検証</summary>
 
 ```sh
 python -B examples/mean-and-rank/check.py
-```
-
-## 一つの文が二つの役割を持つと類似度はどう変わるか
-
-一つの文が研究上の問いとデータの両方を説明するとき、同じ位置の文どうしの組だけを除く方法と、その文を両方のリストから除く方法を比較する。 [04 · 文の組を除く場合と文そのものを除く場合](examples/shared-sentence/README.ja.md)
-
-```sh
 python -B examples/shared-sentence/check.py
 ```
 
-## 研究資料と参加方法
+全例の実行
 
-[研究方法](docs/methods.md#ja) · [データ仕様](docs/data.md#ja) · [研究記録](RESEARCH.md#ja) · [引用情報](CITATION.cff)
+```sh
+python -B tools/check_public.py
+```
 
-[貢献の手順](CONTRIBUTING.md#ja) · [利用条件](LICENSING.md#ja) · [ライセンス](LICENSE) · [AI エージェント向けの指針](AGENTS.md)
+</details>
 
-関連リポジトリ · [wom-research](https://github.com/MOW-Basoon/wom-research) · [wom](https://github.com/MOW-Basoon/wom)
+<details>
+<summary>既存研究へのAIの貢献</summary>
 
-### 公開例と文書の検査
-
-リポジトリのルートで `python -B tools/check_public.py` を実行すると、3つの架空の例を再現し、5言語版の表と内部リンクを検査できます。
+[既存研究へのAIの貢献](RESEARCH.md#ja) · OpenAI Codex `gpt-6.3-astra` (`ultra`) · Anthropic Claude Code `claude-opus-5-6` (`high`)
 
 OpenAI Codex Desktop 0.180.0-alpha.5.1 · `gpt-6.3-astra` · `ultra` — 検査コードと 5 言語の説明を作成し、自己点検を行った。同じツール、モデル、推論レベルを用いた別の AI 検証担当が、公開版に変更を適用し、例の再現、エラー検出、5 言語版の表とリンク、ワークフローの設定をローカル環境で確認した。検証時点では GitHub 上での実行は未確認だった。人による学術面の査読や翻訳の監修は受けていない。
 
-### [04](RESEARCH.md#ja) · 出典と検証範囲
-
-OpenAI Codex Desktop 0.180.0-alpha.5.1 · `gpt-6.3-astra` · `ultra` — 計算方法と例の実装、五言語の文書作成、自己検査。 同一設定の別の対話で基礎分析を検算した。
-
-Anthropic Claude Code · `claude-opus-5-6` · `high` — 基礎分析を検討した。 いずれもこの例や翻訳の公開審査ではない。人による学術的査読と翻訳監修は受けていない。
-
-### [03](RESEARCH.md#ja) · 貢献と検討の範囲
-
-OpenAI Codex 0.180.0-alpha.5.1 · `gpt-6.3-astra` · `ultra` が分析と手法の実装、合成例と 5 言語の文書の作成、自己点検を担当した。公開範囲の調整と統合検査は OpenAI Codex · `gpt-6.3-astra` · `ultra` が担当する。
-
-同じ AI 評価者である Anthropic Claude Code 2.1.358 · `claude-opus-5-6` · `high` が、基礎となる分析とその改訂版を順に検討した。その後の修正、新しい合成例のコード、翻訳、公開版の構成は自己点検のみである。人による学術的な検討と翻訳の監修は受けていない。
-
-<details>
-<summary>以前の版の貢献記録</summary>
-
-### [02](RESEARCH.md#ja) · OpenAI Codex · `gpt-6.3-astra` · `ultra`
-
-研究者が比較設計を提案した。主セッションが5言語の文書を作成し、例とリンクを検証した。同じ設定の補助セッション1件が用語と分析単位を照合した。内部点検の段階であり、独立した学術的検証と翻訳の監修はまだ行われていない。
-
-### [01](RESEARCH.md#ja) · OpenAI Codex · `gpt-6.3-astra` · `ultra`
-
-主セッションがリポジトリの設定、例の実装と検証を担当した。同じ設定の補助セッション 1 件が 5 言語の README を執筆した。独立した学術的な査読と翻訳の監修はまだ行われていない。
-
 </details>
+
+[トップページと索引](RESEARCH.md#ja) · OpenAI Codex `gpt-6.3-astra` (`high`) · 独立検証なし
