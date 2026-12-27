@@ -33,6 +33,14 @@ python -B examples/minimal/check.py
 python -B examples/mean-and-rank/check.py
 ```
 
+## 같은 문장을 두 번 쓰면 유사도는 어떻게 달라질까?
+
+한 문장이 연구 질문과 자료를 모두 설명할 때, 자기 자신과의 비교 한 쌍을 빼는 방법과 그 문장을 양쪽에서 빼는 방법을 비교한다. [04 · 문장 하나를 빼는 것과 비교 한 쌍을 빼는 것은 다르다](examples/shared-sentence/README.md)
+
+```sh
+python -B examples/shared-sentence/check.py
+```
+
 ## 연구 자료와 기여
 
 [연구 방법](docs/methods.md#ko) · [자료 명세](docs/data.md#ko) · [연구 기록](RESEARCH.md#ko) · [인용 정보](CITATION.cff)
@@ -40,6 +48,12 @@ python -B examples/mean-and-rank/check.py
 [기여 절차](CONTRIBUTING.md#ko) · [이용 조건](LICENSING.md#ko) · [라이선스](LICENSE) · [AI 작업 지침](AGENTS.md)
 
 관련 저장소 · [wom-research](https://github.com/MOW-Basoon/wom-research) · [wom](https://github.com/MOW-Basoon/wom)
+
+### [04](RESEARCH.md#ko) · 출처와 검토 범위
+
+OpenAI Codex Desktop 0.180.0-alpha.5.1 · `gpt-6.3-astra` · `ultra` — 산식·예제 구현, 다섯 언어 문서와 자체 검사. 같은 설정의 별도 대화에서 기초 분석을 검산했다.
+
+Anthropic Claude Code · `claude-opus-5-6` · `high` — 기초 분석을 검토했다. 두 검토는 이 예제와 번역의 공개 심사가 아니다. 사람의 학술 검토와 번역 감수는 없었다.
 
 ### [03](RESEARCH.md#ko) · 기여와 검토 범위
 

@@ -33,6 +33,14 @@ python -B examples/minimal/check.py
 python -B examples/mean-and-rank/check.py
 ```
 
+## 一つの文が二つの役割を持つと類似度はどう変わるか
+
+一つの文が研究上の問いとデータの両方を説明するとき、同じ位置の文どうしの組だけを除く方法と、その文を両方のリストから除く方法を比較する。 [04 · 文の組を除く場合と文そのものを除く場合](examples/shared-sentence/README.ja.md)
+
+```sh
+python -B examples/shared-sentence/check.py
+```
+
 ## 研究資料と参加方法
 
 [研究方法](docs/methods.md#ja) · [データ仕様](docs/data.md#ja) · [研究記録](RESEARCH.md#ja) · [引用情報](CITATION.cff)
@@ -40,6 +48,12 @@ python -B examples/mean-and-rank/check.py
 [貢献の手順](CONTRIBUTING.md#ja) · [利用条件](LICENSING.md#ja) · [ライセンス](LICENSE) · [AI エージェント向けの指針](AGENTS.md)
 
 関連リポジトリ · [wom-research](https://github.com/MOW-Basoon/wom-research) · [wom](https://github.com/MOW-Basoon/wom)
+
+### [04](RESEARCH.md#ja) · 出典と検証範囲
+
+OpenAI Codex Desktop 0.180.0-alpha.5.1 · `gpt-6.3-astra` · `ultra` — 計算方法と例の実装、五言語の文書作成、自己検査。 同一設定の別の対話で基礎分析を検算した。
+
+Anthropic Claude Code · `claude-opus-5-6` · `high` — 基礎分析を検討した。 いずれもこの例や翻訳の公開審査ではない。人による学術的査読と翻訳監修は受けていない。
 
 ### [03](RESEARCH.md#ja) · 貢献と検討の範囲
 

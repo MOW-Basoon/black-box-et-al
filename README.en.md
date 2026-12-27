@@ -33,6 +33,14 @@ Can the nearest neighbor change while mean similarity stays the same? [Two count
 python -B examples/mean-and-rank/check.py
 ```
 
+## What happens when one sentence serves two roles?
+
+When a sentence describes both the research question and the data, compare removing one self-pair with removing the sentence from both lists. [04 · Removing a pair and removing a sentence answer different questions](examples/shared-sentence/README.en.md)
+
+```sh
+python -B examples/shared-sentence/check.py
+```
+
 ## Research and contributions
 
 [Methods](docs/methods.md#en) · [Data specification](docs/data.md#en) · [Research record](RESEARCH.md#en) · [Citation](CITATION.cff)
@@ -40,6 +48,12 @@ python -B examples/mean-and-rank/check.py
 [Contributing](CONTRIBUTING.md#en) · [Licensing](LICENSING.md#en) · [License](LICENSE) · [AI agent instructions](AGENTS.md)
 
 Related repositories · [wom-research](https://github.com/MOW-Basoon/wom-research) · [wom](https://github.com/MOW-Basoon/wom)
+
+### [04](RESEARCH.md#en) · Sources and review
+
+OpenAI Codex Desktop 0.180.0-alpha.5.1 · `gpt-6.3-astra` · `ultra` — Calculation, example code, five language editions and self-checks. A separate conversation with the same settings checked the underlying analysis.
+
+Anthropic Claude Code · `claude-opus-5-6` · `high` — Reviewed the underlying analysis. Neither review assessed this example or its translations for publication. There was no human scholarly or translation review.
 
 ### [03](RESEARCH.md#en) · Contributions and scope of review
 

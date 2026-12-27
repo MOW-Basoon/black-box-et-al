@@ -6,6 +6,8 @@ Read [methods](docs/methods.md#en) and [data](docs/data.md#en). Separate observe
 
 Run `python -B examples/minimal/check.py` with Python 3.10+ from the repository root. B remains cited, C leads the similarity ranking, and the status of C changes from absent to unknown when coverage is incomplete.
 
+For sentence overlap, start with the [worked example](examples/shared-sentence/README.en.md) and the [version 1 case table](examples/shared-sentence/cases.tsv). Run `python -B examples/shared-sentence/check.py` from the repository root. Check the position identifiers, pair counts and means. For B, removing only the self-pair yields zero while dropping the shared position leaves no pairs (`NA`). Keep synthetic checks separate from claims about papers.
+
 ## 역할 전환 / Role assignment
 
 - The researcher's latest assignment controls this task. Either tool can implement or review. A new assignment supersedes an old handoff. “역할 교대” swaps the last confirmed pair. Without a known pair, ask only which role is missing. A topic alone starts source mapping and analysis. Keep unpublished drafts in a local private directory. Never assume another model participated or send material to it without authorization.

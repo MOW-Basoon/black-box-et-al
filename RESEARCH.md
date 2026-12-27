@@ -6,6 +6,16 @@
 
 ## 한국어 · 연구 기록
 
+### 04 · 2026-12-27
+
+[같은 문장을 두 번 쓰면 유사도는 어떻게 달라질까?](examples/shared-sentence/README.md) · [check.py](examples/shared-sentence/check.py)
+
+한 문장이 연구 질문과 자료를 모두 설명할 때, 자기 자신과의 비교 한 쌍을 빼는 방법과 그 문장을 양쪽에서 빼는 방법을 비교한다. 이 예제는 같은 논문 안에서 문장별 코사인을 평균한다. 문장을 먼저 이어 붙인 벡터의 유사도, 논문 간 이웃, 인용 격차나 인과효과는 측정하지 않는다. 사람의 독립 판정도 없다.
+
+OpenAI Codex Desktop 0.180.0-alpha.5.1 · `gpt-6.3-astra` · `ultra` — 산식·예제 구현, 다섯 언어 문서와 자체 검사. 같은 설정의 별도 대화에서 기초 분석을 검산했다.
+
+Anthropic Claude Code · `claude-opus-5-6` · `high` — 기초 분석을 검토했다. 두 검토는 이 예제와 번역의 공개 심사가 아니다. 사람의 학술 검토와 번역 감수는 없었다.
+
 ### 03 · 2026-12-27
 
 두 합성 반례로 전체 평균 유사도를 쓰는 사후 추정 오차와 이웃 선택을 구분했다. 점수를 먼저 평균한 순위와 배치마다 1위를 센 결과도 대조했다. 같은 부호가 공통 기준에서 같은 방향의 변화를 뜻하는지 확인했다. 실제 논문의 결과는 포함하지 않았다.
@@ -41,6 +51,16 @@ OpenAI Codex · `gpt-6.3-astra` · `ultra`
 <a name="en"></a>
 
 ## English · Research record
+
+### 04 · 2026-12-27
+
+[What happens when one sentence serves two roles?](examples/shared-sentence/README.en.md) · [check.py](examples/shared-sentence/check.py)
+
+When a sentence describes both the research question and the data, compare removing one self-pair with removing the sentence from both lists. This example averages sentence-level cosines within a paper. It does not measure the cosine of concatenated texts, neighbors across papers, citation gaps or causal effects. No independent human judgments were collected.
+
+OpenAI Codex Desktop 0.180.0-alpha.5.1 · `gpt-6.3-astra` · `ultra` — Calculation, example code, five language editions and self-checks. A separate conversation with the same settings checked the underlying analysis.
+
+Anthropic Claude Code · `claude-opus-5-6` · `high` — Reviewed the underlying analysis. Neither review assessed this example or its translations for publication. There was no human scholarly or translation review.
 
 ### 03 · 2026-12-27
 
@@ -78,6 +98,16 @@ The researcher chose the topic and publication scope. The lead session set up th
 
 ## 日本語 · 研究記録
 
+### 04 · 2026-12-27
+
+[一つの文が二つの役割を持つと類似度はどう変わるか](examples/shared-sentence/README.ja.md) · [check.py](examples/shared-sentence/check.py)
+
+一つの文が研究上の問いとデータの両方を説明するとき、同じ位置の文どうしの組だけを除く方法と、その文を両方のリストから除く方法を比較する。 ここで求めるのは一つの論文内での文ごとのコサイン類似度の平均である。連結した文章の類似度、論文間の近傍関係、被引用数の差、因果効果は測定しない。人による独立した判定もない。
+
+OpenAI Codex Desktop 0.180.0-alpha.5.1 · `gpt-6.3-astra` · `ultra` — 計算方法と例の実装、五言語の文書作成、自己検査。 同一設定の別の対話で基礎分析を検算した。
+
+Anthropic Claude Code · `claude-opus-5-6` · `high` — 基礎分析を検討した。 いずれもこの例や翻訳の公開審査ではない。人による学術的査読と翻訳監修は受けていない。
+
 ### 03 · 2026-12-27
 
 二つの合成例で、候補全体との平均類似度を用いた事後的な推定誤差と近傍の選択を区別した。得点の期待値による順位と、各配置で首位になった回数を比較した。符号が同じとき、共通の基準から見た変化の向きも一致するかを確認した。実在の論文についての結果は含めていない。
@@ -114,6 +144,16 @@ OpenAI Codex · `gpt-6.3-astra` · `ultra`
 
 ## Español · Registro de investigación
 
+### 04 · 2026-12-27
+
+[¿Qué cambia cuando una oración cumple dos funciones?](examples/shared-sentence/README.es.md) · [check.py](examples/shared-sentence/check.py)
+
+Si una oración describe la pregunta de investigación y los datos, se puede excluir solo el par que la compara consigo misma o eliminarla de ambas listas. El ejemplo calcula la media de las similitudes del coseno entre oraciones de un mismo artículo. No mide la similitud de textos concatenados, la vecindad entre artículos, las diferencias de citas recibidas ni efectos causales. No hubo evaluaciones humanas independientes.
+
+OpenAI Codex Desktop 0.180.0-alpha.5.1 · `gpt-6.3-astra` · `ultra` — Cálculo, programación del ejemplo, cinco versiones lingüísticas y comprobaciones propias. Otra conversación con la misma configuración comprobó el análisis de base.
+
+Anthropic Claude Code · `claude-opus-5-6` · `high` — Revisó el análisis de base. Ninguna de las dos revisiones evaluó este ejemplo o sus traducciones para su publicación. No hubo revisión académica ni lingüística por personas.
+
 ### 03 · 2026-12-27
 
 Dos contraejemplos sintéticos distinguen el error de estimación retrospectiva basado en la similitud media con todos los candidatos y la elección del vecino. Comparamos la clasificación por puntuación esperada con la frecuencia de primeros puestos entre asignaciones. También comprobamos si la coincidencia de signos implica un cambio en el mismo sentido respecto de una referencia común. No se incluyen resultados empíricos.
@@ -149,6 +189,16 @@ La persona responsable de la investigación eligió el tema y el alcance de la p
 <a name="pt-br"></a>
 
 ## Português (Brasil) · Registro de pesquisa
+
+### 04 · 2026-12-27
+
+[O que muda quando uma frase cumpre duas funções?](examples/shared-sentence/README.pt-BR.md) · [check.py](examples/shared-sentence/check.py)
+
+Quando uma frase descreve a pergunta de pesquisa e os dados, podemos excluir apenas o par que compara a frase com ela mesma ou retirá-la das duas listas. O exemplo calcula a média das similaridades de cosseno entre frases do mesmo artigo. Não mede a similaridade de textos concatenados, a vizinhança entre artigos, as diferenças nas contagens de citações recebidas nem efeitos causais. Não houve avaliações humanas independentes.
+
+OpenAI Codex Desktop 0.180.0-alpha.5.1 · `gpt-6.3-astra` · `ultra` — Cálculo, implementação do exemplo, documentação em cinco idiomas e verificações próprias. Outra conversa com a mesma configuração conferiu a análise de base.
+
+Anthropic Claude Code · `claude-opus-5-6` · `high` — Revisou a análise de base. Nenhuma das duas revisões avaliou este exemplo ou as traduções para publicação. Não houve revisão acadêmica nem linguística por pessoas.
 
 ### 03 · 2026-12-27
 

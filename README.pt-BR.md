@@ -33,6 +33,14 @@ O vizinho mais próximo pode mudar sem que a similaridade média mude? [Dois con
 python -B examples/mean-and-rank/check.py
 ```
 
+## O que muda quando uma frase cumpre duas funções?
+
+Quando uma frase descreve a pergunta de pesquisa e os dados, podemos excluir apenas o par que compara a frase com ela mesma ou retirá-la das duas listas. [04 · Excluir um par e retirar uma frase respondem a perguntas diferentes](examples/shared-sentence/README.pt-BR.md)
+
+```sh
+python -B examples/shared-sentence/check.py
+```
+
 ## Pesquisa e contribuições
 
 [Métodos](docs/methods.md#pt-br) · [Especificação dos dados](docs/data.md#pt-br) · [Registro da pesquisa](RESEARCH.md#pt-br) · [Como citar](CITATION.cff)
@@ -40,6 +48,12 @@ python -B examples/mean-and-rank/check.py
 [Como contribuir](CONTRIBUTING.md#pt-br) · [Condições de uso](LICENSING.md#pt-br) · [Licença](LICENSE) · [Instruções para agentes de IA](AGENTS.md)
 
 Repositórios relacionados · [wom-research](https://github.com/MOW-Basoon/wom-research) · [wom](https://github.com/MOW-Basoon/wom)
+
+### [04](RESEARCH.md#pt-br) · Fontes e escopo da revisão
+
+OpenAI Codex Desktop 0.180.0-alpha.5.1 · `gpt-6.3-astra` · `ultra` — Cálculo, implementação do exemplo, documentação em cinco idiomas e verificações próprias. Outra conversa com a mesma configuração conferiu a análise de base.
+
+Anthropic Claude Code · `claude-opus-5-6` · `high` — Revisou a análise de base. Nenhuma das duas revisões avaliou este exemplo ou as traduções para publicação. Não houve revisão acadêmica nem linguística por pessoas.
 
 ### [03](RESEARCH.md#pt-br) · Contribuições e escopo da revisão
 

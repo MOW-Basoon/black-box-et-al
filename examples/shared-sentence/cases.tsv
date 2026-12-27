@@ -1,0 +1,4 @@
+case	question	data	all_n	all_mean	off_n	off_mean	drop_n	drop_mean
+A	a,b	a,c	4	3/5	3	7/15	1	4/5
+B	a,b	a	2	1/2	1	0	0	NA
+C	a	a,d	2	1	1	1	0	NA

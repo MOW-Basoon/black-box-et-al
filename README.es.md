@@ -33,6 +33,14 @@ Una cita por sí sola no demuestra que se esté de acuerdo con una afirmación. 
 python -B examples/mean-and-rank/check.py
 ```
 
+## ¿Qué cambia cuando una oración cumple dos funciones?
+
+Si una oración describe la pregunta de investigación y los datos, se puede excluir solo el par que la compara consigo misma o eliminarla de ambas listas. [04 · Excluir un par y eliminar una oración responden a preguntas distintas](examples/shared-sentence/README.es.md)
+
+```sh
+python -B examples/shared-sentence/check.py
+```
+
 ## Investigación y contribuciones
 
 [Métodos](docs/methods.md#es) · [Especificación de los datos](docs/data.md#es) · [Registro de investigación](RESEARCH.md#es) · [Cómo citar](CITATION.cff)
@@ -40,6 +48,12 @@ python -B examples/mean-and-rank/check.py
 [Cómo contribuir](CONTRIBUTING.md#es) · [Condiciones de uso](LICENSING.md#es) · [Licencia](LICENSE) · [Instrucciones para agentes de IA](AGENTS.md)
 
 Repositorios relacionados · [wom-research](https://github.com/MOW-Basoon/wom-research) · [wom](https://github.com/MOW-Basoon/wom)
+
+### [04](RESEARCH.md#es) · Fuentes y alcance de la revisión
+
+OpenAI Codex Desktop 0.180.0-alpha.5.1 · `gpt-6.3-astra` · `ultra` — Cálculo, programación del ejemplo, cinco versiones lingüísticas y comprobaciones propias. Otra conversación con la misma configuración comprobó el análisis de base.
+
+Anthropic Claude Code · `claude-opus-5-6` · `high` — Revisó el análisis de base. Ninguna de las dos revisiones evaluó este ejemplo o sus traducciones para su publicación. No hubo revisión académica ni lingüística por personas.
 
 ### [03](RESEARCH.md#es) · Contribuciones y alcance de la revisión
 
