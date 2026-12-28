@@ -6,6 +6,10 @@
 
 ## 한국어 · 연구 기록
 
+### 저장소 이전 · 2026-12-28
+
+연구자의 결정으로 저장소를 Metasociology로 옮겼다. OpenAI Codex `gpt-6.3-astra` (`ultra`)가 이전과 주소·인용 정보 갱신, 다섯 언어 문서 수정 및 자체 점검을 맡았다. 같은 설정의 보조 세션이 이전 전 링크를 조사했다. 연구 결과는 그대로다.
+
 ### 의미망에서 이웃의 범위와 피인용 격차 · 2026-12-28
 
 분석 시간을 줄여 같은 자료로 더 다양한 질문을 검토하고자 한다. 기존 도구로 인용망과 의미망을 먼저 비교하고, 이후 wom으로 같은 분석을 표현해 어떤 전제를 추가로 검사할 수 있는지 살펴볼 수 있다.
@@ -83,6 +87,10 @@ OpenAI Codex · `gpt-6.3-astra` · `ultra`
 <a name="en"></a>
 
 ## English · Research record
+
+### Repository transfer · 2026-12-28
+
+The researcher chose to move this repository to Metasociology. OpenAI Codex `gpt-6.3-astra` (`ultra`) handled the transfer, link and citation updates, edits in five languages and self-checks. A supporting session with the same settings inspected the links before the move. Research results are unchanged.
 
 ### Neighborhoods in semantic networks and citation gaps · 2026-12-28
 
@@ -162,6 +170,10 @@ The researcher chose the topic and publication scope. The lead session set up th
 
 ## 日本語 · 研究記録
 
+### リポジトリの移管 · 2026-12-28
+
+研究者の決定により、リポジトリを Metasociology に移管した。OpenAI Codex `gpt-6.3-astra`（`ultra`）が移管、リンクと引用情報の更新、5言語版の編集、自己点検を担当した。同じ設定の補助セッションが移管前のリンクを調べた。研究結果に変更はない。
+
 ### 意味ネットワークにおける近傍の範囲と被引用数の差 · 2026-12-28
 
 分析時間を短縮し、同じデータからより多様な問いを検討する。まず既存のツールで引用ネットワークと意味ネットワークを比較し、後に同じ分析を wom で記述して、どのような前提を追加で検証できるかを調べられる。
@@ -240,6 +252,10 @@ OpenAI Codex · `gpt-6.3-astra` · `ultra`
 
 ## Español · Registro de investigación
 
+### Traslado del repositorio · 2026-12-28
+
+Por decisión de la persona responsable de la investigación, se transfirió el repositorio a Metasociology. OpenAI Codex `gpt-6.3-astra` (`ultra`) realizó la transferencia, actualizó los enlaces y los datos de citación, editó las cinco versiones y efectuó comprobaciones propias. Una sesión de apoyo con la misma configuración examinó los enlaces antes del traslado. Los resultados de investigación no han cambiado.
+
 ### Vecindad en las redes semánticas y diferencias en el número de citas · 2026-12-28
 
 Reducir el tiempo de análisis permite abordar más preguntas con los mismos datos. Podemos comparar primero las redes de citas y las redes semánticas con herramientas existentes y después expresar el análisis en wom para determinar qué supuestos adicionales pueden verificarse.
@@ -317,6 +333,10 @@ La persona responsable de la investigación eligió el tema y el alcance de la p
 <a name="pt-br"></a>
 
 ## Português (Brasil) · Registro de pesquisa
+
+### Transferência do repositório · 2026-12-28
+
+Por decisão da pessoa responsável pela pesquisa, o repositório foi transferido para Metasociology. O OpenAI Codex `gpt-6.3-astra` (`ultra`) realizou a transferência, atualizou os links e os dados de citação, editou as cinco versões e fez as próprias verificações. Uma sessão de apoio com a mesma configuração examinou os links antes da transferência. Os resultados da pesquisa permanecem os mesmos.
 
 ### Vizinhança nas redes semânticas e diferenças no número de citações · 2026-12-28
 

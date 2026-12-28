@@ -6,7 +6,7 @@ Black Box et al. is a sociology of knowledge project. It compares citation links
 
 This repository contains the research design and synthetic examples. Empirical results have not been released.
 
-[Full index](INDEX.en.md) · [documents.tsv](documents.tsv) · [wom-research](https://github.com/MOW-Basoon/wom-research/blob/main/README.en.md) · [wom](https://github.com/MOW-Basoon/wom/blob/main/README.en.md)
+[Full index](INDEX.en.md) · [documents.tsv](documents.tsv) · [wom-research](https://github.com/Metasociology/wom-research/blob/main/README.en.md) · [wom](https://github.com/Metasociology/wom/blob/main/README.en.md) · [Words & Conditions](https://github.com/Metasociology/words-and-conditions/blob/main/README.en.md)
 
 ## Example
 
@@ -61,3 +61,5 @@ OpenAI Codex Desktop 0.180.0-alpha.5.1 · `gpt-6.3-astra` · `ultra` — Impleme
 </details>
 
 [README and index](RESEARCH.md#en) · OpenAI Codex `gpt-6.3-astra` (`high`) · No independent review
+
+The researcher chose to move this repository to Metasociology. OpenAI Codex `gpt-6.3-astra` (`ultra`) handled the transfer, link and citation updates, edits in five languages and self-checks. A supporting session with the same settings inspected the links before the move. Research results are unchanged.

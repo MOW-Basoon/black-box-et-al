@@ -6,7 +6,7 @@ Este projeto de sociologia do conhecimento compara a rede de citações com vár
 
 O repositório apresenta o desenho da pesquisa e exemplos sintéticos. Os resultados empíricos ainda não foram publicados.
 
-[Índice completo](INDEX.pt-BR.md) · [documents.tsv](documents.tsv) · [wom-research](https://github.com/MOW-Basoon/wom-research/blob/main/README.pt-BR.md) · [wom](https://github.com/MOW-Basoon/wom/blob/main/README.pt-BR.md)
+[Índice completo](INDEX.pt-BR.md) · [documents.tsv](documents.tsv) · [wom-research](https://github.com/Metasociology/wom-research/blob/main/README.pt-BR.md) · [wom](https://github.com/Metasociology/wom/blob/main/README.pt-BR.md) · [Words & Conditions](https://github.com/Metasociology/words-and-conditions/blob/main/README.pt-BR.md)
 
 ## Exemplo
 
@@ -61,3 +61,5 @@ OpenAI Codex Desktop 0.180.0-alpha.5.1 · `gpt-6.3-astra` · `ultra` — Impleme
 </details>
 
 [Página inicial e índice](RESEARCH.md#pt-br) · OpenAI Codex `gpt-6.3-astra` (`high`) · Sem revisão independente
+
+Por decisão da pessoa responsável pela pesquisa, o repositório foi transferido para Metasociology. O OpenAI Codex `gpt-6.3-astra` (`ultra`) realizou a transferência, atualizou os links e os dados de citação, editou as cinco versões e fez as próprias verificações. Uma sessão de apoio com a mesma configuração examinou os links antes da transferência. Os resultados da pesquisa permanecem os mesmos.

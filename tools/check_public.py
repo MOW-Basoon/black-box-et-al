@@ -182,7 +182,7 @@ def main():
     require(read("CLAUDE.md").strip() == "@AGENTS.md", "Agent instructions link")
     citation = read("CITATION.cff").splitlines()
     require({'cff-version: 1.2.0', 'type: software', 'license: Apache-2.0',
-             'repository-code: "https://github.com/MOW-Basoon/black-box-et-al"'} <= set(citation),
+             'repository-code: "https://github.com/Metasociology/black-box-et-al"'} <= set(citation),
             "Check citation metadata")
     n = sum(len(links(name, read(name))) for name in sorted(DOCUMENTS))
     print(f"Five editions, {len(DOCUMENTS)} documents, {n} local links, citation metadata passed")
