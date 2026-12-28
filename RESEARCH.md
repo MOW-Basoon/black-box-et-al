@@ -6,6 +6,14 @@
 
 ## 한국어 · 연구 기록
 
+### 의미망에서 이웃의 범위와 피인용 격차 · 2026-12-28
+
+분석 시간을 줄여 같은 자료로 더 다양한 질문을 검토하고자 한다. 기존 도구로 인용망과 의미망을 먼저 비교하고, 이후 wom으로 같은 분석을 표현해 어떤 전제를 추가로 검사할 수 있는지 살펴볼 수 있다.
+
+[비교안](docs/methods.md#ko)에서 한 논문의 피인용 횟수와 의미적 이웃들의 평균 피인용 횟수 사이의 차이를 구한다. 이를 확장해 인용망과 관찰 기간을 고정하고, 출발 논문의 피인용 횟수를 의미망에서 한 걸음 또는 두 걸음 이동한 뒤 도달하는 논문의 피인용 횟수 기댓값과 비교할 것을 제안한다. 매 단계에서 이웃을 같은 확률로 고른다. 여러 경로가 같은 논문에 이르면 각 경로의 확률을 더한다. 이웃이 없으면 그 지점에 머문다. 출발 논문으로 돌아오는 경우는 따로 보고한다.
+
+연구자가 방향을 정했다. OpenAI Codex `gpt-6.3-astra` (`high`)가 비교 방법을 제안하고 다섯 언어로 작성해 자체 점검했다. 새 비교는 실행 전이며 독립 검토와 사람의 번역 감수는 받지 않았다.
+
 ### 검증과 연구 생산성 · 2026-12-28
 
 반복 가능한 검증 절차를 코드로 옮기는 목적 중 하나는 한정된 시간과 계산 자원으로 더 많은 연구 질문을 엄밀하게 검토하는 것이다. 이를 평가하기 위해 검토를 마친 질문 수와 함께 검증 범위와 오류 검출 능력을 기록하기로 했다.
@@ -75,6 +83,14 @@ OpenAI Codex · `gpt-6.3-astra` · `ultra`
 <a name="en"></a>
 
 ## English · Research record
+
+### Neighborhoods in semantic networks and citation gaps · 2026-12-28
+
+Reducing the time needed for analysis lets us explore more questions with the same data. We can first compare citation and semantic networks with existing tools, then express the analysis in wom to identify additional assumptions we can check.
+
+Our [comparison](docs/methods.md#en) subtracts the mean citation count of a paper’s semantic neighbors from its own count. We propose holding the citation network and observation window fixed and comparing the paper’s count with the expected count at the end of a one-step or two-step walk on the semantic network. At each step we choose a neighbor uniformly. For a paper reachable by multiple routes, we sum the route probabilities. A walk stays put if there are no neighbors. We report returns to the starting paper separately.
+
+The researcher set the direction. OpenAI Codex `gpt-6.3-astra` (`high`) proposed the comparison, prepared all five language editions and checked its own work. The new comparison has not been run. This entry has had no independent review or human translation review.
 
 ### Verification and research productivity · 2026-12-28
 
@@ -146,6 +162,14 @@ The researcher chose the topic and publication scope. The lead session set up th
 
 ## 日本語 · 研究記録
 
+### 意味ネットワークにおける近傍の範囲と被引用数の差 · 2026-12-28
+
+分析時間を短縮し、同じデータからより多様な問いを検討する。まず既存のツールで引用ネットワークと意味ネットワークを比較し、後に同じ分析を wom で記述して、どのような前提を追加で検証できるかを調べられる。
+
+[比較案](docs/methods.md#ja)では、ある論文の被引用数から意味的に近い論文の平均被引用数を引く。拡張案では、引用ネットワークと観測期間を固定し、意味ネットワーク上を1歩または2歩進んだ先の被引用数の期待値と、出発点の論文の被引用数を比べる。各段階で隣接する論文を等確率で選び、複数の経路で同じ論文に到達する場合は経路の確率を合計する。隣接する論文がなければその場にとどまる。出発点に戻る場合は別に報告する。
+
+研究者が方針を定めた。OpenAI Codex `gpt-6.3-astra`（`high`） が比較方法を提案し、5言語版を作成して自己点検した。新たな比較は未実施であり、本項は独立した検証と人による翻訳の校閲を受けていない。
+
 ### 検証と研究の生産性 · 2026-12-28
 
 反復可能な検証手順をコードで記述する目的の一つは、限られた時間と計算資源で、より多くの研究課題を厳密に検討することにある。そこで、研究の生産性を評価する際には、検証範囲と誤りの検出能力も記録することにした。
@@ -216,6 +240,14 @@ OpenAI Codex · `gpt-6.3-astra` · `ultra`
 
 ## Español · Registro de investigación
 
+### Vecindad en las redes semánticas y diferencias en el número de citas · 2026-12-28
+
+Reducir el tiempo de análisis permite abordar más preguntas con los mismos datos. Podemos comparar primero las redes de citas y las redes semánticas con herramientas existentes y después expresar el análisis en wom para determinar qué supuestos adicionales pueden verificarse.
+
+La [comparación](docs/methods.md#es) resta del número de citas que recibe un artículo la media de las citas que reciben sus vecinos semánticos. Proponemos mantener fijas la red de citas y la ventana de observación y comparar el recuento del artículo inicial con el número esperado de citas del artículo al que se llega tras uno o dos pasos en la red semántica. En cada paso se elige un vecino al azar con igual probabilidad. Si varias rutas llevan al mismo artículo, se suman sus probabilidades. Si no hay vecinos, se permanece en el mismo artículo. Los retornos al punto de partida se presentan por separado.
+
+La persona responsable de la investigación fijó la orientación. OpenAI Codex `gpt-6.3-astra` (`high`) propuso el método de comparación, redactó las cinco versiones y revisó su propio trabajo. La nueva comparación está pendiente. Esta entrada no ha recibido una revisión independiente ni una revisión humana de las traducciones.
+
 ### Verificación y productividad de la investigación · 2026-12-28
 
 Uno de los objetivos de expresar en código las comprobaciones repetibles es examinar con rigor más preguntas de investigación con tiempo y recursos de cómputo limitados. Por ello decidimos evaluar la productividad junto con el alcance de la verificación y la capacidad de detectar errores.
@@ -285,6 +317,14 @@ La persona responsable de la investigación eligió el tema y el alcance de la p
 <a name="pt-br"></a>
 
 ## Português (Brasil) · Registro de pesquisa
+
+### Vizinhança nas redes semânticas e diferenças no número de citações · 2026-12-28
+
+Reduzir o tempo de análise permite investigar mais perguntas com os mesmos dados. Podemos comparar primeiro as redes de citações e as redes semânticas com as ferramentas disponíveis e depois expressar a análise em wom para identificar quais pressupostos adicionais podem ser verificados.
+
+A [comparação](docs/methods.md#pt-br) subtrai do número de citações recebidas por um artigo a média de citações recebidas por seus vizinhos semânticos. Propomos manter fixas a rede de citações e a janela de observação e comparar a contagem do artigo inicial com o número esperado de citações do artigo a que se chega após um ou dois passos na rede semântica. A cada passo, escolhe-se um vizinho com igual probabilidade. Se vários caminhos levam ao mesmo artigo, somam-se as probabilidades desses caminhos. Na ausência de vizinhos, permanece-se no mesmo artigo. Os retornos ao ponto de partida são apresentados separadamente.
+
+A pessoa responsável pela pesquisa definiu a orientação. OpenAI Codex `gpt-6.3-astra` (`high`) propôs o método de comparação, redigiu as cinco versões e revisou o próprio trabalho. A nova comparação ainda não foi realizada. Este registro não passou por revisão independente nem por revisão humana das traduções.
 
 ### Verificação e produtividade da pesquisa · 2026-12-28
 
