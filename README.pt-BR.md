@@ -26,7 +26,6 @@ Uma citação por si só não demonstra concordância. A diferença entre a orde
 
 ## Estudos
 
-- [Distinção entre a perspectiva de quem pesquisa e as evidências da pesquisa](RESEARCH.md#pt-br)
 - [Métodos](docs/methods.md#pt-br)
 - [Especificação dos dados](docs/data.md#pt-br)
 - [Mesmo erro, vizinhos diferentes](examples/mean-and-rank/README.pt-BR.md)

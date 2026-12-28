@@ -26,7 +26,6 @@ Una cita por sí sola no demuestra acuerdo. La diferencia entre el orden de simi
 
 ## Estudios
 
-- [Distinción entre la perspectiva de quien investiga y la evidencia científica](RESEARCH.md#es)
 - [Métodos](docs/methods.md#es)
 - [Especificación de los datos](docs/data.md#es)
 - [El mismo error con vecinos distintos](examples/mean-and-rank/README.es.md)

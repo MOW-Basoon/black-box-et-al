@@ -26,7 +26,6 @@ python -B examples/minimal/check.py
 
 ## 研究資料
 
-- [研究者の視点と研究上の根拠の区別](RESEARCH.md#ja)
 - [研究方法](docs/methods.md#ja)
 - [データ仕様](docs/data.md#ja)
 - [同じ推定誤差でも最近傍の論文は変わる](examples/mean-and-rank/README.ja.md)
