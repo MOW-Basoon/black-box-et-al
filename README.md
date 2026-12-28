@@ -26,6 +26,7 @@ python -B examples/minimal/check.py
 
 ## 연구 자료
 
+- [연구자의 관점과 연구 근거의 구분](RESEARCH.md#ko)
 - [연구 방법](docs/methods.md#ko)
 - [자료 명세](docs/data.md#ko)
 - [같은 오차, 다른 이웃](examples/mean-and-rank/README.md)

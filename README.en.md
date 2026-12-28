@@ -26,6 +26,7 @@ A citation alone does not establish agreement. A difference between similarity a
 
 ## Research
 
+- [Distinguishing the researcher’s perspective from research evidence](RESEARCH.md#en)
 - [Methods](docs/methods.md#en)
 - [Data specification](docs/data.md#en)
 - [Same error, different neighbors](examples/mean-and-rank/README.en.md)
