@@ -4,6 +4,8 @@
 
 [README](README.pt-BR.md) · [documents.tsv](documents.tsv) · [Métodos](docs/methods.md#pt-br) · [Especificação dos dados](docs/data.md#pt-br)
 
+[Rede de funções das citações · Proposta de pesquisa](docs/methods.md#pt-br)
+
 ## Exemplo
 
 - [Completude da lista de referências e ordem de similaridade](examples/minimal/check.py) · [input.json](examples/minimal/input.json)

@@ -4,6 +4,8 @@
 
 [README](README.md) · [documents.tsv](documents.tsv) · [연구 방법](docs/methods.md#ko) · [자료 명세](docs/data.md#ko)
 
+[인용 기능망 · 설계안](docs/methods.md#ko)
+
 ## 예제
 
 - [인용 목록의 완전성과 유사도 순위](examples/minimal/check.py) · [input.json](examples/minimal/input.json)

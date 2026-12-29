@@ -2,7 +2,7 @@
 
 [한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
-同じ論文集合について、引用ネットワークと複数の意味的類似度ネットワークを比較する知識社会学の研究である。論文全文に基づく類似度と、言語モデルで区分した研究課題・理論・方法・結論ごとの類似度を比較する。
+同じ論文集合について、引用ネットワークと複数の意味的類似度ネットワークを比較する知識社会学の研究である。論文全文に基づく類似度と、言語モデルで区分した研究課題・理論・方法・結論ごとの類似度を比較する。第三の層として、先行研究のどの部分をどう扱うかを記録する引用機能ネットワークを設計している。
 
 研究計画と合成データによる例を公開している。実証分析の結果は未公開である。
 
@@ -25,6 +25,15 @@ python -B examples/minimal/check.py
 [Python](examples/minimal/check.py) · [input.json](examples/minimal/input.json)
 
 ## 研究資料
+
+[引用機能ネットワーク · 設計案](docs/methods.md#ja) — 論文AがBの方法を用いながらBの結論に反論するとき、両論文はどの点で近いのか。
+
+<details>
+<summary>設計案への貢献と検証範囲</summary>
+
+OpenAI Codex `gpt-6.3-astra` の分担は、設計への助言と公開範囲の確認（`ultra`）、原典の照合・執筆・5言語版の作成と自己点検（`high`）、調整と版管理の担当（`medium`）である。助言者は独立した査読者ではない。同じモデルを使う別の検証担当（`ultra`）が反例の事前点検、原典との照合、固定した文面の確認を担う。本版では人による監修もClaudeによる検証も行っていない。
+
+</details>
 
 - [研究方法](docs/methods.md#ja)
 - [データ仕様](docs/data.md#ja)

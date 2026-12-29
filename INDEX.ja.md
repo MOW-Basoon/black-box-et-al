@@ -4,6 +4,8 @@
 
 [README](README.ja.md) · [documents.tsv](documents.tsv) · [研究方法](docs/methods.md#ja) · [データ仕様](docs/data.md#ja)
 
+[引用機能ネットワーク · 設計案](docs/methods.md#ja)
+
 ## 実行例
 
 - [参考文献リストの完全性と類似度の順位](examples/minimal/check.py) · [input.json](examples/minimal/input.json)

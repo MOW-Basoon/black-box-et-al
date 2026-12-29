@@ -6,6 +6,12 @@
 
 ## 한국어 · 연구 기록
 
+### 인용 기능망 · 2026-12-29
+
+[인용 기능망 · 설계안](docs/methods.md#ko) — 논문 A가 B의 방법을 쓰면서 B의 결론은 반박한다면, 두 논문은 어떤 점에서 가까울까? 연구자가 세 번째 층과 관계의 예를 제안했다. 같은 논문 쌍에서도 대목별로 쓰임이 다르므로 한 가지 대표 기능을 정하는 대신 근거를 각각 남긴다. 설계 단계이며 구현과 실증 검증은 아직이다.
+
+OpenAI Codex `gpt-6.3-astra` 기여 범위는 구상 자문과 공개 범위 확인(`ultra`), 원전 대조·설계 문서 작성·다섯 언어 번역 및 자체 검사(`high`), 조율과 버전 관리 담당(`medium`)이다. 자문은 독립 검토에 해당하지 않는다. 같은 모델의 별도 검토자(`ultra`)는 사전 반례 점검, 원전 대조와 고정 문안 검토를 맡는다. 이번 판은 사람 감수와 Claude 검토를 거치지 않았다.
+
 ### 저장소 이전 · 2026-12-28
 
 연구자의 결정으로 저장소를 Metasociology로 옮겼다. OpenAI Codex `gpt-6.3-astra` (`ultra`)가 이전과 주소·인용 정보 갱신, 다섯 언어 문서 수정 및 자체 점검을 맡았다. 같은 설정의 보조 세션이 이전 전 링크를 조사했다. 연구 결과는 그대로다.
@@ -87,6 +93,12 @@ OpenAI Codex · `gpt-6.3-astra` · `ultra`
 <a name="en"></a>
 
 ## English · Research record
+
+### Citation Function Network · 2026-12-29
+
+[Citation Function Network · Design proposal](docs/methods.md#en) — If paper A uses B’s method but disputes B’s conclusion, in what respect are they close? The researcher proposed the third layer and examples of relations. Since one citing paper can use the same work differently across passages, we keep separate evidence for each role. Implementation and empirical tests remain pending.
+
+OpenAI Codex `gpt-6.3-astra` contributions cover design advice and release scope (`ultra`), source comparison, drafting, five language editions and self-checks (`high`), and responsibility for coordination and version control (`medium`). The adviser was not an independent reviewer. A separate reviewer using the same model (`ultra`) is responsible for checking counterexamples in advance, comparing primary sources and reviewing the frozen text. Neither a human nor Claude reviewed this edition.
 
 ### Repository transfer · 2026-12-28
 
@@ -170,6 +182,12 @@ The researcher chose the topic and publication scope. The lead session set up th
 
 ## 日本語 · 研究記録
 
+### 引用機能ネットワーク · 2026-12-29
+
+[引用機能ネットワーク · 設計案](docs/methods.md#ja) — 論文AがBの方法を用いながらBの結論に反論するとき、両論文はどの点で近いのか。 研究者が第3の層と関係の例を提案した。同じ論文の組でも箇所によって役割が異なるため、それぞれの根拠を残す。設計段階であり、実装と実証的検証は未実施である。
+
+OpenAI Codex `gpt-6.3-astra` の分担は、設計への助言と公開範囲の確認（`ultra`）、原典の照合・執筆・5言語版の作成と自己点検（`high`）、調整と版管理の担当（`medium`）である。助言者は独立した査読者ではない。同じモデルを使う別の検証担当（`ultra`）が反例の事前点検、原典との照合、固定した文面の確認を担う。本版では人による監修もClaudeによる検証も行っていない。
+
 ### リポジトリの移管 · 2026-12-28
 
 研究者の決定により、リポジトリを Metasociology に移管した。OpenAI Codex `gpt-6.3-astra`（`ultra`）が移管、リンクと引用情報の更新、5言語版の編集、自己点検を担当した。同じ設定の補助セッションが移管前のリンクを調べた。研究結果に変更はない。
@@ -252,6 +270,12 @@ OpenAI Codex · `gpt-6.3-astra` · `ultra`
 
 ## Español · Registro de investigación
 
+### Red de funciones de las citas · 2026-12-29
+
+[Red de funciones de las citas · Propuesta de diseño](docs/methods.md#es) — Si el artículo A utiliza el método de B y a la vez rebate su conclusión, ¿en qué se parecen? La persona responsable de la investigación propuso la tercera capa y ejemplos de relaciones. Una misma pareja de artículos puede cumplir funciones distintas según el pasaje. Conservamos las pruebas de cada una. El diseño está pendiente de implementación y validación empírica.
+
+OpenAI Codex `gpt-6.3-astra` participó en el asesoramiento sobre el diseño y el alcance de la publicación (`ultra`), el cotejo de fuentes, la redacción, las cinco versiones lingüísticas y las comprobaciones propias (`high`), y se encarga de la coordinación y el control de versiones (`medium`). El asesoramiento no constituye una revisión independiente. La revisión a cargo de otra instancia del mismo modelo (`ultra`) abarca la comprobación previa de contraejemplos, el cotejo de fuentes primarias y el examen del texto fijado. Esta versión no ha pasado por revisión humana ni por una revisión de Claude.
+
 ### Traslado del repositorio · 2026-12-28
 
 Por decisión de la persona responsable de la investigación, se transfirió el repositorio a Metasociology. OpenAI Codex `gpt-6.3-astra` (`ultra`) realizó la transferencia, actualizó los enlaces y los datos de citación, editó las cinco versiones y efectuó comprobaciones propias. Una sesión de apoyo con la misma configuración examinó los enlaces antes del traslado. Los resultados de investigación no han cambiado.
@@ -333,6 +357,12 @@ La persona responsable de la investigación eligió el tema y el alcance de la p
 <a name="pt-br"></a>
 
 ## Português (Brasil) · Registro de pesquisa
+
+### Rede de funções das citações · 2026-12-29
+
+[Rede de funções das citações · Proposta de pesquisa](docs/methods.md#pt-br) — Se o artigo A usa o método de B e contesta sua conclusão, em que sentido eles se aproximam? A pessoa responsável pela pesquisa propôs a terceira camada e exemplos de relações. Como um mesmo par de artigos pode ter funções distintas em passagens diferentes, preservamos as evidências de cada uma. A implementação e a validação empírica ainda estão pendentes.
+
+O OpenAI Codex `gpt-6.3-astra` participou da orientação sobre o desenho e da delimitação do escopo de publicação (`ultra`), do cotejo das fontes, da redação, das cinco versões linguísticas e das verificações próprias (`high`), com responsabilidade pela coordenação e pelo controle de versões no nível `medium`. A orientação não constitui revisão independente. Outra instância do mesmo modelo (`ultra`) é responsável pela verificação prévia de contraexemplos, pelo cotejo das fontes primárias e pela revisão do texto fixado. Esta versão não passou por revisão humana nem por revisão do Claude.
 
 ### Transferência do repositório · 2026-12-28
 

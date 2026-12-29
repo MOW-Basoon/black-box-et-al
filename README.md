@@ -2,7 +2,7 @@
 
 [한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
-같은 논문 집합에서 인용망과 여러 의미 유사도망을 비교하는 지식사회학 연구다. 논문 전문으로 구한 유사도와 언어 모델로 구분한 연구 질문·이론·방법·결론별 유사도가 인용 관계와 어떻게 달라지는지 살펴본다.
+같은 논문 집합에서 인용망과 여러 의미 유사도망을 비교하는 지식사회학 연구다. 논문 전문으로 구한 유사도와 언어 모델로 구분한 연구 질문·이론·방법·결론별 유사도가 인용 관계와 어떻게 달라지는지 살펴본다. 세 번째 층으로, 인용한 논문이 선행연구의 무엇을 어떻게 쓰는지 기록하는 인용 기능망을 설계하고 있다.
 
 공개 자료는 연구 설계와 합성 예제다. 실증 분석 결과는 아직 공개하지 않았다.
 
@@ -25,6 +25,15 @@ python -B examples/minimal/check.py
 [Python](examples/minimal/check.py) · [input.json](examples/minimal/input.json)
 
 ## 연구 자료
+
+[인용 기능망 · 설계안](docs/methods.md#ko) — 논문 A가 B의 방법을 쓰면서 B의 결론은 반박한다면, 두 논문은 어떤 점에서 가까울까?
+
+<details>
+<summary>설계안 기여와 검토 범위</summary>
+
+OpenAI Codex `gpt-6.3-astra` 기여 범위는 구상 자문과 공개 범위 확인(`ultra`), 원전 대조·설계 문서 작성·다섯 언어 번역 및 자체 검사(`high`), 조율과 버전 관리 담당(`medium`)이다. 자문은 독립 검토에 해당하지 않는다. 같은 모델의 별도 검토자(`ultra`)는 사전 반례 점검, 원전 대조와 고정 문안 검토를 맡는다. 이번 판은 사람 감수와 Claude 검토를 거치지 않았다.
+
+</details>
 
 - [연구 방법](docs/methods.md#ko)
 - [자료 명세](docs/data.md#ko)

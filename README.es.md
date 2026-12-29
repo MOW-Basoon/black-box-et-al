@@ -2,7 +2,7 @@
 
 [한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
-Este proyecto de sociología del conocimiento compara la red de citas con varias redes de similitud semántica para los mismos artículos. Se compara la similitud del texto completo con la de las preguntas de investigación, las teorías, los métodos y las conclusiones que distinguen los modelos de lenguaje.
+Este proyecto de sociología del conocimiento compara la red de citas con varias redes de similitud semántica para los mismos artículos. Se compara la similitud del texto completo con la de las preguntas de investigación, las teorías, los métodos y las conclusiones que distinguen los modelos de lenguaje. Se está diseñando una tercera capa, la red de funciones de las citas, para registrar qué partes de un trabajo previo retoma cada artículo y cómo las trata.
 
 Se publican el diseño del estudio y ejemplos sintéticos. Los resultados empíricos aún no se han publicado.
 
@@ -25,6 +25,15 @@ Una cita por sí sola no demuestra acuerdo. La diferencia entre el orden de simi
 [Python](examples/minimal/check.py) · [input.json](examples/minimal/input.json)
 
 ## Estudios
+
+[Red de funciones de las citas · Propuesta de diseño](docs/methods.md#es) — Si el artículo A utiliza el método de B y a la vez rebate su conclusión, ¿en qué se parecen?
+
+<details>
+<summary>Contribuciones y revisión de la propuesta</summary>
+
+OpenAI Codex `gpt-6.3-astra` participó en el asesoramiento sobre el diseño y el alcance de la publicación (`ultra`), el cotejo de fuentes, la redacción, las cinco versiones lingüísticas y las comprobaciones propias (`high`), y se encarga de la coordinación y el control de versiones (`medium`). El asesoramiento no constituye una revisión independiente. La revisión a cargo de otra instancia del mismo modelo (`ultra`) abarca la comprobación previa de contraejemplos, el cotejo de fuentes primarias y el examen del texto fijado. Esta versión no ha pasado por revisión humana ni por una revisión de Claude.
+
+</details>
 
 - [Métodos](docs/methods.md#es)
 - [Especificación de los datos](docs/data.md#es)

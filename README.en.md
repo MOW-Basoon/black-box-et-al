@@ -2,7 +2,7 @@
 
 [한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
-Black Box et al. is a sociology of knowledge project. It compares citation links with several semantic networks over the same papers. The study contrasts full-text similarity with similarity based on questions, theories, methods and conclusions identified by language models.
+Black Box et al. is a sociology of knowledge project. It compares citation links with several semantic networks over the same papers. The study contrasts full-text similarity with similarity based on questions, theories, methods and conclusions identified by language models. We are designing a third layer, the citation function network, to record which parts of earlier work a paper engages with and how.
 
 This repository contains the research design and synthetic examples. Empirical results have not been released.
 
@@ -25,6 +25,15 @@ A citation alone does not establish agreement. A difference between similarity a
 [Python](examples/minimal/check.py) · [input.json](examples/minimal/input.json)
 
 ## Research
+
+[Citation Function Network · Design proposal](docs/methods.md#en) — If paper A uses B’s method but disputes B’s conclusion, in what respect are they close?
+
+<details>
+<summary>Contributions and review of this proposal</summary>
+
+OpenAI Codex `gpt-6.3-astra` contributions cover design advice and release scope (`ultra`), source comparison, drafting, five language editions and self-checks (`high`), and responsibility for coordination and version control (`medium`). The adviser was not an independent reviewer. A separate reviewer using the same model (`ultra`) is responsible for checking counterexamples in advance, comparing primary sources and reviewing the frozen text. Neither a human nor Claude reviewed this edition.
+
+</details>
 
 - [Methods](docs/methods.md#en)
 - [Data specification](docs/data.md#en)

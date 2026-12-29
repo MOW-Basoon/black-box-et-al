@@ -2,7 +2,7 @@
 
 [한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
-Este projeto de sociologia do conhecimento compara a rede de citações com várias redes de similaridade semântica para os mesmos artigos. Compara a similaridade do texto integral com a das perguntas de pesquisa, das teorias, dos métodos e das conclusões que os modelos de linguagem identificam.
+Este projeto de sociologia do conhecimento compara a rede de citações com várias redes de similaridade semântica para os mesmos artigos. Compara a similaridade do texto integral com a das perguntas de pesquisa, das teorias, dos métodos e das conclusões que os modelos de linguagem identificam. Está em fase de desenho uma terceira camada, a rede de funções das citações, para registrar que partes de um trabalho anterior cada artigo aborda e de que modo.
 
 O repositório apresenta o desenho da pesquisa e exemplos sintéticos. Os resultados empíricos ainda não foram publicados.
 
@@ -25,6 +25,15 @@ Uma citação por si só não demonstra concordância. A diferença entre a orde
 [Python](examples/minimal/check.py) · [input.json](examples/minimal/input.json)
 
 ## Estudos
+
+[Rede de funções das citações · Proposta de pesquisa](docs/methods.md#pt-br) — Se o artigo A usa o método de B e contesta sua conclusão, em que sentido eles se aproximam?
+
+<details>
+<summary>Contribuições e revisão da proposta</summary>
+
+O OpenAI Codex `gpt-6.3-astra` participou da orientação sobre o desenho e da delimitação do escopo de publicação (`ultra`), do cotejo das fontes, da redação, das cinco versões linguísticas e das verificações próprias (`high`), com responsabilidade pela coordenação e pelo controle de versões no nível `medium`. A orientação não constitui revisão independente. Outra instância do mesmo modelo (`ultra`) é responsável pela verificação prévia de contraexemplos, pelo cotejo das fontes primárias e pela revisão do texto fixado. Esta versão não passou por revisão humana nem por revisão do Claude.
+
+</details>
 
 - [Métodos](docs/methods.md#pt-br)
 - [Especificação dos dados](docs/data.md#pt-br)

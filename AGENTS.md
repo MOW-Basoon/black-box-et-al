@@ -6,6 +6,8 @@ Start with [README](README.en.md), [contribution guidance](CONTRIBUTING.md#en), 
 
 Read [methods](docs/methods.md#en) and [data](docs/data.md#en). Separate observed citations, semantic similarity, stance and causal claims. Report model and corpus versions, training on citation data, eligibility, observation window and missing records. Keep synthetic checks and empirical results distinct.
 
+For the [Citation Function Network design](docs/methods.md#en), the `docs` row in [documents.tsv](documents.tsv) points to a shared guide. Select the language anchor matching the column (`ko`, `en`, `ja`, `es`, `pt-br`). Read the first design section with its [research record](RESEARCH.md#en). Keep each passage and cited work linked to its evidence, with object, function, stance and authorship distinct. Preserve unresolved attribution, repeated mentions and version boundaries. The proposal has no empirical release or implemented classifier. The example checks below do not validate its hypotheses.
+
 Run `python -B examples/minimal/check.py` with Python 3.10+ from the repository root. B remains cited, C leads the similarity ranking, and the status of C changes from absent to unknown when coverage is incomplete.
 
 For sentence overlap, start with the [worked example](examples/shared-sentence/README.en.md) and the [version 1 case table](examples/shared-sentence/cases.tsv). Run `python -B examples/shared-sentence/check.py` from the repository root. Check the position identifiers, pair counts and means. For B, removing only the self-pair yields zero while dropping the shared position leaves no pairs (`NA`). Keep synthetic checks separate from claims about papers.

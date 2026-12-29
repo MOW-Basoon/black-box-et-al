@@ -4,6 +4,8 @@
 
 [README](README.en.md) · [documents.tsv](documents.tsv) · [Methods](docs/methods.md#en) · [Data specification](docs/data.md#en)
 
+[Citation Function Network · Design proposal](docs/methods.md#en)
+
 ## Example
 
 - [Reference list completeness and similarity rank](examples/minimal/check.py) · [input.json](examples/minimal/input.json)
