@@ -6,7 +6,16 @@ Black Box et al. is a sociology of knowledge project. It compares citation links
 
 This repository contains the research design and synthetic examples. Empirical results have not been released.
 
-[Full index](INDEX.en.md) · [documents.tsv](documents.tsv) · [wom-research](https://github.com/Metasociology/wom-research/blob/main/README.en.md) · [wom](https://github.com/Metasociology/wom/blob/main/README.en.md) · [Words & Conditions](https://github.com/Metasociology/words-and-conditions/blob/main/README.en.md)
+[Full index](INDEX.en.md) · [documents.tsv](documents.tsv)
+
+## Metasociology research programme · 3/4
+
+1. [wom-research](https://github.com/Metasociology/wom-research/blob/main/README.en.md) · Implement measurement rules from social science papers in several languages and identify when the same inputs yield different results.
+2. [wom](https://github.com/Metasociology/wom/blob/main/README.en.md) · Design a language that records assumptions behind measurement and inference alongside conclusions and evidence so that the reasoning can be checked again.
+3. **Black Box et al.** · Compare citation links with semantic similarity between papers and examine which interpretations the context of a citation supports.
+4. [Words & Conditions](https://github.com/Metasociology/words-and-conditions/blob/main/README.en.md) · Study how psychological and social conditions interact to shape the ways people speak and write.
+
+[Connections between studies and scope of editorial review](RESEARCH.md#en)
 
 ## Example
 
@@ -67,8 +76,8 @@ python -B tools/check_public.py
 
 OpenAI Codex Desktop 0.180.0-alpha.5.1 · `gpt-6.3-astra` · `ultra` — Implemented the checks, wrote the instructions in five languages and ran self-checks. A separate AI reviewer using the same tool, model and reasoning effort applied the changes to the published revision and checked example reproduction, error detection, tables and links in all five editions, and workflow configuration locally. At review time, execution on GitHub was unverified. There was no human scholarly or translation review.
 
-</details>
-
 [README and index](RESEARCH.md#en) · OpenAI Codex `gpt-6.3-astra` (`high`) · No independent review
 
 The researcher chose to move this repository to Metasociology. OpenAI Codex `gpt-6.3-astra` (`ultra`) handled the transfer, link and citation updates, edits in five languages and self-checks. A supporting session with the same settings inspected the links before the move. Research results are unchanged.
+
+</details>

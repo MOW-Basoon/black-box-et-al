@@ -6,7 +6,16 @@
 
 研究計画と合成データによる例を公開している。実証分析の結果は未公開である。
 
-[一覧](INDEX.ja.md) · [documents.tsv](documents.tsv) · [wom-research](https://github.com/Metasociology/wom-research/blob/main/README.ja.md) · [wom](https://github.com/Metasociology/wom/blob/main/README.ja.md) · [Words & Conditions](https://github.com/Metasociology/words-and-conditions/blob/main/README.ja.md)
+[一覧](INDEX.ja.md) · [documents.tsv](documents.tsv)
+
+## Metasociology 研究プログラム · 3/4
+
+1. [wom-research](https://github.com/Metasociology/wom-research/blob/main/README.ja.md) · 社会科学の論文にある測定規則を複数の言語で実装し、同じ入力から異なる結果が生じる条件を調べる。
+2. [wom](https://github.com/Metasociology/wom/blob/main/README.ja.md) · 判断を再検討できるように、測定と推論の前提を結論や根拠とともに記録する言語を設計する。
+3. **Black Box et al.** · 論文間の引用関係と意味の類似性を比較し、引用の文脈からどのような解釈が裏づけられるかを調べる。
+4. [Words & Conditions](https://github.com/Metasociology/words-and-conditions/blob/main/README.ja.md) · 人の話し方や書き方を形づくる心理的・社会的条件と、その相互作用を研究する。
+
+[研究間の関係と編集・照合の範囲](RESEARCH.md#ja)
 
 ## 実行例
 
@@ -67,8 +76,8 @@ python -B tools/check_public.py
 
 OpenAI Codex Desktop 0.180.0-alpha.5.1 · `gpt-6.3-astra` · `ultra` — 検査コードと 5 言語の説明を作成し、自己点検を行った。同じツール、モデル、推論レベルを用いた別の AI 検証担当が、公開版に変更を適用し、例の再現、エラー検出、5 言語版の表とリンク、ワークフローの設定をローカル環境で確認した。検証時点では GitHub 上での実行は未確認だった。人による学術面の査読や翻訳の監修は受けていない。
 
-</details>
-
 [トップページと索引](RESEARCH.md#ja) · OpenAI Codex `gpt-6.3-astra` (`high`) · 独立検証なし
 
 研究者の決定により、リポジトリを Metasociology に移管した。OpenAI Codex `gpt-6.3-astra`（`ultra`）が移管、リンクと引用情報の更新、5言語版の編集、自己点検を担当した。同じ設定の補助セッションが移管前のリンクを調べた。研究結果に変更はない。
+
+</details>

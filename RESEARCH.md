@@ -6,6 +6,12 @@
 
 ## 한국어 · 연구 기록
 
+### [Metasociology 연구 프로그램](README.md) · 2026-12-30
+
+목록에 없는 논문을 인용하지 않았다고 판단하려면 참고문헌 목록이 완전해야 한다. 인용의 기능은 해당 대목과 인용 대상을 함께 살펴야 판단할 수 있다. 제시한 사례는 설계를 설명하기 위한 가상 예다.
+
+연구자가 읽는 순서를 정했다. OpenAI Codex `gpt-6.3-astra` (`ultra`)의 별도 세션들이 연구 간 질문 정리, 다섯 언어 편집과 판본 관리, 최종 문안의 독립 대조를 나누어 맡았다. 대조 범위는 예제와 설명의 대응, 언어 간 의미와 링크다. 이 편집으로 새로운 실증 결과를 검증하지 않았다.
+
 ### 인용 기능망 · 2026-12-29
 
 [인용 기능망 · 설계안](docs/methods.md#ko) — 논문 A가 B의 방법을 쓰면서 B의 결론은 반박한다면, 두 논문은 어떤 점에서 가까울까? 연구자가 세 번째 층과 관계의 예를 제안했다. 같은 논문 쌍에서도 대목별로 쓰임이 다르므로 한 가지 대표 기능을 정하는 대신 근거를 각각 남긴다. 설계 단계이며 구현과 실증 검증은 아직이다.
@@ -93,6 +99,12 @@ OpenAI Codex · `gpt-6.3-astra` · `ultra`
 <a name="en"></a>
 
 ## English · Research record
+
+### [Metasociology research programme](README.en.md) · 2026-12-30
+
+To infer that a paper was not cited from its absence in a reference list, the list must be complete. To interpret its function, we need both the passage and its target. The example is hypothetical and illustrates the design.
+
+The researcher set the reading order. Separate OpenAI Codex `gpt-6.3-astra` (`ultra`) sessions outlined the connections, edited and versioned the five language editions, and independently checked the final text against the examples, translations and links. This editorial review did not validate new empirical results.
 
 ### Citation Function Network · 2026-12-29
 
@@ -182,6 +194,12 @@ The researcher chose the topic and publication scope. The lead session set up th
 
 ## 日本語 · 研究記録
 
+### [Metasociology 研究プログラム](README.ja.md) · 2026-12-30
+
+参考文献一覧にない論文を引用していないと判断するには、一覧が完全でなければならない。引用の機能を解釈するには、該当箇所と引用対象の双方を調べる必要がある。ここでは架空の例で設計を説明する。
+
+研究者が読む順序を定めた。OpenAI Codex `gpt-6.3-astra`（`ultra`）の別々のセッションが、問いの関係の整理、5言語の編集と版管理、最終稿の独立した照合を分担した。照合の対象は事例と記述の対応、各言語の意味、リンクであり、新たな実証結果の検証は含まない。
+
 ### 引用機能ネットワーク · 2026-12-29
 
 [引用機能ネットワーク · 設計案](docs/methods.md#ja) — 論文AがBの方法を用いながらBの結論に反論するとき、両論文はどの点で近いのか。 研究者が第3の層と関係の例を提案した。同じ論文の組でも箇所によって役割が異なるため、それぞれの根拠を残す。設計段階であり、実装と実証的検証は未実施である。
@@ -270,6 +288,12 @@ OpenAI Codex · `gpt-6.3-astra` · `ultra`
 
 ## Español · Registro de investigación
 
+### [Programa de investigación Metasociology](README.es.md) · 2026-12-30
+
+Para concluir que no se citó un artículo ausente de la bibliografía, es preciso que la lista esté completa. Interpretar su función requiere examinar tanto el pasaje como el objeto de la cita. El ejemplo es hipotético e ilustra el diseño.
+
+La persona responsable de la investigación fijó el orden de lectura. Distintas sesiones de OpenAI Codex `gpt-6.3-astra` (`ultra`) se repartieron la descripción de los vínculos, la edición en cinco idiomas y el control de versiones, y la revisión independiente del texto final. Se contrastaron los ejemplos, el sentido de las traducciones y los enlaces. Esta revisión editorial no validó resultados empíricos nuevos.
+
 ### Red de funciones de las citas · 2026-12-29
 
 [Red de funciones de las citas · Propuesta de diseño](docs/methods.md#es) — Si el artículo A utiliza el método de B y a la vez rebate su conclusión, ¿en qué se parecen? La persona responsable de la investigación propuso la tercera capa y ejemplos de relaciones. Una misma pareja de artículos puede cumplir funciones distintas según el pasaje. Conservamos las pruebas de cada una. El diseño está pendiente de implementación y validación empírica.
@@ -357,6 +381,12 @@ La persona responsable de la investigación eligió el tema y el alcance de la p
 <a name="pt-br"></a>
 
 ## Português (Brasil) · Registro de pesquisa
+
+### [Programa de pesquisa Metasociology](README.pt-BR.md) · 2026-12-30
+
+Para concluir que um artigo ausente da lista de referências não foi citado, é preciso que a lista esteja completa. Interpretar a função da citação exige examinar tanto o trecho quanto o objeto da citação. O exemplo é hipotético e ilustra o desenho da pesquisa.
+
+A pessoa responsável pela pesquisa definiu a ordem de leitura. Sessões distintas do OpenAI Codex `gpt-6.3-astra` (`ultra`) dividiram a descrição dos vínculos, a edição nos cinco idiomas e o controle de versões, e a revisão independente do texto final. A revisão abrangeu a correspondência com os exemplos, o sentido das traduções e os links. Não houve validação de novos resultados empíricos nessa revisão editorial.
 
 ### Rede de funções das citações · 2026-12-29
 
