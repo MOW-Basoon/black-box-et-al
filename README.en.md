@@ -4,9 +4,9 @@
 
 **Several papers reach the same conclusion. Which sources do they share? What independent evidence, if any, does each add?**
 
-Black Box et al. is a project in the sociology of knowledge. In a citation network, a link means one paper cites another. In a semantic network, a link can mean the papers ask similar questions, even if neither cites the other.
+Black Box et al. is a project in the sociology of knowledge. We connect papers in a citation network when one cites the other and in a semantic network when their content is similar. Two papers that ask similar questions can be close in a semantic network even if neither cites the other.
 
-For the same set of papers, we compare the citation network with semantic networks based on full texts and on the research questions, theories, methods and conclusions that language models identify. We are designing a third layer, the citation function network, to record which part of an earlier work a paper uses and how.
+Which papers look similar when we compare their full texts? What changes when we compare just their research questions? We use language models to identify each paper’s research question, theory, method and conclusion. For the same set of papers, we build a semantic network for each of these four elements and one for the full texts, then compare each network with the citation network. We are designing a third layer, the citation function network, to show which part of an earlier study a paper draws on and how.
 
 This repository contains the research design and synthetic examples. Empirical results have not been released.
 

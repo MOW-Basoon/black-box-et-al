@@ -4,9 +4,9 @@
 
 **Vários artigos chegam à mesma conclusão. Quais fontes eles têm em comum? Que evidências independentes cada um apresenta, se houver?**
 
-Black Box et al. é um projeto de sociologia do conhecimento. Em uma rede de citações, uma ligação indica que um artigo cita outro. Em uma rede semântica, podemos ligar artigos que fazem perguntas semelhantes mesmo que nenhum deles cite o outro.
+Black Box et al. é um projeto de sociologia do conhecimento que investiga as relações entre artigos científicos. Em uma rede de citações, ligamos dois artigos quando um cita o outro. Em uma rede semântica, ligamos artigos com conteúdo semelhante. Dois artigos que fazem perguntas parecidas podem ficar próximos na rede semântica mesmo que nenhum deles cite o outro.
 
-Para o mesmo conjunto de artigos, comparamos a rede de citações com redes semânticas construídas a partir dos textos completos e com outras baseadas nas perguntas, teorias, métodos e conclusões que os modelos de linguagem identificam. Estamos desenvolvendo uma terceira camada, a rede de funções das citações, para registrar que parte de um trabalho anterior cada artigo usa e como.
+Quais artigos se parecem quando comparamos os textos completos? O que muda se compararmos apenas as perguntas de pesquisa? Usamos modelos de linguagem para identificar as perguntas, as teorias, os métodos e as conclusões de cada artigo. Com o mesmo conjunto de artigos, construímos uma rede semântica para cada um desses quatro elementos e outra para os textos completos. Comparamos cada uma delas com a rede de citações. Estamos projetando uma terceira camada, a rede de funções das citações, para mostrar que parte de um trabalho anterior cada artigo utiliza e como.
 
 O repositório apresenta o desenho da pesquisa e exemplos sintéticos. Os resultados empíricos ainda não foram publicados.
 

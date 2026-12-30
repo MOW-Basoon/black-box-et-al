@@ -4,9 +4,9 @@
 
 **Varios artículos llegan a la misma conclusión. ¿Qué fuentes tienen en común? ¿Aporta cada uno pruebas independientes?**
 
-Black Box et al. es un proyecto de sociología del conocimiento. En una red de citas, un enlace indica que un artículo cita a otro. En una red semántica podemos conectar artículos que plantean preguntas similares aunque ninguno cite al otro.
+Black Box et al. es un proyecto de sociología del conocimiento que estudia las relaciones entre artículos científicos. En una red de citas conectamos dos artículos cuando uno cita al otro. En una red semántica los conectamos por la semejanza de sus contenidos. Dos artículos que plantean preguntas parecidas pueden quedar cerca en la red semántica aunque ninguno cite al otro.
 
-Para un mismo conjunto de artículos comparamos la red de citas con redes semánticas construidas a partir del texto completo y con otras basadas en las preguntas, teorías, métodos y conclusiones que identifican los modelos de lenguaje. Estamos diseñando una tercera capa, la red de funciones de las citas, para registrar qué parte de un trabajo anterior utiliza cada artículo y cómo.
+¿Qué artículos se parecen cuando comparamos los textos completos? ¿Qué cambia si comparamos solo las preguntas de investigación? Usamos modelos de lenguaje para identificar las preguntas, las teorías, los métodos y las conclusiones de cada artículo. Con el mismo conjunto de artículos construimos una red semántica para cada uno de esos cuatro elementos y otra para los textos completos. Contrastamos cada una con la red de citas. Estamos diseñando una tercera capa, la red de funciones de las citas, para mostrar qué parte de un trabajo anterior utiliza cada artículo y cómo.
 
 Se publican el diseño del estudio y ejemplos sintéticos. Los resultados empíricos aún no se han publicado.
 

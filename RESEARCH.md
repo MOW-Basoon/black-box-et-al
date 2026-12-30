@@ -6,6 +6,12 @@
 
 ## English · Research record
 
+### Revised introduction · 2026-12-30
+
+The introduction distinguishes the networks we compare from the citation function network we are designing.
+
+At the research lead’s request, OpenAI Codex `gpt-6.3-astra` (`ultra`) edited, translated and checked the five editions. Anthropic Claude Code `claude-opus-5-6` (effort set to `high`) separately reviewed the revised passages for tone and meaning. This was an editorial review. Research findings are unchanged.
+
 ### Reading across the four projects · 2026-12-30
 
 Each project opens with a different part of the research question. English is the default. Korean editions use `.ko.md` and existing `.en.md` addresses retain the same English text.
@@ -107,6 +113,12 @@ The researcher chose the topic and publication scope. The lead session set up th
 <a name="ko"></a>
 
 ## 한국어 · 연구 기록
+
+### 첫 문단 개정 · 2026-12-30
+
+현재 비교하는 인용망과 의미망을 설명하고, 인용 기능망은 설계 중임을 밝혔다.
+
+연구자의 요청에 따라 OpenAI Codex `gpt-6.3-astra`(`ultra`)가 다섯 언어의 문안을 편집·번역하고 점검했다. Anthropic Claude Code `claude-opus-5-6`(설정 `high`)이 수정한 대목의 문체와 의미를 별도로 검토했다. 이번 검토는 문안에 한정했고 연구 결과는 그대로 유지했다.
 
 ### 네 연구를 이어 읽는 방법 · 2026-12-30
 
@@ -210,6 +222,12 @@ OpenAI Codex · `gpt-6.3-astra` · `ultra`
 
 ## 日本語 · 研究記録
 
+### 導入文の改訂 · 2026-12-30
+
+現在比較している引用ネットワークと意味ネットワークを説明し、引用機能ネットワークは設計中であることを明記した。
+
+研究責任者の依頼で、OpenAI Codex `gpt-6.3-astra`（`ultra`）が5言語版を編集・翻訳し、点検した。Anthropic Claude Code `claude-opus-5-6`（設定は `high`）が改訂箇所の文体と意味を別途確認した。今回の確認は文章に限り、研究結果に変更はない。
+
 ### 四つの研究をつなぐ問い · 2026-12-30
 
 四つの研究の入口に、それぞれの研究が受け持つ問いを置いた。英語を標準とし、韓国語版は `.ko.md` に移した。従来の `.en.md` でも同じ英語版を読める。
@@ -312,6 +330,12 @@ OpenAI Codex · `gpt-6.3-astra` · `ultra`
 
 ## Español · Registro de investigación
 
+### Revisión de la introducción · 2026-12-30
+
+Distinguimos las redes que comparamos de la red de funciones de las citas que estamos diseñando.
+
+A petición del responsable de la investigación, OpenAI Codex `gpt-6.3-astra` (`ultra`) editó, tradujo y comprobó las cinco versiones. Anthropic Claude Code `claude-opus-5-6` (esfuerzo configurado en `high`) revisó por separado el tono y el sentido de los pasajes modificados. La revisión fue editorial. Los resultados de la investigación no cambiaron.
+
 ### Cómo se relacionan los cuatro proyectos · 2026-12-30
 
 Cada proyecto parte de una pregunta distinta. El inglés es el idioma predeterminado. La versión coreana se encuentra en `.ko.md` y las direcciones anteriores con `.en.md` conservan el mismo texto en inglés.
@@ -413,6 +437,12 @@ La persona responsable de la investigación eligió el tema y el alcance de la p
 <a name="pt-br"></a>
 
 ## Português (Brasil) · Registro de pesquisa
+
+### Revisão da introdução · 2026-12-30
+
+Distinguimos as redes que comparamos da rede de funções das citações que estamos projetando.
+
+A pedido da coordenação da pesquisa, o OpenAI Codex `gpt-6.3-astra` (`ultra`) editou, traduziu e conferiu as cinco versões. O Anthropic Claude Code `claude-opus-5-6` (nível de esforço configurado como `high`) fez uma revisão à parte do tom e do sentido dos trechos alterados. A revisão foi editorial. Os resultados da pesquisa permanecem os mesmos.
 
 ### Como os quatro projetos se relacionam · 2026-12-30
 
