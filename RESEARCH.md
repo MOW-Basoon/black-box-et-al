@@ -1,106 +1,20 @@
-# Black Box et al. · 연구 기록 / Research record
+# Black Box et al. · Research record / 연구 기록
 
-[한국어](#ko) · [English](#en) · [日本語](#ja) · [Español](#es) · [Português (Brasil)](#pt-br)
-
-<a name="ko"></a>
-
-## 한국어 · 연구 기록
-
-### [Metasociology 연구 프로그램](README.md) · 2026-12-30
-
-목록에 없는 논문을 인용하지 않았다고 판단하려면 참고문헌 목록이 완전해야 한다. 인용의 기능은 해당 대목과 인용 대상을 함께 살펴야 판단할 수 있다. 제시한 사례는 설계를 설명하기 위한 가상 예다.
-
-연구자가 읽는 순서를 정했다. OpenAI Codex `gpt-6.3-astra` (`ultra`)의 별도 세션들이 연구 간 질문 정리, 다섯 언어 편집과 판본 관리, 최종 문안의 독립 대조를 나누어 맡았다. 대조 범위는 예제와 설명의 대응, 언어 간 의미와 링크다. 이 편집으로 새로운 실증 결과를 검증하지 않았다.
-
-### 인용 기능망 · 2026-12-29
-
-[인용 기능망 · 설계안](docs/methods.md#ko) — 논문 A가 B의 방법을 쓰면서 B의 결론은 반박한다면, 두 논문은 어떤 점에서 가까울까? 연구자가 세 번째 층과 관계의 예를 제안했다. 같은 논문 쌍에서도 대목별로 쓰임이 다르므로 한 가지 대표 기능을 정하는 대신 근거를 각각 남긴다. 설계 단계이며 구현과 실증 검증은 아직이다.
-
-OpenAI Codex `gpt-6.3-astra` 기여 범위는 구상 자문과 공개 범위 확인(`ultra`), 원전 대조·설계 문서 작성·다섯 언어 번역 및 자체 검사(`high`), 조율과 버전 관리 담당(`medium`)이다. 자문은 독립 검토에 해당하지 않는다. 같은 모델의 별도 검토자(`ultra`)는 사전 반례 점검, 원전 대조와 고정 문안 검토를 맡는다. 이번 판은 사람 감수와 Claude 검토를 거치지 않았다.
-
-### 저장소 이전 · 2026-12-28
-
-연구자의 결정으로 저장소를 Metasociology로 옮겼다. OpenAI Codex `gpt-6.3-astra` (`ultra`)가 이전과 주소·인용 정보 갱신, 다섯 언어 문서 수정 및 자체 점검을 맡았다. 같은 설정의 보조 세션이 이전 전 링크를 조사했다. 연구 결과는 그대로다.
-
-### 의미망에서 이웃의 범위와 피인용 격차 · 2026-12-28
-
-분석 시간을 줄여 같은 자료로 더 다양한 질문을 검토하고자 한다. 기존 도구로 인용망과 의미망을 먼저 비교하고, 이후 wom으로 같은 분석을 표현해 어떤 전제를 추가로 검사할 수 있는지 살펴볼 수 있다.
-
-[비교안](docs/methods.md#ko)에서 한 논문의 피인용 횟수와 의미적 이웃들의 평균 피인용 횟수 사이의 차이를 구한다. 이를 확장해 인용망과 관찰 기간을 고정하고, 출발 논문의 피인용 횟수를 의미망에서 한 걸음 또는 두 걸음 이동한 뒤 도달하는 논문의 피인용 횟수 기댓값과 비교할 것을 제안한다. 매 단계에서 이웃을 같은 확률로 고른다. 여러 경로가 같은 논문에 이르면 각 경로의 확률을 더한다. 이웃이 없으면 그 지점에 머문다. 출발 논문으로 돌아오는 경우는 따로 보고한다.
-
-연구자가 방향을 정했다. OpenAI Codex `gpt-6.3-astra` (`high`)가 비교 방법을 제안하고 다섯 언어로 작성해 자체 점검했다. 새 비교는 실행 전이며 독립 검토와 사람의 번역 감수는 받지 않았다.
-
-### 검증과 연구 생산성 · 2026-12-28
-
-반복 가능한 검증 절차를 코드로 옮기는 목적 중 하나는 한정된 시간과 계산 자원으로 더 많은 연구 질문을 엄밀하게 검토하는 것이다. 이를 평가하기 위해 검토를 마친 질문 수와 함께 검증 범위와 오류 검출 능력을 기록하기로 했다.
-
-[공유 문장 예제](examples/shared-sentence/README.md)에서는 한 문장을 자신과 비교한 한 쌍을 뺄 때와 문장 자체를 뺄 때 평균이 어떻게 달라지는지 검산할 수 있다. 같은 입력에 두 규칙을 적용해도 독립적인 관측 자료가 늘어나지는 않는다.
-
-제안한 비교 방법은 난이도가 비슷한 질문에 같은 판정 기준을 적용하는 것이다. 독립 검토와 수정에 든 시간을 포함한 총 소요 시간, 계산 자원 사용량, 검토를 마친 질문 수를 기록한다. 의도적으로 넣은 오류 중 검출하지 못한 비율도 비교한다. 같은 질문에 여러 번 답해도 한 건으로 센다.
-
-AI 모델과 추론 수준을 역할별로 달리하면 생산성이 높아지는지는 아직 확인하지 않았다.
-
-연구자가 평가 방향을 정했다. OpenAI Codex `gpt-6.3-astra` (`high`)가 비교 절차를 제안하고 다섯 언어로 작성해 자체 점검했다. 이 기록은 독립 검토와 사람의 번역 감수를 거치지 않았다.
-
-### 문서와 색인 · 2026-12-28
-
-[README](README.md) · [INDEX](INDEX.md) · [documents.tsv](documents.tsv)
-
-연구자가 문서 개편 방향을 정했다. OpenAI Codex `gpt-6.3-astra` (`high`)가 다섯 언어의 첫 화면과 주제별 목록을 편집하고, 자료 경로와 예제 출력을 대조했다. 이번 문서 변경은 자체 검사만 거쳤다. 독립 검토와 사람의 번역 감수는 받지 않았다. 기존 연구의 검토 범위는 아래 판본별 기록을 따른다. 기존 자동 검사에 색인 링크 대조를 추가했다.
-
-### CI · 2026-12-27
-
-[검사 코드](tools/check_public.py)는 [GitHub Actions](.github/workflows/public-checks.yml)와 로컬에서 같은 예제를 실행한다. 문장 비교 예제 B에서 `off`는 한 쌍이 남아 평균이 0이다. `drop`은 남은 쌍이 없어 평균이 `NA`다. 다섯 언어 중 어느 한 판의 공유 문장 예제 결과표 B행에서 이 두 값을 바꾸면 검사가 실패한다. 연구 기록의 설명문에만 생긴 같은 오류는 자동으로 검출하지 못한다. 외부 링크는 열지 않는다.
-
-OpenAI Codex Desktop 0.180.0-alpha.5.1 · `gpt-6.3-astra` · `ultra` — 검사 코드와 다섯 언어 안내를 작성하고 자체 검사했다. 같은 도구와 모델, 추론 수준을 사용한 별도 AI 검토자는 공개 기준판에 변경분을 합쳐 로컬에서 합성 예제 재현, 오류 검출, 다섯 언어의 표와 링크, 워크플로 구성을 확인했다. 검토 당시 GitHub에서의 실행은 미확인 상태였다. 사람의 학술 검토와 번역 감수는 없었다.
-
-### 04 · 2026-12-27
-
-[같은 문장을 두 번 쓰면 유사도는 어떻게 달라질까?](examples/shared-sentence/README.md) · [check.py](examples/shared-sentence/check.py)
-
-한 문장이 연구 질문과 자료를 모두 설명할 때, 자기 자신과의 비교 한 쌍을 빼는 방법과 그 문장을 양쪽에서 빼는 방법을 비교한다. 이 예제는 같은 논문 안에서 문장별 코사인을 평균한다. 문장을 먼저 이어 붙인 벡터의 유사도, 논문 간 이웃, 인용 격차나 인과효과는 측정하지 않는다. 사람의 독립 판정도 없다.
-
-OpenAI Codex Desktop 0.180.0-alpha.5.1 · `gpt-6.3-astra` · `ultra` — 산식·예제 구현, 다섯 언어 문서와 자체 검사. 같은 설정의 별도 대화에서 기초 분석을 검산했다.
-
-Anthropic Claude Code · `claude-opus-5-6` · `high` — 기초 분석을 검토했다. 두 검토는 이 예제와 번역의 공개 심사가 아니다. 사람의 학술 검토와 번역 감수는 없었다.
-
-### 03 · 2026-12-27
-
-두 합성 반례로 전체 평균 유사도를 쓰는 사후 추정 오차와 이웃 선택을 구분했다. 점수를 먼저 평균한 순위와 배치마다 1위를 센 결과도 대조했다. 같은 부호가 공통 기준에서 같은 방향의 변화를 뜻하는지 확인했다. 실제 논문의 결과는 포함하지 않았다.
-
-[같은 오차, 다른 이웃](examples/mean-and-rank/README.md) · [check.py](examples/mean-and-rank/check.py)
-
-OpenAI Codex 0.180.0-alpha.5.1 · `gpt-6.3-astra` · `ultra`가 분석과 방법 구현을 맡고 합성 예제와 다섯 언어 문서를 작성해 자체 검사했다. OpenAI Codex · `gpt-6.3-astra` · `ultra`가 공개 범위 조율과 통합 검사를 맡는다.
-
-Anthropic Claude Code 2.1.358 · `claude-opus-5-6` · `high`의 동일한 AI 검토자가 기초 분석과 그 수정안을 차례로 검토했다. 두 차례의 검토 뒤에 고친 설명과 새 합성 코드, 번역, 공개판 구성은 자체 검사만 거쳤다. 사람의 학술 검토와 번역 감수는 없었다.
-
-### 02 · 2026-12-26
-
-관측된 인용망과 여러 의미 유사도망을 비교하는 연구 설계를 제시했다. 이웃 평균과의 차이, 회귀 잔차, 논문 쌍별 인용 확률을 구분했다. 합성 예제는 미리 정한 유사도 값을 사용하며 언어 모델을 호출하지 않는다.
-
-[연구 방법](docs/methods.md#ko) · [check.py](examples/minimal/check.py)
-
-OpenAI Codex · `gpt-6.3-astra` · `ultra`
-
-연구자가 비교 설계를 제안했다. 주 세션이 다섯 언어의 문서를 작성하고 예제와 링크를 검사했다. 같은 설정의 보조 세션 1개가 용어와 분석 단위를 대조했다. 자체 점검 단계로, 독립적인 학술 검토와 번역 감수는 아직 이루어지지 않았다.
-
-### 01 · 2026-12-26
-
-합성 입력으로 인용 관계와 유사도 순위를 구분했다. 목록의 완전성, 공동 1위와 잘못된 입력을 검사했다. 실제 논문의 인용 격차는 아직 추정하지 않았다.
-
-[methods.md](docs/methods.md#ko) · [data.md](docs/data.md#ko) · [check.py](examples/minimal/check.py)
-
-OpenAI Codex · `gpt-6.3-astra` · `ultra`
-
-연구자가 주제와 공개 범위를 정했다. 주 세션이 저장소 설정, 설계 문서와 검증을 담당했다. 같은 설정의 보조 세션 한 개가 README의 다섯 언어 초안을 작성했다. 자체 검사만 마쳤으며 독립적인 학술 검토와 번역 감수는 아직 없다. 주 세션이 예제를 구현했다.
-
-[← README](README.md)
+[English](#en) · [한국어](#ko) · [日本語](#ja) · [Español](#es) · [Português (Brasil)](#pt-br)
 
 <a name="en"></a>
 
 ## English · Research record
 
-### [Metasociology research programme](README.en.md) · 2026-12-30
+### Reading across the four projects · 2026-12-30
+
+Each project opens with a different part of the research question. English is the default. Korean editions use `.ko.md` and existing `.en.md` addresses retain the same English text.
+
+[Metasociology](https://github.com/Metasociology) · [The wom problem](https://github.com/Metasociology/wom-research/blob/main/references/wom-problem/README.md)
+
+OpenAI Codex `gpt-6.3-astra` (`ultra`) contributed to editing, translation, comparison of the five editions and navigation checks in separate sessions. Separate sessions reviewed the copy and links. This edition reports no new empirical results and has had no human translation review.
+
+### [Metasociology research programme](README.md) · 2026-12-30
 
 To infer that a paper was not cited from its absence in a reference list, the list must be complete. To interpret its function, we need both the passage and its target. The example is hypothetical and illustrates the design.
 
@@ -128,7 +42,7 @@ The researcher set the direction. OpenAI Codex `gpt-6.3-astra` (`high`) proposed
 
 One reason to encode repeatable research checks is to examine more questions rigorously with limited time and computing resources. We therefore decided to assess research productivity alongside the scope of verification and the ability to detect errors.
 
-The [shared sentence example](examples/shared-sentence/README.en.md) lets us check how the mean changes when we omit a self-pair or remove the sentence itself. Applying two rules to the same inputs does not add independent observations.
+The [shared sentence example](examples/shared-sentence/README.md) lets us check how the mean changes when we omit a self-pair or remove the sentence itself. Applying two rules to the same inputs does not add independent observations.
 
 The proposed comparison applies the same criteria to questions of similar difficulty. It counts questions reviewed, records computing resources used and measures total time including independent review and revisions. It also measures how often deliberately introduced errors go undetected. Repeated runs of the same question count once.
 
@@ -138,7 +52,7 @@ The researcher set the evaluation objective. OpenAI Codex `gpt-6.3-astra` (`high
 
 ### Documentation and index · 2026-12-28
 
-[README](README.en.md) · [INDEX](INDEX.en.md) · [documents.tsv](documents.tsv)
+[README](README.md) · [INDEX](INDEX.md) · [documents.tsv](documents.tsv)
 
 The researcher set the editorial scope. OpenAI Codex `gpt-6.3-astra` (`high`) edited the landing pages and topical indexes in five languages and checked file paths and example outputs. This documentation revision was self-checked. It received no independent review or human translation review. The entries below describe the review of each study. The existing checks now also verify index links.
 
@@ -150,7 +64,7 @@ OpenAI Codex Desktop 0.180.0-alpha.5.1 · `gpt-6.3-astra` · `ultra` — Impleme
 
 ### 04 · 2026-12-27
 
-[What happens when one sentence serves two roles?](examples/shared-sentence/README.en.md) · [check.py](examples/shared-sentence/check.py)
+[What happens when one sentence serves two roles?](examples/shared-sentence/README.md) · [check.py](examples/shared-sentence/check.py)
 
 When a sentence describes both the research question and the data, compare removing one self-pair with removing the sentence from both lists. This example averages sentence-level cosines within a paper. It does not measure the cosine of concatenated texts, neighbors across papers, citation gaps or causal effects. No independent human judgments were collected.
 
@@ -162,7 +76,7 @@ Anthropic Claude Code · `claude-opus-5-6` · `high` — Reviewed the underlying
 
 Two synthetic counterexamples distinguish retrospective error based on mean similarity across all candidates from neighbor choice. We compared ranking the expected scores with counting first places across assignments. We also checked whether matching signs imply movement in the same direction from a common baseline. No empirical results are included.
 
-[Same error, different neighbors](examples/mean-and-rank/README.en.md) · [check.py](examples/mean-and-rank/check.py)
+[Same error, different neighbors](examples/mean-and-rank/README.md) · [check.py](examples/mean-and-rank/check.py)
 
 OpenAI Codex 0.180.0-alpha.5.1 · `gpt-6.3-astra` · `ultra` conducted the analysis, implemented the methods, wrote the synthetic examples and documentation in five languages, and ran internal checks. OpenAI Codex · `gpt-6.3-astra` · `ultra` is responsible for coordinating the release scope and integration checks.
 
@@ -188,11 +102,121 @@ OpenAI Codex · `gpt-6.3-astra` · `ultra`
 
 The researcher chose the topic and publication scope. The lead session set up the repository, wrote the design documentation and ran the checks. One supporting session with the same settings drafted the README in five languages. Only internal checks have been completed. Independent scholarly and translation reviews are pending. The lead session implemented the example.
 
-[← README](README.en.md)
+[← README](README.md)
+
+<a name="ko"></a>
+
+## 한국어 · 연구 기록
+
+### 네 연구를 이어 읽는 방법 · 2026-12-30
+
+연구자가 제시한 질문을 따라 네 연구를 연결했다. 각 연구의 첫 화면은 서로 다른 질문에서 출발한다. 영어를 기본으로 표시하며 한국어는 `.ko.md`에서 읽을 수 있다. 기존 영문 주소도 같은 내용을 가리킨다.
+
+[Metasociology](https://github.com/Metasociology/.github/blob/main/profile/README.ko.md) · [wom 문제](https://github.com/Metasociology/wom-research/blob/main/references/wom-problem/README.ko.md)
+
+OpenAI Codex `gpt-6.3-astra` (`ultra`) 세션들이 편집, 초벌 번역, 다섯 언어 대조와 문서 경로 검사에 각각 참여했다. 별도 세션에서 편집안과 링크를 검토했다. 새 실증 결과나 사람의 번역 감수를 포함하지 않는다.
+
+### [Metasociology 연구 프로그램](README.ko.md) · 2026-12-30
+
+목록에 없는 논문을 인용하지 않았다고 판단하려면 참고문헌 목록이 완전해야 한다. 인용의 기능은 해당 대목과 인용 대상을 함께 살펴야 판단할 수 있다. 제시한 사례는 설계를 설명하기 위한 가상 예다.
+
+연구자가 읽는 순서를 정했다. OpenAI Codex `gpt-6.3-astra` (`ultra`)의 별도 세션들이 연구 간 질문 정리, 다섯 언어 편집과 판본 관리, 최종 문안의 독립 대조를 나누어 맡았다. 대조 범위는 예제와 설명의 대응, 언어 간 의미와 링크다. 이 편집으로 새로운 실증 결과를 검증하지 않았다.
+
+### 인용 기능망 · 2026-12-29
+
+[인용 기능망 · 설계안](docs/methods.md#ko) — 논문 A가 B의 방법을 쓰면서 B의 결론은 반박한다면, 두 논문은 어떤 점에서 가까울까? 연구자가 세 번째 층과 관계의 예를 제안했다. 같은 논문 쌍에서도 대목별로 쓰임이 다르므로 한 가지 대표 기능을 정하는 대신 근거를 각각 남긴다. 설계 단계이며 구현과 실증 검증은 아직이다.
+
+OpenAI Codex `gpt-6.3-astra` 기여 범위는 구상 자문과 공개 범위 확인(`ultra`), 원전 대조·설계 문서 작성·다섯 언어 번역 및 자체 검사(`high`), 조율과 버전 관리 담당(`medium`)이다. 자문은 독립 검토에 해당하지 않는다. 같은 모델의 별도 검토자(`ultra`)는 사전 반례 점검, 원전 대조와 고정 문안 검토를 맡는다. 이번 판은 사람 감수와 Claude 검토를 거치지 않았다.
+
+### 저장소 이전 · 2026-12-28
+
+연구자의 결정으로 저장소를 Metasociology로 옮겼다. OpenAI Codex `gpt-6.3-astra` (`ultra`)가 이전과 주소·인용 정보 갱신, 다섯 언어 문서 수정 및 자체 점검을 맡았다. 같은 설정의 보조 세션이 이전 전 링크를 조사했다. 연구 결과는 그대로다.
+
+### 의미망에서 이웃의 범위와 피인용 격차 · 2026-12-28
+
+분석 시간을 줄여 같은 자료로 더 다양한 질문을 검토하고자 한다. 기존 도구로 인용망과 의미망을 먼저 비교하고, 이후 wom으로 같은 분석을 표현해 어떤 전제를 추가로 검사할 수 있는지 살펴볼 수 있다.
+
+[비교안](docs/methods.md#ko)에서 한 논문의 피인용 횟수와 의미적 이웃들의 평균 피인용 횟수 사이의 차이를 구한다. 이를 확장해 인용망과 관찰 기간을 고정하고, 출발 논문의 피인용 횟수를 의미망에서 한 걸음 또는 두 걸음 이동한 뒤 도달하는 논문의 피인용 횟수 기댓값과 비교할 것을 제안한다. 매 단계에서 이웃을 같은 확률로 고른다. 여러 경로가 같은 논문에 이르면 각 경로의 확률을 더한다. 이웃이 없으면 그 지점에 머문다. 출발 논문으로 돌아오는 경우는 따로 보고한다.
+
+연구자가 방향을 정했다. OpenAI Codex `gpt-6.3-astra` (`high`)가 비교 방법을 제안하고 다섯 언어로 작성해 자체 점검했다. 새 비교는 실행 전이며 독립 검토와 사람의 번역 감수는 받지 않았다.
+
+### 검증과 연구 생산성 · 2026-12-28
+
+반복 가능한 검증 절차를 코드로 옮기는 목적 중 하나는 한정된 시간과 계산 자원으로 더 많은 연구 질문을 엄밀하게 검토하는 것이다. 이를 평가하기 위해 검토를 마친 질문 수와 함께 검증 범위와 오류 검출 능력을 기록하기로 했다.
+
+[공유 문장 예제](examples/shared-sentence/README.ko.md)에서는 한 문장을 자신과 비교한 한 쌍을 뺄 때와 문장 자체를 뺄 때 평균이 어떻게 달라지는지 검산할 수 있다. 같은 입력에 두 규칙을 적용해도 독립적인 관측 자료가 늘어나지는 않는다.
+
+제안한 비교 방법은 난이도가 비슷한 질문에 같은 판정 기준을 적용하는 것이다. 독립 검토와 수정에 든 시간을 포함한 총 소요 시간, 계산 자원 사용량, 검토를 마친 질문 수를 기록한다. 의도적으로 넣은 오류 중 검출하지 못한 비율도 비교한다. 같은 질문에 여러 번 답해도 한 건으로 센다.
+
+AI 모델과 추론 수준을 역할별로 달리하면 생산성이 높아지는지는 아직 확인하지 않았다.
+
+연구자가 평가 방향을 정했다. OpenAI Codex `gpt-6.3-astra` (`high`)가 비교 절차를 제안하고 다섯 언어로 작성해 자체 점검했다. 이 기록은 독립 검토와 사람의 번역 감수를 거치지 않았다.
+
+### 문서와 색인 · 2026-12-28
+
+[README](README.ko.md) · [INDEX](INDEX.ko.md) · [documents.tsv](documents.tsv)
+
+연구자가 문서 개편 방향을 정했다. OpenAI Codex `gpt-6.3-astra` (`high`)가 다섯 언어의 첫 화면과 주제별 목록을 편집하고, 자료 경로와 예제 출력을 대조했다. 이번 문서 변경은 자체 검사만 거쳤다. 독립 검토와 사람의 번역 감수는 받지 않았다. 기존 연구의 검토 범위는 아래 판본별 기록을 따른다. 기존 자동 검사에 색인 링크 대조를 추가했다.
+
+### CI · 2026-12-27
+
+[검사 코드](tools/check_public.py)는 [GitHub Actions](.github/workflows/public-checks.yml)와 로컬에서 같은 예제를 실행한다. 문장 비교 예제 B에서 `off`는 한 쌍이 남아 평균이 0이다. `drop`은 남은 쌍이 없어 평균이 `NA`다. 다섯 언어 중 어느 한 판의 공유 문장 예제 결과표 B행에서 이 두 값을 바꾸면 검사가 실패한다. 연구 기록의 설명문에만 생긴 같은 오류는 자동으로 검출하지 못한다. 외부 링크는 열지 않는다.
+
+OpenAI Codex Desktop 0.180.0-alpha.5.1 · `gpt-6.3-astra` · `ultra` — 검사 코드와 다섯 언어 안내를 작성하고 자체 검사했다. 같은 도구와 모델, 추론 수준을 사용한 별도 AI 검토자는 공개 기준판에 변경분을 합쳐 로컬에서 합성 예제 재현, 오류 검출, 다섯 언어의 표와 링크, 워크플로 구성을 확인했다. 검토 당시 GitHub에서의 실행은 미확인 상태였다. 사람의 학술 검토와 번역 감수는 없었다.
+
+### 04 · 2026-12-27
+
+[같은 문장을 두 번 쓰면 유사도는 어떻게 달라질까?](examples/shared-sentence/README.ko.md) · [check.py](examples/shared-sentence/check.py)
+
+한 문장이 연구 질문과 자료를 모두 설명할 때, 자기 자신과의 비교 한 쌍을 빼는 방법과 그 문장을 양쪽에서 빼는 방법을 비교한다. 이 예제는 같은 논문 안에서 문장별 코사인을 평균한다. 문장을 먼저 이어 붙인 벡터의 유사도, 논문 간 이웃, 인용 격차나 인과효과는 측정하지 않는다. 사람의 독립 판정도 없다.
+
+OpenAI Codex Desktop 0.180.0-alpha.5.1 · `gpt-6.3-astra` · `ultra` — 산식·예제 구현, 다섯 언어 문서와 자체 검사. 같은 설정의 별도 대화에서 기초 분석을 검산했다.
+
+Anthropic Claude Code · `claude-opus-5-6` · `high` — 기초 분석을 검토했다. 두 검토는 이 예제와 번역의 공개 심사가 아니다. 사람의 학술 검토와 번역 감수는 없었다.
+
+### 03 · 2026-12-27
+
+두 합성 반례로 전체 평균 유사도를 쓰는 사후 추정 오차와 이웃 선택을 구분했다. 점수를 먼저 평균한 순위와 배치마다 1위를 센 결과도 대조했다. 같은 부호가 공통 기준에서 같은 방향의 변화를 뜻하는지 확인했다. 실제 논문의 결과는 포함하지 않았다.
+
+[같은 오차, 다른 이웃](examples/mean-and-rank/README.ko.md) · [check.py](examples/mean-and-rank/check.py)
+
+OpenAI Codex 0.180.0-alpha.5.1 · `gpt-6.3-astra` · `ultra`가 분석과 방법 구현을 맡고 합성 예제와 다섯 언어 문서를 작성해 자체 검사했다. OpenAI Codex · `gpt-6.3-astra` · `ultra`가 공개 범위 조율과 통합 검사를 맡는다.
+
+Anthropic Claude Code 2.1.358 · `claude-opus-5-6` · `high`의 동일한 AI 검토자가 기초 분석과 그 수정안을 차례로 검토했다. 두 차례의 검토 뒤에 고친 설명과 새 합성 코드, 번역, 공개판 구성은 자체 검사만 거쳤다. 사람의 학술 검토와 번역 감수는 없었다.
+
+### 02 · 2026-12-26
+
+관측된 인용망과 여러 의미 유사도망을 비교하는 연구 설계를 제시했다. 이웃 평균과의 차이, 회귀 잔차, 논문 쌍별 인용 확률을 구분했다. 합성 예제는 미리 정한 유사도 값을 사용하며 언어 모델을 호출하지 않는다.
+
+[연구 방법](docs/methods.md#ko) · [check.py](examples/minimal/check.py)
+
+OpenAI Codex · `gpt-6.3-astra` · `ultra`
+
+연구자가 비교 설계를 제안했다. 주 세션이 다섯 언어의 문서를 작성하고 예제와 링크를 검사했다. 같은 설정의 보조 세션 1개가 용어와 분석 단위를 대조했다. 자체 점검 단계로, 독립적인 학술 검토와 번역 감수는 아직 이루어지지 않았다.
+
+### 01 · 2026-12-26
+
+합성 입력으로 인용 관계와 유사도 순위를 구분했다. 목록의 완전성, 공동 1위와 잘못된 입력을 검사했다. 실제 논문의 인용 격차는 아직 추정하지 않았다.
+
+[methods.md](docs/methods.md#ko) · [data.md](docs/data.md#ko) · [check.py](examples/minimal/check.py)
+
+OpenAI Codex · `gpt-6.3-astra` · `ultra`
+
+연구자가 주제와 공개 범위를 정했다. 주 세션이 저장소 설정, 설계 문서와 검증을 담당했다. 같은 설정의 보조 세션 한 개가 README의 다섯 언어 초안을 작성했다. 자체 검사만 마쳤으며 독립적인 학술 검토와 번역 감수는 아직 없다. 주 세션이 예제를 구현했다.
+
+[← README](README.ko.md)
 
 <a name="ja"></a>
 
 ## 日本語 · 研究記録
+
+### 四つの研究をつなぐ問い · 2026-12-30
+
+四つの研究の入口に、それぞれの研究が受け持つ問いを置いた。英語を標準とし、韓国語版は `.ko.md` に移した。従来の `.en.md` でも同じ英語版を読める。
+
+[Metasociology](https://github.com/Metasociology/.github/blob/main/profile/README.ja.md) · [wom問題](https://github.com/Metasociology/wom-research/blob/main/references/wom-problem/README.ja.md)
+
+OpenAI Codex `gpt-6.3-astra` (`ultra`)が、編集、翻訳、五言語の照合、リンク検査を分担した。別のセッションで文面とリンクを確認した。新たな実証結果の報告や人による翻訳の監修は含まない。
 
 ### [Metasociology 研究プログラム](README.ja.md) · 2026-12-30
 
@@ -288,6 +312,14 @@ OpenAI Codex · `gpt-6.3-astra` · `ultra`
 
 ## Español · Registro de investigación
 
+### Cómo se relacionan los cuatro proyectos · 2026-12-30
+
+Cada proyecto parte de una pregunta distinta. El inglés es el idioma predeterminado. La versión coreana se encuentra en `.ko.md` y las direcciones anteriores con `.en.md` conservan el mismo texto en inglés.
+
+[Metasociology](https://github.com/Metasociology/.github/blob/main/profile/README.es.md) · [El problema wom](https://github.com/Metasociology/wom-research/blob/main/references/wom-problem/README.es.md)
+
+OpenAI Codex `gpt-6.3-astra` (`ultra`) participó en la edición, la traducción, el cotejo de las cinco versiones y las pruebas de navegación en sesiones separadas. Otras sesiones revisaron los textos y los enlaces. No se presentan nuevos resultados empíricos ni se ha realizado una revisión humana de las traducciones.
+
 ### [Programa de investigación Metasociology](README.es.md) · 2026-12-30
 
 Para concluir que no se citó un artículo ausente de la bibliografía, es preciso que la lista esté completa. Interpretar su función requiere examinar tanto el pasaje como el objeto de la cita. El ejemplo es hipotético e ilustra el diseño.
@@ -381,6 +413,14 @@ La persona responsable de la investigación eligió el tema y el alcance de la p
 <a name="pt-br"></a>
 
 ## Português (Brasil) · Registro de pesquisa
+
+### Como os quatro projetos se relacionam · 2026-12-30
+
+Cada projeto parte de uma pergunta diferente. O inglês é o idioma padrão. A versão em coreano está em `.ko.md` e os endereços anteriores com `.en.md` mantêm o mesmo texto em inglês.
+
+[Metasociology](https://github.com/Metasociology/.github/blob/main/profile/README.pt-BR.md) · [O problema wom](https://github.com/Metasociology/wom-research/blob/main/references/wom-problem/README.pt-BR.md)
+
+OpenAI Codex `gpt-6.3-astra` (`ultra`) participou da edição, da tradução, da comparação das cinco versões e dos testes de navegação em sessões distintas. Outras sessões revisaram os textos e os links. Esta edição não apresenta novos resultados empíricos. As traduções ainda não passaram por revisão humana.
 
 ### [Programa de pesquisa Metasociology](README.pt-BR.md) · 2026-12-30
 

@@ -1,6 +1,6 @@
 # Same error, different neighbors
 
-[한국어](README.md) · **English** · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+**English** · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
 Two methods can yield the same error when estimating citation counts and still pick different nearest neighbors. A paper can also lead on average without ever finishing first. We show these effects separately with one fictional focal paper and three candidates, X, Y and Z.
 
@@ -67,4 +67,4 @@ OpenAI Codex 0.180.0-alpha.5.1 · `gpt-6.3-astra` · `ultra` conducted the analy
 
 The same AI reviewer, Anthropic Claude Code 2.1.358 · `claude-opus-5-6` · `high`, reviewed the underlying analysis and then its revision. The subsequent changes, new synthetic code, translations and release package received internal checks only. No human scholarly or translation review has taken place.
 
-[← Black Box et al.](../../README.en.md) · [Research record](../../RESEARCH.md#en) · [Methods](../../docs/methods.md#en) · [Licensing](../../LICENSING.md#en)
+[← Black Box et al.](../../README.md) · [Research record](../../RESEARCH.md#en) · [Methods](../../docs/methods.md#en) · [Licensing](../../LICENSING.md#en)

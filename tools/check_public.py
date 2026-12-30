@@ -1,6 +1,7 @@
 # SPDX-License-Identifier: Apache-2.0
 """Run the three synthetic examples and check their published documentation offline."""
 
+import csv
 import json
 import posixpath
 import re
@@ -10,17 +11,19 @@ from pathlib import Path
 from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
-EDITIONS = dict(zip(("ko", "en", "ja", "es", "pt-br"),
-                    ("README.md", "README.en.md", "README.ja.md",
-                     "README.es.md", "README.pt-BR.md"), strict=True))
+EDITIONS = {"en": "README.md", "ko": "README.ko.md", "ja": "README.ja.md",
+            "es": "README.es.md", "pt-br": "README.pt-BR.md"}
+SIBLINGS = ("wom-research", "wom", "words-and-conditions")
 SECTIONS = ("CONTRIBUTING.md", "LICENSING.md", "RESEARCH.md",
             "docs/data.md", "docs/methods.md")
 RANK = "examples/mean-and-rank/"
 PAIRS = "examples/shared-sentence/"
 SCRIPTS = ("examples/minimal/check.py", RANK + "check.py", PAIRS + "check.py")
 GUIDES = {base + page for base in ("", RANK, PAIRS) for page in EDITIONS.values()}
-INDEXES = {page.replace("README", "INDEX") for page in EDITIONS.values()}
-DOCUMENTS = GUIDES.union(SECTIONS, INDEXES, {"AGENTS.md", "CLAUDE.md"})
+INDEXES = [page.replace("README", "INDEX") for page in EDITIONS.values()]
+MIRRORS = {page.replace(".md", ".en.md"): page for page in
+           ("README.md", "INDEX.md", RANK + "README.md", PAIRS + "README.md")}
+DOCUMENTS = GUIDES.union(SECTIONS, INDEXES, MIRRORS, {"AGENTS.md", "CLAUDE.md"})
 FILES = DOCUMENTS.union(SCRIPTS, {
     "examples/minimal/input.json", PAIRS + "cases.tsv", "LICENSE", "CITATION.cff", "documents.tsv",
     "tools/check_public.py", ".github/workflows/public-checks.yml",
@@ -36,6 +39,33 @@ def require(condition, message):
 
 def read(name):
     return (ROOT / name).read_text(encoding="utf-8")
+
+
+def catalogue():
+    for alias, canonical in MIRRORS.items():
+        require((ROOT / alias).read_bytes() == (ROOT / canonical).read_bytes(),
+                f"{alias}: English copy differs from {canonical}")
+    # The TSV column order is stable even when the language menu changes.
+    languages = ("ko", "en", "ja", "es", "pt-BR")
+    shared = {"examples/minimal": SCRIPTS[0], "docs": "docs/methods.md"}
+    with (ROOT / "documents.tsv").open(encoding="utf-8", newline="") as source:
+        records = csv.reader(source, delimiter="\t", strict=True)
+        fields = ["document_id", *languages, "claims_or_input", "local_check", "group"]
+        require(next(records, None) == fields, "documents.tsv: columns")
+        seen = set()
+        for values in records:
+            row = dict(zip(fields, values, strict=True))
+            key = row["document_id"]
+            require(key and key not in seen, f"documents.tsv: duplicate or missing ID {key}")
+            seen.add(key)
+            for lang in languages:
+                expected = shared.get(key, key + "/" + EDITIONS[lang.lower()])
+                require(row[lang] == expected and expected in FILES,
+                        f"documents.tsv: {key} {lang} route")
+            for field in ("claims_or_input", "local_check"):
+                require(not row[field] or row[field] in FILES, f"documents.tsv: {key} {field}")
+        require({*shared, RANK.rstrip("/"), PAIRS.rstrip("/")} <= seen,
+                "documents.tsv: missing entries")
 
 
 def run_example(name):
@@ -92,6 +122,7 @@ def links(source, text):
         if not url.path:
             path = source
         require(path in FILES, f"{source}: unresolved local file {path}")
+        require(path not in MIRRORS, f"{source}: use a canonical English link for {path}")
         if url.fragment:
             require(path in SECTIONS and url.fragment in ANCHOR.findall(read(path)),
                     f"{source}: unresolved anchor in {path}")
@@ -109,18 +140,28 @@ def guides(lang, page, cells):
     root = read(page)
     refs = LINK.findall(root)
     index = page.replace("README", "INDEX")
-    paths = set(LINK.findall(read(index)))
+    index_text = read(index)
+    paths = set(LINK.findall(index_text))
     require(index in refs and "documents.tsv" in refs, f"{page}: index links")
-    require(INDEXES.union(SCRIPTS, {page, "documents.tsv", RANK + page, PAIRS + page}) <= paths,
+    require(LINK.findall(index_text.splitlines()[2]) == INDEXES, f"{index}: language menu")
+    require(set(INDEXES).union(SCRIPTS, {page, "documents.tsv", RANK + page, PAIRS + page}) <= paths,
             f"{index}: check language navigation, examples and return link")
+    for repo in SIBLINGS:
+        require(f"https://github.com/Metasociology/{repo}/blob/main/{page}" in refs,
+                f"{page}: {repo} language route")
     for name in (RANK + page, PAIRS + page, "CITATION.cff", "RESEARCH.md#" + lang,
                  "docs/data.md#" + lang, "docs/methods.md#" + lang):
         require(name in refs, f"{page}: missing route to {name}")
     for base in ("", RANK, PAIRS):
-        nav = LINK.findall(read(base + page).splitlines()[2])
-        require([p for p in nav if p != page] == [p for p in EDITIONS.values() if p != page],
-                base + page + ": language menu")
-        for target in LINK.findall(read(base + page)):
+        text = read(base + page)
+        menu = text.splitlines()[2]
+        # The ranking example may display its current edition as bold text.
+        if base == RANK:
+            menu = re.sub(r"\*\*[^*]+\*\*", f"[current]({page})", menu)
+        require(LINK.findall(menu) == list(EDITIONS.values()), base + page + ": language menu")
+        if base:
+            require("../../" + page in LINK.findall(text), base + page + ": return link")
+        for target in LINK.findall(text):
             if "#" in target:
                 require(target.endswith("#" + lang), base + page + ": wrong language anchor")
     for command in (*SCRIPTS, "tools/check_public.py"):
@@ -147,6 +188,8 @@ def guides(lang, page, cells):
 def sections():
     for name in SECTIONS:
         text = read(name)
+        require(LINK.findall(text.splitlines()[2]) == ["#" + lang for lang in EDITIONS],
+                f"{name}: language menu")
         require(ANCHOR.findall(text) == list(EDITIONS), f"{name}: language anchors")
         for lang, body in zip(EDITIONS, ANCHOR.split(text)[2::2], strict=True):
             refs = LINK.findall(body)
@@ -175,6 +218,7 @@ def main():
     for name in sorted(FILES):
         path = ROOT / name
         require(path.resolve() == path and path.is_file(), f"Missing or redirected file: {name}")
+    catalogue()
     cells = examples()
     for lang, page in EDITIONS.items():
         guides(lang, page, cells)

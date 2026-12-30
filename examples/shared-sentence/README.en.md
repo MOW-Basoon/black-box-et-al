@@ -1,6 +1,6 @@
 # Removing a pair and removing a sentence answer different questions
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
 Imagine a paper that states its question and describes its data in one sentence. The cosine similarity of that sentence with itself is 1. How much does this pair raise the average? The three cases below are synthetic. They use no real papers or model outputs.
 
@@ -58,4 +58,4 @@ OpenAI Codex Desktop 0.180.0-alpha.5.1 · `gpt-6.3-astra` · `ultra` — Calcula
 
 Anthropic Claude Code · `claude-opus-5-6` · `high` — Reviewed the underlying analysis. Neither review assessed this example or its translations for publication. There was no human scholarly or translation review.
 
-[Black Box et al.](../../README.en.md) · [Research record](../../RESEARCH.md#en) · [Licensing](../../LICENSING.md#en) · [Citation](../../CITATION.cff)
+[Black Box et al.](../../README.md) · [Research record](../../RESEARCH.md#en) · [Licensing](../../LICENSING.md#en) · [Citation](../../CITATION.cff)

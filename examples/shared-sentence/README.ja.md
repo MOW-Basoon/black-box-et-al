@@ -1,6 +1,6 @@
 # 文の組を除く場合と文そのものを除く場合
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
 研究上の問いとデータを一文で説明した論文を考える。その文とそれ自身のコサイン類似度は 1 になる。この一組は平均をどれだけ押し上げるだろうか。以下の三例は計算のために作成した架空の例で、実際の論文やモデルの出力は使っていない。
 

@@ -1,16 +1,6 @@
-# Black Box et al. · 자료 명세 / Data specification
+# Black Box et al. · Data specification / 자료 명세
 
-[한국어](#ko) · [English](#en) · [日本語](#ja) · [Español](#es) · [Português (Brasil)](#pt-br)
-
-<a name="ko"></a>
-
-## 한국어 · 자료 명세
-
-모든 값은 가상이다. A가 인용할 수 있는 선행 문헌은 B와 C뿐이다. `observed`는 확인된 인용 대상 목록이다. `complete`가 참이면 미수록은 `absent`, 거짓이면 `unknown`이다. 확인된 대상은 항상 `cited`다. `similarity_to_A`는 미리 정한 코사인 유사도이며 `nearest`에는 최고점인 문헌을 동점까지 모두 담는다. 예제에서는 모델을 호출하지 않는다.
-
-[input.json](../examples/minimal/input.json) · [check.py](../examples/minimal/check.py) · [01](../RESEARCH.md#ko)
-
-[← README](../README.md)
+[English](#en) · [한국어](#ko) · [日本語](#ja) · [Español](#es) · [Português (Brasil)](#pt-br)
 
 <a name="en"></a>
 
@@ -20,7 +10,17 @@ All values are synthetic. Only B and C precede A in this example. `observed` lis
 
 [input.json](../examples/minimal/input.json) · [check.py](../examples/minimal/check.py) · [01](../RESEARCH.md#en)
 
-[← README](../README.en.md)
+[← README](../README.md)
+
+<a name="ko"></a>
+
+## 한국어 · 자료 명세
+
+모든 값은 가상이다. A가 인용할 수 있는 선행 문헌은 B와 C뿐이다. `observed`는 확인된 인용 대상 목록이다. `complete`가 참이면 미수록은 `absent`, 거짓이면 `unknown`이다. 확인된 대상은 항상 `cited`다. `similarity_to_A`는 미리 정한 코사인 유사도이며 `nearest`에는 최고점인 문헌을 동점까지 모두 담는다. 예제에서는 모델을 호출하지 않는다.
+
+[input.json](../examples/minimal/input.json) · [check.py](../examples/minimal/check.py) · [01](../RESEARCH.md#ko)
+
+[← README](../README.ko.md)
 
 <a name="ja"></a>
 

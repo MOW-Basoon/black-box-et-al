@@ -1,6 +1,6 @@
 # El mismo error con vecinos distintos
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · **Español** · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · **Español** · [Português (Brasil)](README.pt-BR.md)
 
 Dos estimaciones del número de citas recibidas pueden tener el mismo error aunque cambie el artículo más cercano. Un artículo también puede encabezar la clasificación por puntuación media sin quedar nunca primero en las clasificaciones individuales. Examinamos ambos casos por separado con un artículo de referencia ficticio y tres candidatos, X, Y y Z.
 

@@ -1,19 +1,28 @@
 # Black Box et al.
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
-同じ論文集合について、引用ネットワークと複数の意味的類似度ネットワークを比較する知識社会学の研究である。論文全文に基づく類似度と、言語モデルで区分した研究課題・理論・方法・結論ごとの類似度を比較する。第三の層として、先行研究のどの部分をどう扱うかを記録する引用機能ネットワークを設計している。
+**複数の論文が同じ結論に達した。共通して引用した資料は何か。それぞれが独自に得た証拠もあるのだろうか。**
+
+Black Box et al. は知識社会学の研究プロジェクトである。引用ネットワークでは、ある論文が別の論文を引用すると両者を結ぶ。意味ネットワークでは、引用関係がなくても、似た問いを立てた論文を結ぶことができる。
+
+同じ論文集合について、全文を比べて作った意味ネットワークと、言語モデルが抽出した研究課題、理論、方法、結論をそれぞれ比べて作った意味ネットワークを、引用ネットワークと照らし合わせる。第三の層として、先行研究のどの部分をどのように用いたかを記録する引用機能ネットワークを設計している。
 
 研究計画と合成データによる例を公開している。実証分析の結果は未公開である。
 
 [一覧](INDEX.ja.md) · [documents.tsv](documents.tsv)
 
+> ブラックボックスを恐れず、ブラックボックスを積み上げて塔を築こう。
+
+同じ問いを立てた二つの論文が、まったく違う方法で答えを求めることがある。研究の問いをもとに描いた意味ネットワークでは近くに位置する二つの論文が、研究方法をもとに描いた意味ネットワークでは遠く離れているかもしれない。同じ箇所を読ませても、モデルが変われば、どの論文が隣に来るかも変わりうる。
+
+こうして得た意味ネットワークを一層ずつ重ねてみる。いくつもの層で繰り返し隣り合う二つの論文には、何が共通しているのだろうか。たった一つの層でだけ二つの論文が近づいたとすれば、その層では何を読み取ったのだろうか。
+
 ## Metasociology 研究プログラム · 3/4
 
-1. [wom-research](https://github.com/Metasociology/wom-research/blob/main/README.ja.md) · 社会科学の論文にある測定規則を複数の言語で実装し、同じ入力から異なる結果が生じる条件を調べる。
-2. [wom](https://github.com/Metasociology/wom/blob/main/README.ja.md) · 判断を再検討できるように、測定と推論の前提を結論や根拠とともに記録する言語を設計する。
-3. **Black Box et al.** · 論文間の引用関係と意味の類似性を比較し、引用の文脈からどのような解釈が裏づけられるかを調べる。
-4. [Words & Conditions](https://github.com/Metasociology/words-and-conditions/blob/main/README.ja.md) · 人の話し方や書き方を形づくる心理的・社会的条件と、その相互作用を研究する。
+[Metasociology](https://github.com/Metasociology/.github/blob/main/profile/README.ja.md) · [wom問題](https://github.com/Metasociology/wom-research/blob/main/references/wom-problem/README.ja.md)
+
+[wom-research](https://github.com/Metasociology/wom-research/blob/main/README.ja.md) · [wom](https://github.com/Metasociology/wom/blob/main/README.ja.md) · **Black Box et al.** · [Words & Conditions](https://github.com/Metasociology/words-and-conditions/blob/main/README.ja.md)
 
 [研究間の関係と編集・照合の範囲](RESEARCH.md#ja)
 

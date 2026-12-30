@@ -1,22 +1,22 @@
-# 문장 하나를 빼는 것과 비교 한 쌍을 빼는 것은 다르다
+# Removing a pair and removing a sentence answer different questions
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
-질문과 자료를 한 문장에서 함께 설명한 논문을 생각해 보자. 그 문장을 자기 자신과 비교하면 코사인 유사도는 1이다. 이 한 쌍이 평균을 얼마나 높일까? 아래 세 사례는 계산을 보여 주기 위해 만들었다. 실제 논문이나 모델 출력은 쓰지 않았다.
+Imagine a paper that states its question and describes its data in one sentence. The cosine similarity of that sentence with itself is 1. How much does this pair raise the average? The three cases below are synthetic. They use no real papers or model outputs.
 
-## 입력과 계산
+## Inputs and calculation
 
-각 문서에서 연구 질문(Q)과 자료(D)에 해당하는 문장 위치를 한 번씩 적는다. 두 목록 사이의 모든 쌍을 같은 비중으로 센다. 위치별 단위벡터를 아래처럼 고정하면 내적이 곧 코사인 유사도다. a와 d는 위치가 다르지만 벡터는 같다.
+For each document, list sentence positions once per role, research question (Q) or data (D). Give every pair across the two lists equal weight. With the unit vectors below, each dot product equals the cosine similarity. Positions a and d have identical vectors.
 
 ```text
 a = (1, 0)     b = (0, 1)     c = (3/5, 4/5)     d = (1, 0)
 ```
 
-- `all` · 모든 쌍의 평균이다.
-- `off` · 양쪽 위치가 같은 쌍만 제외한다.
-- `drop` · 공유 위치를 두 목록에서 모두 지운 뒤 남은 쌍의 평균을 구한다.
+- `all` · Average over all pairs.
+- `off` · Exclude only pairs with the same position on both sides.
+- `drop` · Remove shared positions from both lists and average the remaining pairs.
 
-전체 쌍이 N개, 같은 위치의 쌍이 s개이고 나머지 평균이 m이라면 아래 식이 성립한다. 남은 쌍이 있어야 한다.
+Let N be the total number of pairs, s the number of self-pairs and m the mean over the remaining pairs. The identity requires at least one remaining pair.
 
 ```text
 N > s
@@ -24,13 +24,13 @@ all = (s + (N − s) × m) / N
 all − off = (s / N) × (1 − m)
 ```
 
-따라서 자기 쌍이 있고 나머지 평균이 1 미만이면 그 쌍을 뺄 때 평균이 반드시 내려간다. 얼마나 내려가는지가 측정 대상이다. 같은 문장을 두 역할에 배정한 판단이 잘못됐는지는 이 식으로 알 수 없다.
+With any self-pairs and m below 1, removing the self-pairs must lower the mean. The informative quantity is the size of the drop. The formula cannot tell us whether assigning the sentence to both roles was a mistake.
 
-## 손으로 검산하기
+## Check by hand
 
-A에서 Q는 a,b이고 D는 a,c다. 순서대로 내적은 1, 3/5, 0, 4/5다. (a,a)만 빼면 세 쌍이 남고, a를 양쪽에서 지우면 (b,c)만 남는다. 후자의 평균은 처음보다 높다. B에서는 실제로 측정한 0과 계산할 수 없는 값을 구분한다. C에서는 다른 위치의 벡터도 같아서 자기 쌍을 빼도 평균이 1이다.
+In A, Q contains a,b and D contains a,c. The dot products in order are 1, 3/5, 0 and 4/5. Removing only (a,a) leaves three pairs. Removing a from both lists leaves only (b,c), whose mean exceeds the original mean. B distinguishes an observed zero from an undefined mean. In C, the vectors at different positions are identical, so the mean stays at 1 after the self-pair is removed.
 
-각 칸은 평균과 쌍의 수 n을 보여 준다.
+Each cell shows the mean and the number of pairs n.
 
 | case | all | off | drop |
 |---|---|---|---|
@@ -38,7 +38,7 @@ A에서 Q는 a,b이고 D는 a,c다. 순서대로 내적은 1, 3/5, 0, 4/5다. (a
 | B | 1/2 (n=2) | 0 (n=1) | NA (n=0) |
 | C | 1 (n=2) | 1 (n=1) | NA (n=0) |
 
-저장소 최상위에서 Python 3.10 이상으로 실행한다. 표준 라이브러리만 필요하다. 입력과 기대값이 맞지 않으면 검사가 실패한다.
+Run from the repository root with Python 3.10 or later. Only the standard library is required. The check fails if the calculated results differ from the expected values.
 
 ```sh
 python -B examples/shared-sentence/check.py
@@ -46,16 +46,16 @@ python -B examples/shared-sentence/check.py
 
 [cases.tsv](cases.tsv) · [check.py](check.py)
 
-형식 1의 탭 구분 표에서 case는 사례, question과 data는 쉼표로 나눈 위치다. 각 조건의 `_n`은 남은 쌍 수이고 `_mean`은 기약분수 또는 정수다. 쌍이 없으면 NA다. 모르는 위치와 목록 안 중복은 오류다.
+In the version 1 tab-separated file, case identifies the example. The question and data columns list comma-separated positions. Each `_n` counts retained pairs and each `_mean` is a reduced fraction or integer. NA means no pairs remain. Unknown positions and duplicates within a list are errors.
 
-이 예제는 같은 논문 안에서 문장별 코사인을 평균한다. 문장을 먼저 이어 붙인 벡터의 유사도, 논문 간 이웃, 인용 격차나 인과효과는 측정하지 않는다. 사람의 독립 판정도 없다.
+This example averages sentence-level cosines within a paper. It does not measure the cosine of concatenated texts, neighbors across papers, citation gaps or causal effects. No independent human judgments were collected.
 
-## 출처와 검토 범위
+## Sources and review
 
-Black Box et al. contributors가 작성한 합성 예제 04다. 코드는 가상 자료와 함께 Apache-2.0, 설명과 번역은 CC BY 4.0을 따른다. 인용할 때 사용한 커밋을 밝힌다.
+Synthetic example 04 by Black Box et al. contributors. Code and synthetic data use Apache-2.0. Explanations and translations use CC BY 4.0. Cite the commit used.
 
-OpenAI Codex Desktop 0.180.0-alpha.5.1 · `gpt-6.3-astra` · `ultra` — 산식·예제 구현, 다섯 언어 문서와 자체 검사. 같은 설정의 별도 대화에서 기초 분석을 검산했다.
+OpenAI Codex Desktop 0.180.0-alpha.5.1 · `gpt-6.3-astra` · `ultra` — Calculation, example code, five language editions and self-checks. A separate conversation with the same settings checked the underlying analysis.
 
-Anthropic Claude Code · `claude-opus-5-6` · `high` — 기초 분석을 검토했다. 두 검토는 이 예제와 번역의 공개 심사가 아니다. 사람의 학술 검토와 번역 감수는 없었다.
+Anthropic Claude Code · `claude-opus-5-6` · `high` — Reviewed the underlying analysis. Neither review assessed this example or its translations for publication. There was no human scholarly or translation review.
 
-[Black Box et al.](../../README.md) · [연구 기록](../../RESEARCH.md#ko) · [이용 조건](../../LICENSING.md#ko) · [인용 정보](../../CITATION.cff)
+[Black Box et al.](../../README.md) · [Research record](../../RESEARCH.md#en) · [Licensing](../../LICENSING.md#en) · [Citation](../../CITATION.cff)

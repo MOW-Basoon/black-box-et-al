@@ -1,6 +1,6 @@
 # Mesmo erro, vizinhos diferentes
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · **Português (Brasil)**
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · **Português (Brasil)**
 
 Duas estimativas do número de citações recebidas podem ter o mesmo erro ainda que o artigo mais próximo mude. Um artigo também pode liderar pela pontuação média sem nunca ficar em primeiro lugar nas classificações individuais. Examinamos as duas situações separadamente com um artigo de referência fictício e três candidatos, X, Y e Z.
 

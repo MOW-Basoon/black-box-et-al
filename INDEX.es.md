@@ -1,6 +1,6 @@
 # Black Box et al. · Índice completo
 
-[한국어](INDEX.md) · [English](INDEX.en.md) · [日本語](INDEX.ja.md) · [Español](INDEX.es.md) · [Português (Brasil)](INDEX.pt-BR.md)
+[English](INDEX.md) · [한국어](INDEX.ko.md) · [日本語](INDEX.ja.md) · [Español](INDEX.es.md) · [Português (Brasil)](INDEX.pt-BR.md)
 
 [README](README.es.md) · [documents.tsv](documents.tsv) · [Métodos](docs/methods.md#es) · [Especificación de los datos](docs/data.md#es)
 

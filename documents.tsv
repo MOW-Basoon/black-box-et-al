@@ -1,5 +1,5 @@
 document_id	ko	en	ja	es	pt-BR	claims_or_input	local_check	group
 examples/minimal	examples/minimal/check.py	examples/minimal/check.py	examples/minimal/check.py	examples/minimal/check.py	examples/minimal/check.py	examples/minimal/input.json	examples/minimal/check.py	examples
-examples/mean-and-rank	examples/mean-and-rank/README.md	examples/mean-and-rank/README.en.md	examples/mean-and-rank/README.ja.md	examples/mean-and-rank/README.es.md	examples/mean-and-rank/README.pt-BR.md		examples/mean-and-rank/check.py	examples
-examples/shared-sentence	examples/shared-sentence/README.md	examples/shared-sentence/README.en.md	examples/shared-sentence/README.ja.md	examples/shared-sentence/README.es.md	examples/shared-sentence/README.pt-BR.md	examples/shared-sentence/cases.tsv	examples/shared-sentence/check.py	examples
+examples/mean-and-rank	examples/mean-and-rank/README.ko.md	examples/mean-and-rank/README.md	examples/mean-and-rank/README.ja.md	examples/mean-and-rank/README.es.md	examples/mean-and-rank/README.pt-BR.md		examples/mean-and-rank/check.py	examples
+examples/shared-sentence	examples/shared-sentence/README.ko.md	examples/shared-sentence/README.md	examples/shared-sentence/README.ja.md	examples/shared-sentence/README.es.md	examples/shared-sentence/README.pt-BR.md	examples/shared-sentence/cases.tsv	examples/shared-sentence/check.py	examples
 docs	docs/methods.md	docs/methods.md	docs/methods.md	docs/methods.md	docs/methods.md			design

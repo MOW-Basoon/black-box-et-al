@@ -1,6 +1,6 @@
 # 同じ推定誤差でも最近傍の論文は変わる
 
-[한국어](README.md) · [English](README.en.md) · **日本語** · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · **日本語** · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
 被引用数の推定誤差が同じでも、最も近い論文は変わりうる。また、一度も首位にならない論文が平均得点では首位になることもある。架空の基準論文と候補 X、Y、Z を使って、この二つを別々に確かめる。
 

@@ -1,6 +1,6 @@
 # Excluir um par e retirar uma frase respondem a perguntas diferentes
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
 Imagine um artigo que apresenta a pergunta de pesquisa e descreve os dados em uma só frase. A similaridade de cosseno dessa frase com ela mesma é 1. Quanto esse par eleva a média? Os três casos são sintéticos. Não usamos artigos reais nem saídas de modelos.
 

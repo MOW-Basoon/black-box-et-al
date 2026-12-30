@@ -1,8 +1,8 @@
 # Black Box et al. · Working agreement
 
-Browse [the index](INDEX.en.md) or read [documents.tsv](documents.tsv) at the same revision. Each row identifies one entry by its repository-relative directory. Follow the language column for the guide or, for a code-only example, the program. Optional columns point to a claim table or input and a check script. A blank field makes no assertion about coverage. Read the guide and dependencies before running code. Preserve document IDs and check all five routes after moving a file.
+Browse [the index](INDEX.md) or read [documents.tsv](documents.tsv) at the same revision. Each row identifies one entry by its repository-relative directory. Follow the language column for the guide or, for a code-only example, the program. Optional columns point to a claim table or input and a check script. A blank field makes no assertion about coverage. Read the guide and dependencies before running code. Preserve document IDs and check all five routes after moving a file.
 
-Start with [README](README.en.md), [contribution guidance](CONTRIBUTING.md#en), [research record](RESEARCH.md#en) and [licensing](LICENSING.md#en). Codex and Claude share these instructions.
+Start with [README](README.md), [contribution guidance](CONTRIBUTING.md#en), [research record](RESEARCH.md#en) and [licensing](LICENSING.md#en). Codex and Claude share these instructions.
 
 Read [methods](docs/methods.md#en) and [data](docs/data.md#en). Separate observed citations, semantic similarity, stance and causal claims. Report model and corpus versions, training on citation data, eligibility, observation window and missing records. Keep synthetic checks and empirical results distinct.
 
@@ -10,7 +10,7 @@ For the [Citation Function Network design](docs/methods.md#en), the `docs` row i
 
 Run `python -B examples/minimal/check.py` with Python 3.10+ from the repository root. B remains cited, C leads the similarity ranking, and the status of C changes from absent to unknown when coverage is incomplete.
 
-For sentence overlap, start with the [worked example](examples/shared-sentence/README.en.md) and the [version 1 case table](examples/shared-sentence/cases.tsv). Run `python -B examples/shared-sentence/check.py` from the repository root. Check the position identifiers, pair counts and means. For B, removing only the self-pair yields zero while dropping the shared position leaves no pairs (`NA`). Keep synthetic checks separate from claims about papers.
+For sentence overlap, start with the [worked example](examples/shared-sentence/README.md) and the [version 1 case table](examples/shared-sentence/cases.tsv). Run `python -B examples/shared-sentence/check.py` from the repository root. Check the position identifiers, pair counts and means. For B, removing only the self-pair yields zero while dropping the shared position leaves no pairs (`NA`). Keep synthetic checks separate from claims about papers.
 
 ## 역할 전환 / Role assignment
 

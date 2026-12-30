@@ -1,19 +1,28 @@
 # Black Box et al.
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
-Black Box et al. is a sociology of knowledge project. It compares citation links with several semantic networks over the same papers. The study contrasts full-text similarity with similarity based on questions, theories, methods and conclusions identified by language models. We are designing a third layer, the citation function network, to record which parts of earlier work a paper engages with and how.
+**Several papers reach the same conclusion. Which sources do they share? What independent evidence, if any, does each add?**
+
+Black Box et al. is a project in the sociology of knowledge. In a citation network, a link means one paper cites another. In a semantic network, a link can mean the papers ask similar questions, even if neither cites the other.
+
+For the same set of papers, we compare the citation network with semantic networks based on full texts and on the research questions, theories, methods and conclusions that language models identify. We are designing a third layer, the citation function network, to record which part of an earlier work a paper uses and how.
 
 This repository contains the research design and synthetic examples. Empirical results have not been released.
 
-[Full index](INDEX.en.md) · [documents.tsv](documents.tsv)
+[Full index](INDEX.md) · [documents.tsv](documents.tsv)
+
+> Let’s not be afraid of black boxes. Let’s build a tower out of them.
+
+Two papers may ask the same question and pursue an answer by entirely different methods. In a semantic network built around research questions, the papers might be close neighbors. In one built around methods, they might lie far apart. Even when models read the same passages, they can differ on which papers are nearest neighbors.
+
+We overlay these networks, one layer at a time. What do two papers that keep turning up as neighbors across layers have in common? If they come close in just one layer, what did that layer pick up?
 
 ## Metasociology research programme · 3/4
 
-1. [wom-research](https://github.com/Metasociology/wom-research/blob/main/README.en.md) · Implement measurement rules from social science papers in several languages and identify when the same inputs yield different results.
-2. [wom](https://github.com/Metasociology/wom/blob/main/README.en.md) · Design a language that records assumptions behind measurement and inference alongside conclusions and evidence so that the reasoning can be checked again.
-3. **Black Box et al.** · Compare citation links with semantic similarity between papers and examine which interpretations the context of a citation supports.
-4. [Words & Conditions](https://github.com/Metasociology/words-and-conditions/blob/main/README.en.md) · Study how psychological and social conditions interact to shape the ways people speak and write.
+[Metasociology](https://github.com/Metasociology) · [The wom problem](https://github.com/Metasociology/wom-research/blob/main/references/wom-problem/README.md)
+
+[wom-research](https://github.com/Metasociology/wom-research/blob/main/README.md) · [wom](https://github.com/Metasociology/wom/blob/main/README.md) · **Black Box et al.** · [Words & Conditions](https://github.com/Metasociology/words-and-conditions/blob/main/README.md)
 
 [Connections between studies and scope of editorial review](RESEARCH.md#en)
 
@@ -46,8 +55,8 @@ OpenAI Codex `gpt-6.3-astra` contributions cover design advice and release scope
 
 - [Methods](docs/methods.md#en)
 - [Data specification](docs/data.md#en)
-- [Same error, different neighbors](examples/mean-and-rank/README.en.md)
-- [Removing a pair and removing a sentence answer different questions](examples/shared-sentence/README.en.md)
+- [Same error, different neighbors](examples/mean-and-rank/README.md)
+- [Removing a pair and removing a sentence answer different questions](examples/shared-sentence/README.md)
 
 ## Credits and contributions
 

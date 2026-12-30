@@ -1,19 +1,28 @@
 # Black Box et al.
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
-Este proyecto de sociología del conocimiento compara la red de citas con varias redes de similitud semántica para los mismos artículos. Se compara la similitud del texto completo con la de las preguntas de investigación, las teorías, los métodos y las conclusiones que distinguen los modelos de lenguaje. Se está diseñando una tercera capa, la red de funciones de las citas, para registrar qué partes de un trabajo previo retoma cada artículo y cómo las trata.
+**Varios artículos llegan a la misma conclusión. ¿Qué fuentes tienen en común? ¿Aporta cada uno pruebas independientes?**
+
+Black Box et al. es un proyecto de sociología del conocimiento. En una red de citas, un enlace indica que un artículo cita a otro. En una red semántica podemos conectar artículos que plantean preguntas similares aunque ninguno cite al otro.
+
+Para un mismo conjunto de artículos comparamos la red de citas con redes semánticas construidas a partir del texto completo y con otras basadas en las preguntas, teorías, métodos y conclusiones que identifican los modelos de lenguaje. Estamos diseñando una tercera capa, la red de funciones de las citas, para registrar qué parte de un trabajo anterior utiliza cada artículo y cómo.
 
 Se publican el diseño del estudio y ejemplos sintéticos. Los resultados empíricos aún no se han publicado.
 
 [Índice completo](INDEX.es.md) · [documents.tsv](documents.tsv)
 
+> No tengamos miedo de las cajas negras. Construyamos una torre con ellas.
+
+Dos artículos que plantean la misma pregunta pueden buscar la respuesta con métodos completamente distintos. En una red semántica trazada a partir de las preguntas de investigación, esos dos artículos pueden quedar cerca el uno del otro y, en una red trazada a partir de los métodos, muy lejos. Incluso si los modelos leen los mismos pasajes, los vecinos más cercanos pueden cambiar de un modelo a otro.
+
+Superponemos las redes semánticas así obtenidas, capa por capa. ¿Qué comparten dos artículos que aparecen una y otra vez como vecinos en distintas capas? Si solo quedaron cerca en una capa, ¿qué se detectó en ella?
+
 ## Programa de investigación Metasociology · 3/4
 
-1. [wom-research](https://github.com/Metasociology/wom-research/blob/main/README.es.md) · Reproducir en varios lenguajes las reglas de medición de artículos de ciencias sociales e identificar cuándo los mismos datos producen resultados distintos.
-2. [wom](https://github.com/Metasociology/wom/blob/main/README.es.md) · Diseñar un lenguaje que permita revisar el razonamiento al registrar los supuestos de la medición y la inferencia junto con las conclusiones y sus fundamentos.
-3. **Black Box et al.** · Comparar las relaciones de citación entre artículos con su similitud semántica y examinar qué interpretaciones respalda el contexto de una cita.
-4. [Words & Conditions](https://github.com/Metasociology/words-and-conditions/blob/main/README.es.md) · Investigar cómo interactúan las condiciones psicológicas y sociales que influyen en la manera de hablar y escribir.
+[Metasociology](https://github.com/Metasociology/.github/blob/main/profile/README.es.md) · [El problema wom](https://github.com/Metasociology/wom-research/blob/main/references/wom-problem/README.es.md)
+
+[wom-research](https://github.com/Metasociology/wom-research/blob/main/README.es.md) · [wom](https://github.com/Metasociology/wom/blob/main/README.es.md) · **Black Box et al.** · [Words & Conditions](https://github.com/Metasociology/words-and-conditions/blob/main/README.es.md)
 
 [Relación entre los estudios y alcance de la revisión editorial](RESEARCH.md#es)
 

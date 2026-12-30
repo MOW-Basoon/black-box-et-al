@@ -1,53 +1,53 @@
-# 같은 오차, 다른 이웃
+# Same error, different neighbors
 
-**한국어** · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+**English** · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
-두 계산의 피인용 추정 오차가 같아도 가장 가까운 논문은 달라질 수 있다. 또, 매번 1위를 놓친 논문이 평균 점수로는 1위가 될 수 있다. 가상 논문 한 편과 후보 X, Y, Z로 두 경우를 따로 살펴본다.
+Two methods can yield the same error when estimating citation counts and still pick different nearest neighbors. A paper can also lead on average without ever finishing first. We show these effects separately with one fictional focal paper and three candidates, X, Y and Z.
 
-저장소 최상위에서 Python 3.10 이상으로 실행한다. [검사 코드](check.py)는 표준 라이브러리만 쓰고 입력을 직접 만든다. 실제 논문이나 언어 모델은 사용하지 않는다. 세 검사는 오차와 이웃, 점수를 평균하는 순서, 공동 1위를 확인한다.
+Run this command from the repository root with Python 3.10 or later. The [test code](check.py) generates its own inputs using only the standard library. It uses no real papers or language models. Three tests cover error and neighbor choice, the order of averaging and ranking, and ties for first place.
 
 ```sh
 python -B examples/mean-and-rank/check.py
 ```
 
-## 평균으로 추정하면 사라지는 정보
+## What the mean leaves out
 
-같은 관측 기간에 기준 논문이 받은 인용은 2회다. 후보 X, Y, Z의 피인용 수는 각각 0, 1, 5회다. 기준 논문은 후보에서 제외했다. 유사도 점수만 바꿔 보자.
+Over the same observation window, the focal paper receives 2 citations and candidates X, Y and Z receive 0, 1 and 5 respectively. The focal paper is excluded from its own candidate set. Only the similarity scores change.
 
-| 배치 | X | Y | Z | 평균 | 1위 | 피인용 격차(회) |
+| Assignment | X | Y | Z | Mean | First | Citation gap (citations) |
 |---|---:|---:|---:|---:|---|---:|
 | A | 0.9 | 0.5 | 0.1 | 0.5 | X | +2 |
 | B | 0.1 | 0.5 | 0.9 | 0.5 | Z | −3 |
 
-이웃 한 편과의 격차는 기준 논문의 피인용 수에서 1위 후보의 피인용 수를 뺀 값이다. 이웃이 여러 편이면 그들의 평균을 뺀다. 여기서는 `2 − 0 = +2`에서 `2 − 5 = −3`으로 바뀐다.
+For one neighbor, subtract the citation count of the highest-ranked candidate from the count of the focal paper. For several neighbors, subtract their mean count. Here the gap changes from `2 − 0 = +2` to `2 − 5 = −3`.
 
-후보 수를 $n$, 후보 $j$와의 유사도를 $s_j$, 기준 논문의 피인용 수를 $y$, 가장 가까운 $k$편의 집합을 $N_k$, 후보의 피인용 수를 $y_j$로 쓴다. 여기서는 $k=1$이다.
+Let $n$ be the number of candidates, $s_j$ the similarity to candidate $j$, $y$ the citation count of the focal paper, $N_k$ its set of $k$ nearest neighbors and $y_j$ a candidate’s citation count. Here $k=1$.
 
 $$
 m=\frac{1}{n}\sum_{j=1}^{n}s_j,\qquad \Delta_k=y-\frac{1}{k}\sum_{j\in N_k}y_j
 $$
 
-첫 예에는 동점이 없어 정확히 $k$편을 뽑는다. 두 번째 예의 규칙처럼 공동 1위를 모두 남겨 격차를 구한다면, 선택한 집합 $N$의 실제 편수 $|N|$로 나눈다. 예를 들어 X와 Z가 공동 1위라면 격차는 `2 − (0 + 5)/2 = −0.5`회다.
+The first example has no ties and selects exactly $k$ papers. If we calculate a gap while retaining every tied leader as in the second rule, the denominator is the actual size $|N|$ of the selected set $N$. For example, a tie between X and Z for first gives a gap of `2 − (0 + 5)/2 = −0.5` citations.
 
-반면 전체 후보에 대한 평균 유사도 $m$만 쓰는 고정 선형식 $\hat z=2m$은 두 배치에서 모두 1을 준다. 관측값 $z=\ln(1+y)$에서 $y$는 피인용 수이며 0회도 포함한다. 절대오차 $|z-\hat z|=|\ln(3)-1|$은 약 0.0986으로 같다. 여러 논문의 절대오차를 평균하면 평균 절대오차가 된다. 이 식의 계수는 예시를 위해 정했다. 이 오차만으로 이웃 선택을 검증할 수 없다.
+A fixed linear rule $\hat z=2m$ uses only the mean similarity $m$ across all candidates. It gives 1 in both rows. The observation is $z=\ln(1+y)$, where $y$ is the citation count, including zero. The absolute error $|z-\hat z|=|\ln(3)-1|$ is about 0.0986 in both rows. Averaging such errors across papers gives the mean absolute error. We chose the coefficient for illustration. This error alone cannot validate neighbor selection.
 
-첫 배치를 로그 척도에서 보자. 이웃 X의 값 0과 선형식의 값 1은 모두 관측값보다 작다. 두 값은 후보들의 로그값 평균 $\ln(12)/3$을 사이에 두고 반대쪽에 있다. 관측값에서 두 추정값을 뺀 부호가 같아도 공통 기준에서 움직인 방향은 다르다.
+Consider the first row on the log scale. Both the value for neighbor X, 0, and the linear estimate, 1, fall below the observation. They lie on opposite sides of the mean log value of the candidates, $\ln(12)/3$. The two observed-minus-estimated differences have the same sign even though the estimates move in opposite directions from a common baseline.
 
-## 점수를 먼저 평균하면 누가 1위인가
+## Who leads when we average scores first?
 
-이번에는 단위 벡터의 내적으로 코사인 유사도를 구한다. 각 좌표는 단어 하나를 나타낸다. 첫 두 단어는 각각 후보 두 편에 등장하고 세 번째 단어는 한 편에만 등장한다. 기준 벡터에서 문서빈도가 같은 두 좌표에 1과 0을 배치하는 두 경우를 같은 비중으로 센다. 원래 배치도 포함한다.
+For a separate example, take the dot product of unit vectors to compute cosine similarity. Each coordinate represents a term. The first two terms each appear in two candidates, the third in only one. In the focal vector, give equal weight to both assignments of 1 and 0 to the coordinates with equal document frequency. These include the original assignment.
 
 `X = (1, 0, 0)` · `Y = (0, 1, 0)` · `Z = (2/3, 2/3, 1/3)`
 
-| 기준 벡터 | X | Y | Z | 1위 |
+| Focal vector | X | Y | Z | First |
 |---|---:|---:|---:|---|
 | `(1, 0, 0)` | 1 | 0 | 2/3 | X |
 | `(0, 1, 0)` | 0 | 1 | 2/3 | Y |
-| **기대점수** | 1/2 | 1/2 | 2/3 | **Z** |
+| **Expected score** | 1/2 | 1/2 | 2/3 | **Z** |
 
-두 배치에서 1위는 각각 X와 Y다. Z는 1위에 오른 적이 없지만 점수를 먼저 평균하면 단독 1위다. 후보별 기대점수와 각 배치에서 1위에 드는 비율은 서로 다른 질문에 답한다. 동점이면 공동 1위를 모두 남긴다.
+X wins once and Y wins once. Z never wins, yet ranks first outright when we average the scores before ranking. A candidate’s expected score and its share of first places answer different questions. We retain every tied leader.
 
-배치 $b$에 따른 후보 $j$의 점수를 $s_{bj}$라고 하자. 같은 확률의 배치 $B$개에서 아래 두 값을 계산한다. 오른쪽 식은 공동 1위도 센다.
+Let $s_{bj}$ be candidate $j$’s score under assignment $b$. Compute the two quantities below over $B$ equally likely assignments. The expression on the right counts ties for first place.
 
 $$
 \bar{s}_j=\frac{1}{B}\sum_{b=1}^{B}s_{bj},\qquad p_j=\frac{1}{B}\sum_{b=1}^{B}\mathbf{1}\{s_{bj}=\max_{\ell}s_{b\ell}\}
@@ -55,16 +55,16 @@ $$
 
 $(p_X,p_Y,p_Z)=(1/2,1/2,0)$
 
-## 실제 연구에서 구분할 계산
+## Checks for an empirical study
 
-여러 유사도망을 비교할 때는 각 망의 이웃을 고정하고, 피인용 수를 논문 사이에서 한 번 바꿀 때마다 같은 배치를 모든 망에 적용한다. 그래야 여러 망에 등장하는 한 논문에 늘 같은 피인용 수가 대응한다. 부호가 일치한 경우 중 반대 방향으로 움직인 비율은 각 배치의 일치 건수를 분모로 삼는다. 분모가 0이면 미정으로 둔다. 또 한 시기를 통째로 가리고 추정하는 검사와, 추정값을 고정한 채 한 시기만 채점에서 빼는 검사를 구별한다.
+Keep the neighbors fixed in each network. For each reassignment of citation counts to papers, use the same assignment across networks. A paper that appears in several networks then has one count throughout that assignment. For the share of opposite movements among cases with matching signs, use the number of sign matches in each assignment as its denominator. Leave the share undefined if that number is zero. Also distinguish holding out a period during estimation from dropping it only when scoring fixed estimates.
 
-이 절은 실제 연구를 설계할 때 필요한 검사를 설명한다. 합성 예제는 실제 인용 선택이나 원인, 내용상 더 적절한 이웃을 판정하지 않는다.
+This section describes checks for a study design. The synthetic examples cannot tell us which references authors chose, why they chose them or which neighbor is closer in substance.
 
-## 공개판 03 · 기여와 검토 범위
+## Edition 03 · Contributions and scope of review
 
-OpenAI Codex 0.180.0-alpha.5.1 · `gpt-6.3-astra` · `ultra`가 분석과 방법 구현을 맡고 합성 예제와 다섯 언어 문서를 작성해 자체 검사했다. OpenAI Codex · `gpt-6.3-astra` · `ultra`가 공개 범위 조율과 통합 검사를 맡는다.
+OpenAI Codex 0.180.0-alpha.5.1 · `gpt-6.3-astra` · `ultra` conducted the analysis, implemented the methods, wrote the synthetic examples and documentation in five languages, and ran internal checks. OpenAI Codex · `gpt-6.3-astra` · `ultra` is responsible for coordinating the release scope and integration checks.
 
-Anthropic Claude Code 2.1.358 · `claude-opus-5-6` · `high`의 동일한 AI 검토자가 기초 분석과 그 수정안을 차례로 검토했다. 두 차례의 검토 뒤에 고친 설명과 새 합성 코드, 번역, 공개판 구성은 자체 검사만 거쳤다. 사람의 학술 검토와 번역 감수는 없었다.
+The same AI reviewer, Anthropic Claude Code 2.1.358 · `claude-opus-5-6` · `high`, reviewed the underlying analysis and then its revision. The subsequent changes, new synthetic code, translations and release package received internal checks only. No human scholarly or translation review has taken place.
 
-[← Black Box et al.](../../README.md) · [연구 기록](../../RESEARCH.md#ko) · [연구 방법](../../docs/methods.md#ko) · [이용 조건](../../LICENSING.md#ko)
+[← Black Box et al.](../../README.md) · [Research record](../../RESEARCH.md#en) · [Methods](../../docs/methods.md#en) · [Licensing](../../LICENSING.md#en)

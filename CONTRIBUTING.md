@@ -1,18 +1,6 @@
-# Black Box et al. · 기여 절차 / Contributing
+# Black Box et al. · Contributing / 기여 절차
 
-[한국어](#ko) · [English](#en) · [日本語](#ja) · [Español](#es) · [Português (Brasil)](#pt-br)
-
-<a name="ko"></a>
-
-## 한국어 · 기여 절차
-
-분석 제안에는 비교 집단, 인용 방향, 관찰 기간과 결측 처리 기준을 적는다. 코드 변경에는 작은 합성 입력과 기대 출력, 반례를 포함한다.
-
-원전의 서지와 해당 위치를 밝힌다. 비공개 원문과 개인 자료는 제외한다. 변경한 내용과 검증 범위를 다섯 언어에 반영한다. AI가 참여했다면 각 세션의 제공사·도구·정확한 모델 ID·추론 수준·역할을 기록하고 자체 검사와 독립 검토를 구분한다.
-
-[GitHub Issues](https://github.com/Metasociology/black-box-et-al/issues) · [RESEARCH.md](RESEARCH.md#ko) · [LICENSING.md](LICENSING.md#ko)
-
-[← README](README.md)
+[English](#en) · [한국어](#ko) · [日本語](#ja) · [Español](#es) · [Português (Brasil)](#pt-br)
 
 <a name="en"></a>
 
@@ -24,7 +12,19 @@ Cite the source and relevant passage by location. Exclude private texts and pers
 
 [GitHub Issues](https://github.com/Metasociology/black-box-et-al/issues) · [RESEARCH.md](RESEARCH.md#en) · [LICENSING.md](LICENSING.md#en)
 
-[← README](README.en.md)
+[← README](README.md)
+
+<a name="ko"></a>
+
+## 한국어 · 기여 절차
+
+분석 제안에는 비교 집단, 인용 방향, 관찰 기간과 결측 처리 기준을 적는다. 코드 변경에는 작은 합성 입력과 기대 출력, 반례를 포함한다.
+
+원전의 서지와 해당 위치를 밝힌다. 비공개 원문과 개인 자료는 제외한다. 변경한 내용과 검증 범위를 다섯 언어에 반영한다. AI가 참여했다면 각 세션의 제공사·도구·정확한 모델 ID·추론 수준·역할을 기록하고 자체 검사와 독립 검토를 구분한다.
+
+[GitHub Issues](https://github.com/Metasociology/black-box-et-al/issues) · [RESEARCH.md](RESEARCH.md#ko) · [LICENSING.md](LICENSING.md#ko)
+
+[← README](README.ko.md)
 
 <a name="ja"></a>
 
