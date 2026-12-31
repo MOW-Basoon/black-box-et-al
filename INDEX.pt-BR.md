@@ -6,7 +6,9 @@ Terceira linha de pesquisa · [Black Box et al.](README.pt-BR.md) · [documents.
 
 [Rede de funções das citações · Proposta de pesquisa](docs/methods.md#pt-br)
 
-## Exemplo
+<a id="exemplo"></a>
+
+## Exemplos
 
 - [Completude da lista de referências e ordem de similaridade](examples/minimal/check.py) · [input.json](examples/minimal/input.json)
 - [Mesmo erro, vizinhos diferentes](examples/mean-and-rank/README.pt-BR.md) · [check.py](examples/mean-and-rank/check.py)

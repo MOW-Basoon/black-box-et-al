@@ -6,7 +6,9 @@ Tercera línea de investigación · [Black Box et al.](README.es.md) · [documen
 
 [Red de funciones de las citas · Propuesta de diseño](docs/methods.md#es)
 
-## Ejemplo
+<a id="ejemplo"></a>
+
+## Ejemplos
 
 - [Integridad de la lista de referencias y orden de similitud](examples/minimal/check.py) · [input.json](examples/minimal/input.json)
 - [El mismo error con vecinos distintos](examples/mean-and-rank/README.es.md) · [check.py](examples/mean-and-rank/check.py)

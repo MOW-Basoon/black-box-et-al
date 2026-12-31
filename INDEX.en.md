@@ -6,7 +6,9 @@ Third line of research · [Black Box et al.](README.md) · [documents.tsv](docum
 
 [Citation Function Network · Design proposal](docs/methods.md#en)
 
-## Example
+<a id="example"></a>
+
+## Examples
 
 - [Reference list completeness and similarity rank](examples/minimal/check.py) · [input.json](examples/minimal/input.json)
 - [Same error, different neighbors](examples/mean-and-rank/README.md) · [check.py](examples/mean-and-rank/check.py)
