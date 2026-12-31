@@ -2,7 +2,7 @@
 
 [English](INDEX.md) · [한국어](INDEX.ko.md) · [日本語](INDEX.ja.md) · [Español](INDEX.es.md) · [Português (Brasil)](INDEX.pt-BR.md)
 
-[README](README.ko.md) · [documents.tsv](documents.tsv) · [연구 방법](docs/methods.md#ko) · [자료 명세](docs/data.md#ko)
+세 번째 갈래 · [Black Box et al.](README.ko.md) · [documents.tsv](documents.tsv) · [연구 방법](docs/methods.md#ko) · [자료 명세](docs/data.md#ko)
 
 [인용 기능망 · 설계안](docs/methods.md#ko)
 

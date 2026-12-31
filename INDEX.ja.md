@@ -2,7 +2,7 @@
 
 [English](INDEX.md) · [한국어](INDEX.ko.md) · [日本語](INDEX.ja.md) · [Español](INDEX.es.md) · [Português (Brasil)](INDEX.pt-BR.md)
 
-[README](README.ja.md) · [documents.tsv](documents.tsv) · [研究方法](docs/methods.md#ja) · [データ仕様](docs/data.md#ja)
+第三の柱 · [Black Box et al.](README.ja.md) · [documents.tsv](documents.tsv) · [研究方法](docs/methods.md#ja) · [データ仕様](docs/data.md#ja)
 
 [引用機能ネットワーク · 設計案](docs/methods.md#ja)
 

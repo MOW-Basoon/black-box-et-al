@@ -18,9 +18,11 @@ Dois artigos podem buscar respostas para a mesma pergunta por métodos inteirame
 
 Sobrepomos as redes semânticas assim obtidas, camada por camada. O que têm em comum dois artigos que aparecem como vizinhos em várias camadas? Se eles ficaram próximos em uma única camada, o que o modelo captou ali?
 
-## Programa de pesquisa Metasociology · 3/4
+<a id="programa-de-pesquisa-metasociology--34"></a>
 
-[Metasociology](https://github.com/Metasociology/.github/blob/main/profile/README.pt-BR.md) · [O problema wom](https://github.com/Metasociology/wom-research/blob/main/references/wom-problem/README.pt-BR.md)
+## Terceira linha de pesquisa da Metasociology
+
+[Metasociology](https://github.com/Metasociology/.github/blob/main/profile/README.pt-BR.md) · [O problema wom](https://github.com/Metasociology/wom-research/blob/main/references/wom-problem/README.pt-BR.md) · [Os quatro temas de wom-research](https://github.com/Metasociology/wom-research/blob/main/INDEX.pt-BR.md)
 
 [wom-research](https://github.com/Metasociology/wom-research/blob/main/README.pt-BR.md) · [wom](https://github.com/Metasociology/wom/blob/main/README.pt-BR.md) · **Black Box et al.** · [Words & Conditions](https://github.com/Metasociology/words-and-conditions/blob/main/README.pt-BR.md)
 

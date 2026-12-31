@@ -18,9 +18,11 @@ Dos artículos que plantean la misma pregunta pueden buscar la respuesta con mé
 
 Superponemos las redes semánticas así obtenidas, capa por capa. ¿Qué comparten dos artículos que aparecen una y otra vez como vecinos en distintas capas? Si solo quedaron cerca en una capa, ¿qué se detectó en ella?
 
-## Programa de investigación Metasociology · 3/4
+<a id="programa-de-investigación-metasociology--34"></a>
 
-[Metasociology](https://github.com/Metasociology/.github/blob/main/profile/README.es.md) · [El problema wom](https://github.com/Metasociology/wom-research/blob/main/references/wom-problem/README.es.md)
+## Tercera línea de investigación de Metasociology
+
+[Metasociology](https://github.com/Metasociology/.github/blob/main/profile/README.es.md) · [El problema wom](https://github.com/Metasociology/wom-research/blob/main/references/wom-problem/README.es.md) · [Los cuatro temas de wom-research](https://github.com/Metasociology/wom-research/blob/main/INDEX.es.md)
 
 [wom-research](https://github.com/Metasociology/wom-research/blob/main/README.es.md) · [wom](https://github.com/Metasociology/wom/blob/main/README.es.md) · **Black Box et al.** · [Words & Conditions](https://github.com/Metasociology/words-and-conditions/blob/main/README.es.md)
 

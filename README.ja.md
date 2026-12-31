@@ -18,9 +18,11 @@ Black Box et al. は、論文どうしの関係を調べる知識社会学の研
 
 こうして得た意味ネットワークを一層ずつ重ねてみる。いくつもの層で繰り返し隣り合う二つの論文には、何が共通しているのだろうか。たった一つの層でだけ二つの論文が近づいたとすれば、その層では何を読み取ったのだろうか。
 
-## Metasociology 研究プログラム · 3/4
+<a id="metasociology-研究プログラム--34"></a>
 
-[Metasociology](https://github.com/Metasociology/.github/blob/main/profile/README.ja.md) · [wom問題](https://github.com/Metasociology/wom-research/blob/main/references/wom-problem/README.ja.md)
+## Metasociologyの第三の柱
+
+[Metasociology](https://github.com/Metasociology/.github/blob/main/profile/README.ja.md) · [wom問題](https://github.com/Metasociology/wom-research/blob/main/references/wom-problem/README.ja.md) · [wom-researchの四つの研究テーマ](https://github.com/Metasociology/wom-research/blob/main/INDEX.ja.md)
 
 [wom-research](https://github.com/Metasociology/wom-research/blob/main/README.ja.md) · [wom](https://github.com/Metasociology/wom/blob/main/README.ja.md) · **Black Box et al.** · [Words & Conditions](https://github.com/Metasociology/words-and-conditions/blob/main/README.ja.md)
 

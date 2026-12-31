@@ -18,9 +18,11 @@ Two papers may ask the same question and pursue an answer by entirely different 
 
 We overlay these networks, one layer at a time. What do two papers that keep turning up as neighbors across layers have in common? If they come close in just one layer, what did that layer pick up?
 
-## Metasociology research programme · 3/4
+<a id="metasociology-research-programme--34"></a>
 
-[Metasociology](https://github.com/Metasociology) · [The wom problem](https://github.com/Metasociology/wom-research/blob/main/references/wom-problem/README.md)
+## Metasociology · Third line of research
+
+[Metasociology](https://github.com/Metasociology) · [The wom problem](https://github.com/Metasociology/wom-research/blob/main/references/wom-problem/README.md) · [Four topics in wom-research](https://github.com/Metasociology/wom-research/blob/main/INDEX.md)
 
 [wom-research](https://github.com/Metasociology/wom-research/blob/main/README.md) · [wom](https://github.com/Metasociology/wom/blob/main/README.md) · **Black Box et al.** · [Words & Conditions](https://github.com/Metasociology/words-and-conditions/blob/main/README.md)
 

@@ -18,9 +18,11 @@ Black Box et al.은 논문 사이의 관계를 연구하는 지식사회학 프�
 
 이렇게 얻은 의미망을 한 층씩 겹쳐 본다. 여러 층에서 거듭 이웃이 된 두 논문은 무엇을 공유할까? 단 한 층에서만 두 논문이 가까워졌다면, 그 층에서는 무엇을 읽어 냈을까?
 
-## Metasociology 연구 프로그램 · 3/4
+<a id="metasociology-연구-프로그램--34"></a>
 
-[Metasociology](https://github.com/Metasociology/.github/blob/main/profile/README.ko.md) · [wom 문제](https://github.com/Metasociology/wom-research/blob/main/references/wom-problem/README.ko.md)
+## Metasociology의 세 번째 갈래
+
+[Metasociology](https://github.com/Metasociology/.github/blob/main/profile/README.ko.md) · [wom 문제](https://github.com/Metasociology/wom-research/blob/main/references/wom-problem/README.ko.md) · [wom-research의 네 꼭지](https://github.com/Metasociology/wom-research/blob/main/INDEX.ko.md)
 
 [wom-research](https://github.com/Metasociology/wom-research/blob/main/README.ko.md) · [wom](https://github.com/Metasociology/wom/blob/main/README.ko.md) · **Black Box et al.** · [Words & Conditions](https://github.com/Metasociology/words-and-conditions/blob/main/README.ko.md)
 

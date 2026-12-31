@@ -2,7 +2,7 @@
 
 [English](INDEX.md) · [한국어](INDEX.ko.md) · [日本語](INDEX.ja.md) · [Español](INDEX.es.md) · [Português (Brasil)](INDEX.pt-BR.md)
 
-[README](README.pt-BR.md) · [documents.tsv](documents.tsv) · [Métodos](docs/methods.md#pt-br) · [Especificação dos dados](docs/data.md#pt-br)
+Terceira linha de pesquisa · [Black Box et al.](README.pt-BR.md) · [documents.tsv](documents.tsv) · [Métodos](docs/methods.md#pt-br) · [Especificação dos dados](docs/data.md#pt-br)
 
 [Rede de funções das citações · Proposta de pesquisa](docs/methods.md#pt-br)
 
