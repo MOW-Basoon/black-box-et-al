@@ -22,7 +22,7 @@ We overlay these networks, one layer at a time. What do two papers that keep tur
 
 ## Metasociology · Third line of research
 
-[Metasociology](https://github.com/Metasociology) · [The wom problem](https://github.com/Metasociology/wom-research/blob/main/references/wom-problem/README.md) · [Four topics in wom-research](https://github.com/Metasociology/wom-research/blob/main/INDEX.md)
+[Metasociology](https://github.com/Metasociology) · [The wom problem](https://github.com/Metasociology/wom-research/blob/main/references/wom-problem/README.md) · [Topics in wom-research](https://github.com/Metasociology/wom-research/blob/main/INDEX.md)
 
 [wom-research](https://github.com/Metasociology/wom-research/blob/main/README.md) · [wom](https://github.com/Metasociology/wom/blob/main/README.md) · **Black Box et al.** · [Words & Conditions](https://github.com/Metasociology/words-and-conditions/blob/main/README.md)
 

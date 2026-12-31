@@ -22,7 +22,7 @@ Black Box et al.은 논문 사이의 관계를 연구하는 지식사회학 프�
 
 ## Metasociology의 세 번째 갈래
 
-[Metasociology](https://github.com/Metasociology/.github/blob/main/profile/README.ko.md) · [wom 문제](https://github.com/Metasociology/wom-research/blob/main/references/wom-problem/README.ko.md) · [wom-research의 네 꼭지](https://github.com/Metasociology/wom-research/blob/main/INDEX.ko.md)
+[Metasociology](https://github.com/Metasociology/.github/blob/main/profile/README.ko.md) · [wom 문제](https://github.com/Metasociology/wom-research/blob/main/references/wom-problem/README.ko.md) · [wom-research의 꼭지별 안내](https://github.com/Metasociology/wom-research/blob/main/INDEX.ko.md)
 
 [wom-research](https://github.com/Metasociology/wom-research/blob/main/README.ko.md) · [wom](https://github.com/Metasociology/wom/blob/main/README.ko.md) · **Black Box et al.** · [Words & Conditions](https://github.com/Metasociology/words-and-conditions/blob/main/README.ko.md)
 
