@@ -24,6 +24,8 @@ We overlay these semantic networks one at a time. What do two papers that keep t
 
 Where wom asks which assumptions a conclusion rests on, we ask how later papers cite that conclusion. Do they use the claim that punishment reduced wrongdoing as a premise, simply repeat it or challenge it? Our proposed citation function network would record those distinctions. Assessing whether the evidence is independent also requires comparing the underlying data. The published design does not yet specify how to do that.
 
+Suppose several papers cite the same conclusion and policymakers draw on those papers to justify harsher penalties. Would people still be as likely to admit fault? That question takes us to Words & Conditions, the fourth line of research.
+
 [Metasociology](https://github.com/Metasociology) · [The wom problem](https://github.com/Metasociology/wom-research/blob/main/references/wom-problem/README.md) · [Topics in wom-research](https://github.com/Metasociology/wom-research/blob/main/INDEX.md)
 
 [wom-research](https://github.com/Metasociology/wom-research/blob/main/README.md) · [wom](https://github.com/Metasociology/wom/blob/main/README.md) · **Black Box et al.** · [Words & Conditions](https://github.com/Metasociology/words-and-conditions/blob/main/README.md)

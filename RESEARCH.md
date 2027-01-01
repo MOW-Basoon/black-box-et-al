@@ -6,6 +6,14 @@
 
 ## English · Research record
 
+<a id="en-meaning"></a>
+
+### [When citations shape policy](README.md) · 2027-01-01
+
+Suppose several papers cite the same conclusion and policymakers use them to justify harsher penalties. The opening page now asks how this might change what people say, a question for the fourth line of research.
+
+OpenAI Codex Desktop `gpt-6.3-astra` (`ultra`) edited and checked the five editions against the researcher’s comparisons. A separate reviewer using the same configuration checked the revised explanations and translations. The review covered the documentation only.
+
 <a id="en-dec31-edit"></a>
 
 ### [How the lines of research fit together](README.md) · 2026-12-31
@@ -136,6 +144,14 @@ The researcher chose the topic and publication scope. The lead session set up th
 
 ## 한국어 · 연구 기록
 
+<a id="ko-meaning"></a>
+
+### [인용이 제도를 바꿀 때](README.ko.md) · 2027-01-01
+
+여러 논문에서 같은 결론을 인용한 뒤 그 논문들이 처벌을 강화하는 근거로 쓰였다고 가정했다. 그 뒤 사람들의 말이 달라지는지를 묻는 네 번째 갈래의 질문을 첫 화면에 덧붙였다.
+
+연구자가 정한 비교 조건과 다섯 언어의 뜻을 대조했다. OpenAI Codex Desktop `gpt-6.3-astra` (`ultra`)가 문안을 편집하고 자체 점검했다. 같은 설정의 별도 검토자가 변경된 설명과 번역을 확인했다. 이번 검토는 문서에 한정했다.
+
 <a id="ko-dec31-edit"></a>
 
 ### [하나의 문제를 다루는 연구의 갈래](README.ko.md) · 2026-12-31
@@ -263,6 +279,14 @@ OpenAI Codex · `gpt-6.3-astra` · `ultra`
 <a name="ja"></a>
 
 ## 日本語 · 研究記録
+
+<a id="ja-meaning"></a>
+
+### [引用が制度を変えるとき](README.ja.md) · 2027-01-01
+
+同じ結論を引用した複数の論文を根拠に処罰が重くなったと仮定した。その後、人の発言が変わるかどうかという第四の柱の問いを冒頭に加えた。
+
+研究者が指定した比較条件をもとに、OpenAI Codex Desktop `gpt-6.3-astra`（`ultra`）が5言語の文面を編集し、自己点検した。同じ設定の別の担当が、変更した説明と翻訳を確認した。今回の検討は文書に限った。
 
 <a id="ja-dec31-edit"></a>
 
@@ -392,6 +416,14 @@ OpenAI Codex · `gpt-6.3-astra` · `ultra`
 
 ## Español · Registro de investigación
 
+<a id="es-meaning"></a>
+
+### [Cuando las citas influyen en las normas](README.es.md) · 2027-01-01
+
+Supongamos que varios artículos citan la misma conclusión y sirven de fundamento para endurecer las sanciones. La portada recoge la pregunta de la cuarta línea de investigación sobre cómo podría cambiar lo que dice la gente.
+
+OpenAI Codex Desktop `gpt-6.3-astra` (`ultra`) editó y comprobó las cinco versiones a partir de las comparaciones que planteó el investigador. Una segunda instancia con la misma configuración revisó las explicaciones y las traducciones modificadas. La revisión se limitó a la documentación.
+
 <a id="es-dec31-edit"></a>
 
 ### [Cómo se relacionan las líneas de investigación](README.es.md) · 2026-12-31
@@ -519,6 +551,14 @@ La persona responsable de la investigación eligió el tema y el alcance de la p
 <a name="pt-br"></a>
 
 ## Português (Brasil) · Registro de pesquisa
+
+<a id="pt-br-meaning"></a>
+
+### [Quando as citações influenciam as regras](README.pt-BR.md) · 2027-01-01
+
+Suponha que vários artigos citem a mesma conclusão e sirvam de base para tornar as punições mais severas. A apresentação inclui a pergunta da quarta linha de pesquisa sobre como isso poderia mudar o que as pessoas dizem.
+
+OpenAI Codex Desktop `gpt-6.3-astra` (`ultra`) editou e conferiu as cinco versões com base nas comparações propostas pelo pesquisador. Outra instância com a mesma configuração revisou as explicações e as traduções alteradas. A revisão se limitou à documentação.
 
 <a id="pt-br-dec31-edit"></a>
 

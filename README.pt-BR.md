@@ -24,6 +24,8 @@ Sobrepomos essas redes semânticas uma a uma. O que têm em comum dois artigos q
 
 Em wom, perguntamos em quais premissas se apoia uma conclusão. Aqui examinamos como outros artigos a citam. Eles usam como premissa a afirmação de que as punições reduziram as faltas, apenas a repetem ou a contestam? A rede de funções das citações que propomos permitiria registrar essas diferenças. Para avaliar se as evidências são independentes, também é preciso comparar os dados de origem de cada estudo. O desenho publicado ainda não especifica como fazer essa comparação.
 
+Suponha que vários artigos citem a mesma conclusão e que as autoridades se apoiem neles para tornar as punições mais severas. A probabilidade de alguém admitir a própria falta continuaria a mesma? Essa pergunta nos leva a Words & Conditions, a quarta linha de pesquisa.
+
 [Metasociology](https://github.com/Metasociology/.github/blob/main/profile/README.pt-BR.md) · [O problema wom](https://github.com/Metasociology/wom-research/blob/main/references/wom-problem/README.pt-BR.md) · [Temas de wom-research](https://github.com/Metasociology/wom-research/blob/main/INDEX.pt-BR.md)
 
 [wom-research](https://github.com/Metasociology/wom-research/blob/main/README.pt-BR.md) · [wom](https://github.com/Metasociology/wom/blob/main/README.pt-BR.md) · **Black Box et al.** · [Words & Conditions](https://github.com/Metasociology/words-and-conditions/blob/main/README.pt-BR.md)

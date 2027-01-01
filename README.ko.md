@@ -24,6 +24,8 @@ Black Box et al.은 논문 사이의 관계를 연구하는 지식사회학 프�
 
 wom에서는 결론이 어떤 가정에 기대는지 묻고, 여기서는 후속 논문이 그 결론을 어떻게 인용했는지 묻는다. 예컨대 ‘처벌이 잘못을 줄였다’는 결론을 논거로 썼을까, 그대로 되풀이했을까, 반박했을까? 인용 기능망은 이런 차이를 기록하려는 설계안이다. 증거가 서로 독립적인지 판단하려면 각 논문이 어떤 원자료를 썼는지도 대조해야 한다. 그 절차는 공개한 설계안에 아직 없다.
 
+같은 결론을 인용한 여러 논문이 처벌을 강화하는 근거로 쓰였다고 하자. 그 뒤에도 사람들은 자기 잘못을 예전만큼 선뜻 인정할까? 이 질문이 네 번째 갈래인 Words & Conditions로 이어진다.
+
 [Metasociology](https://github.com/Metasociology/.github/blob/main/profile/README.ko.md) · [wom 문제](https://github.com/Metasociology/wom-research/blob/main/references/wom-problem/README.ko.md) · [wom-research의 꼭지별 안내](https://github.com/Metasociology/wom-research/blob/main/INDEX.ko.md)
 
 [wom-research](https://github.com/Metasociology/wom-research/blob/main/README.ko.md) · [wom](https://github.com/Metasociology/wom/blob/main/README.ko.md) · **Black Box et al.** · [Words & Conditions](https://github.com/Metasociology/words-and-conditions/blob/main/README.ko.md)

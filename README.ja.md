@@ -24,6 +24,8 @@ Black Box et al. は、論文どうしの関係を調べる知識社会学の研
 
 wom で結論を支える仮定を問い、ここでは後続の論文がその結論をどう引用したかを問う。たとえば「処罰によって過ちが減った」という結論を論拠にしたのか、繰り返しただけなのか、それとも反論したのか。引用機能ネットワークは、こうした違いを記録するための設計案だ。証拠が互いに独立しているかを判断するには、各論文が使った元データも照合する必要がある。公開中の設計案には、その手順はまだない。
 
+複数の論文が同じ結論を引用し、それらの論文を根拠に処罰が重くなったとしよう。その後も人々は以前と同じように自分の過ちを認めるだろうか。この問いが、研究の第四の柱である Words & Conditions につながる。
+
 [Metasociology](https://github.com/Metasociology/.github/blob/main/profile/README.ja.md) · [wom問題](https://github.com/Metasociology/wom-research/blob/main/references/wom-problem/README.ja.md) · [wom-researchの研究テーマ](https://github.com/Metasociology/wom-research/blob/main/INDEX.ja.md)
 
 [wom-research](https://github.com/Metasociology/wom-research/blob/main/README.ja.md) · [wom](https://github.com/Metasociology/wom/blob/main/README.ja.md) · **Black Box et al.** · [Words & Conditions](https://github.com/Metasociology/words-and-conditions/blob/main/README.ja.md)
